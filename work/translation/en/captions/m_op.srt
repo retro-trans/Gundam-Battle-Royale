@@ -1,0 +1,138 @@
+1
+00:00:08,000 --> 00:00:14,000
+Move with the directional buttons.
+
+2
+00:00:14,000 --> 00:00:24,000
+Tap the same direction twice to step.
+
+3
+00:00:24,000 --> 00:00:30,300
+Keep holding that direction after a step
+to dash.
+
+4
+00:00:32,000 --> 00:00:38,000
+Press the thruster button to jump.
+
+5
+00:00:38,000 --> 00:00:44,400
+You can step and dash in midair.
+
+6
+00:00:45,500 --> 00:00:52,000
+Watch your thruster gauge when you step,
+dash or jump.
+
+7
+00:00:55,200 --> 00:01:02,000
+Press the lock-on button to lock onto an
+enemy.
+
+8
+00:01:02,000 --> 00:01:08,800
+While locked on, use the analog stick to
+switch targets.
+
+9
+00:01:10,000 --> 00:01:16,800
+Press the main weapon button to attack
+with your main weapon.
+
+10
+00:01:18,000 --> 00:01:28,900
+If your suit carries multiple main
+weapons, press guard and the sub-weapon
+button together to switch between them.
+
+11
+00:01:30,000 --> 00:01:36,800
+Press the sub-weapon button to attack with
+your sub-weapon.
+
+12
+00:01:38,000 --> 00:01:44,000
+Press the melee button to attack with your
+melee weapon.
+
+13
+00:01:44,000 --> 00:01:52,000
+Tap the melee button repeatedly to chain
+attacks.
+
+14
+00:01:52,000 --> 00:01:58,000
+You can use melee attacks while dashing or
+airborne.
+
+15
+00:02:00,000 --> 00:02:06,000
+Press the guard button to block.
+
+16
+00:02:06,000 --> 00:02:17,000
+Guard just before a melee attack lands to
+parry it and briefly stun your enemy.
+
+17
+00:02:19,000 --> 00:02:27,000
+Lock onto a vehicle and approach it to
+board. Press the sub-weapon button to
+dismount.
+
+18
+00:02:28,000 --> 00:02:36,000
+Lock onto a container and approach it to
+pick it up. Press the sub-weapon button to
+put it down.
+
+19
+00:02:37,000 --> 00:02:46,000
+In a transformable mobile suit, press the
+sub-weapon and thruster buttons together
+to switch to mobile armor mode.
+
+20
+00:02:46,000 --> 00:02:54,000
+In flight, press left or right to turn and
+up or down to climb or descend.
+
+21
+00:02:57,300 --> 00:03:04,000
+Spend your special gauge to unleash
+powerful attacks.
+
+22
+00:03:05,200 --> 00:03:12,000
+Press guard and the thruster button
+together for a charge boost. This uses 20%
+of your special gauge.
+
+23
+00:03:13,200 --> 00:03:20,000
+Press guard and the main weapon button
+together for a charged shot. This uses 20%
+of your special gauge.
+
+24
+00:03:21,300 --> 00:03:28,000
+Press guard and the melee button together
+for a charged melee attack. This uses 20%
+of your special gauge.
+
+25
+00:03:29,300 --> 00:03:36,000
+Follow up with another attack after
+knocking an enemy away.
+
+26
+00:03:37,300 --> 00:03:45,800
+Press the main weapon and melee buttons
+together for your suit's special attack.
+This costs one full gauge.
+
+27
+00:03:45,800 --> 00:03:54,000
+Press guard, main weapon and melee
+together to enter Hyper Mode. This costs
+two full gauges.

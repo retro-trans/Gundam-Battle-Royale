@@ -1,0 +1,437 @@
+[
+  {
+    "id": "boot:1301ec",
+    "hash": "08d7b0fe99452c86d06fbc0bdc6e3546c59d5854",
+    "en": "Earth Counteroffensive"
+  },
+  {
+    "id": "boot:130204",
+    "hash": "12132ec8f8eaa5b174ef9340b26859649310d52f",
+    "en": "Intercept Zeon's Earth Attack Force and drive\nthe enemy out of the area around Jaburo."
+  },
+  {
+    "id": "boot:130258",
+    "hash": "a740c1d43fcf584e069de1178fd53ff3af45958e",
+    "en": "European Front"
+  },
+  {
+    "id": "boot:130270",
+    "hash": "335a72eafd365d50646dfd5c26e7dbb75b2c32ba",
+    "en": "Stop the invasion by striking Zeon's forces in Europe."
+  },
+  {
+    "id": "boot:1302ac",
+    "hash": "4942f08c5150f806af75d3288d711126dc43418b",
+    "en": "Australian Front"
+  },
+  {
+    "id": "boot:1302c8",
+    "hash": "73bdbeb7e1f9c71b496eb8b518c9b943a4eb569f",
+    "en": "Eliminate Zeon's forces in Australia,\nwhere the colony fell."
+  },
+  {
+    "id": "boot:13030c",
+    "hash": "6ea6c4c557cb62a3a059d925803ec192b8f165cf",
+    "en": "Operation Odessa"
+  },
+  {
+    "id": "boot:130324",
+    "hash": "e777e7dd8da8f7d83d411f44bd6111c645389d55",
+    "en": "Capture Odessa, a key Zeon mining base."
+  },
+  {
+    "id": "boot:130368",
+    "hash": "39bf5df396a332031be48d6fb1986739a68c4726",
+    "en": "Capture the space fortress Solomon,\nHQ of Zeon's Earth Attack Force."
+  },
+  {
+    "id": "boot:1303b0",
+    "hash": "e810cde039941dc8958eb3f023aba06d4f1fa79c",
+    "en": "Defense of Jaburo"
+  },
+  {
+    "id": "boot:1303cc",
+    "hash": "1adc4f39d36a69cc48c0544c0eacff32f5829267",
+    "en": "Fight Zeon's Earth Attack Force in and around Jaburo,\nthe headquarters of the Earth Federation Forces."
+  },
+  {
+    "id": "boot:130434",
+    "hash": "e39389e29b77b99a49e58b705243454992139a58",
+    "en": "Assault on A Baoa Qu"
+  },
+  {
+    "id": "boot:130454",
+    "hash": "fe86965ec9b38c6122c001cd1767f967edb6cb40",
+    "en": "Launch an all-out assault on the space fortress\nA Baoa Qu, Zeon's last line of defense."
+  },
+  {
+    "id": "boot:1304a8",
+    "hash": "18d57e3e0647a3a394328ec112d04dce18cc142f",
+    "en": "North American Front"
+  },
+  {
+    "id": "boot:1304bc",
+    "hash": "515aca11a2293899ed0561e0738710656974968c",
+    "en": "Fight in North America to secure a foothold for an\nattack on Jaburo, the Earth Federation's headquarters."
+  },
+  {
+    "id": "boot:130524",
+    "hash": "010e0adcbb7c7b391c71043f2cacce32f4eb632f",
+    "en": "Intercept Federation forces advancing to retake Europe."
+  },
+  {
+    "id": "boot:130560",
+    "hash": "2c8a055d802203a29b2dc868d6cd78d5865ec9c8",
+    "en": "Defend Australia from the Federation.\nIt's our route back to space."
+  },
+  {
+    "id": "boot:1305ac",
+    "hash": "885e5bc5d8f5d879d38092083a83793493460241",
+    "en": "Defense of Odessa"
+  },
+  {
+    "id": "boot:1305c4",
+    "hash": "42397552828af7b7705034b7a53573c03f394bb7",
+    "en": "Hold Odessa, our key mining base,\nagainst the Federation at all costs."
+  },
+  {
+    "id": "boot:130610",
+    "hash": "0dcd85312c80363b7a62264124a241fdc614f618",
+    "en": "Defend the space fortress Solomon, HQ of the\nEarth Attack Force, from the Federation."
+  },
+  {
+    "id": "boot:130660",
+    "hash": "a9c5676c0b147b9398ff1e7da91afbd326e42fab",
+    "en": "Assault on Jaburo"
+  },
+  {
+    "id": "boot:13067c",
+    "hash": "141ec6cecc0f253765d4a26b33006268fd8f2129",
+    "en": "Storm Jaburo, the Earth Federation's headquarters,\nand cripple its chain of command."
+  },
+  {
+    "id": "boot:1306d0",
+    "hash": "a1c40c27dc07fb43156bf1ca019673cf0dbdbb39",
+    "en": "Defense of A Baoa Qu"
+  },
+  {
+    "id": "boot:1306f0",
+    "hash": "68e741147a7703cf392940e37c486a507eb18043",
+    "en": "Defend the space fortress A Baoa Qu, Zeon's last\nline of defense, against the Federation's full assault."
+  },
+  {
+    "id": "boot:130754",
+    "hash": "df54cce80f8c52699c0711af8ad471a88c7cf128",
+    "en": "Gryps War - Space"
+  },
+  {
+    "id": "boot:130770",
+    "hash": "09c449305b30910843f32a39241f05ad955c61a5",
+    "en": "Gather and strengthen our forces for an assault\non Jaburo, the Titans' stronghold."
+  },
+  {
+    "id": "boot:1307c8",
+    "hash": "657ae49732d8951348df0a3caab25412b9c1ae06",
+    "en": "Gryps War - Earth"
+  },
+  {
+    "id": "boot:1307e4",
+    "hash": "5f95318bebd6a23b1dcd3c01a5a808801977ab00",
+    "en": "Work with Karaba, a resistance group in the Earth\nSphere, to halt the Titans' expansion."
+  },
+  {
+    "id": "boot:130848",
+    "hash": "61389da5dbb9e0421ed882bd3ca4891adf97d5fb",
+    "en": "Eliminate rebels in the Earth Sphere, including\nZeon remnants and the anti-Federation AEUG."
+  },
+  {
+    "id": "boot:1308a0",
+    "hash": "9357e849851dd92622a1dd0bcd6987b0742cbfbe",
+    "en": "Fight the rebels still active in the Earth Sphere."
+  },
+  {
+    "id": "boot:14c9d8",
+    "hash": "7eb10b06dc7356c65e138af9d6610e848afa0a8d",
+    "en": "Load data."
+  },
+  {
+    "id": "boot:14c9e8",
+    "hash": "207c949466a7decd8cd7e0c8a1c0972e89dff7b0",
+    "en": "Change battle controls."
+  },
+  {
+    "id": "boot:14ca08",
+    "hash": "3fa23668e6e56f1aa526c7c4eb26c8c6e046cb21",
+    "en": "Return to the title."
+  },
+  {
+    "id": "boot:14ca3c",
+    "hash": "cb66a5b495e44e7ad0188878393b5f68ff648356",
+    "en": "Menu"
+  },
+  {
+    "id": "boot:14ca48",
+    "hash": "de80de9c63beadc00c9421485dca2b1193d91bbe",
+    "en": "Pick"
+  },
+  {
+    "id": "boot:14ca50",
+    "hash": "6f231ef54d3391e78d231513a6ed0c9f449e3759",
+    "en": "OK"
+  },
+  {
+    "id": "boot:14ca58",
+    "hash": "251bfebe5cf6fae6c5f7ddca6e77dc96358ec846",
+    "en": "Choose a campaign."
+  },
+  {
+    "id": "boot:14caa4",
+    "hash": "22d6cb30ffc0e82590e7e5e81d4c60b748b9ab8f",
+    "en": "Returning to the title without saving\nwill erase your progress.\nReturn to the title?"
+  },
+  {
+    "id": "boot:14cb08",
+    "hash": "a56afd70c4e894baf7f4b73723adf19d9536a395",
+    "en": "Join this campaign?"
+  },
+  {
+    "id": "boot:130c1c",
+    "hash": "a73da53e1f18c212ca5059c83fe39d4f4266f52d",
+    "en": "Save pilot data?"
+  },
+  {
+    "id": "boot:12a93c",
+    "hash": "8cb4e3e010a433d533b2c12ec25f947e0e3c9c7e",
+    "en": "Scouts in the Sand"
+  },
+  {
+    "id": "boot:12a96c",
+    "hash": "6c56b9f5072657cc8dc42f3b581f821e5bc46ff5",
+    "en": "Destroy the enemy mobile suits."
+  },
+  {
+    "id": "boot:12a984",
+    "hash": "468ef54bf1f639ad98c57c57a3ba5f51c991d3a6",
+    "en": "Destroy all enemy Gallops."
+  },
+  {
+    "id": "boot:12a9a4",
+    "hash": "b0fc6739bf98978b06c5d39ec7f992531508f94b",
+    "en": "Escape the combat zone."
+  },
+  {
+    "id": "boot:12a9bc",
+    "hash": "1dc23622468c4f4a88ac895d84b79ae6a36f7c5e",
+    "en": "Zeon scouts have entered the Antofagasta patrol zone.\nRepel them before they can gather intelligence."
+  },
+  {
+    "id": "boot:12aa3c",
+    "hash": "78fa8bf00d646c0bddc41a5e6323d0e6dbff1d8a",
+    "en": "The Price of Victory"
+  },
+  {
+    "id": "boot:12aa6c",
+    "hash": "347b42c00e95ac2369c7e1929e8aa92c447d098b",
+    "en": "Take the containers to the pickup point.\nProtect the Medea during recovery."
+  },
+  {
+    "id": "boot:12aaa8",
+    "hash": "3777c176eb3309127ea78aa93d1ad39f053b0825",
+    "en": "Destroy all enemy MS before time runs out."
+  },
+  {
+    "id": "boot:12aac8",
+    "hash": "7a8d04e962fc58bb4295aabe7ee25c4765a6013f",
+    "en": "Minerals are stockpiled near an old mine in Pata, Peru.\nWatch for enemies and load all supplies onto the Medea."
+  },
+  {
+    "id": "boot:12ab44",
+    "hash": "c4736669fabcef8b5a52e1b15e488f01b9035012",
+    "en": "Hidden by the River"
+  },
+  {
+    "id": "boot:12ab70",
+    "hash": "d98e7d650f1b81d6d004ea65cbe2b79c625e6ff5",
+    "en": "Protect the base entrance bulkhead.\nLocate and destroy each enemy unit."
+  },
+  {
+    "id": "boot:12abb0",
+    "hash": "0d269b0274c65098fd548171b8a0cefde32d7f39",
+    "en": "A Zeon company is approaching the entrance to Jaburo.\nWipe out the enemy MS with your allies to keep them out."
+  },
+  {
+    "id": "boot:12ac38",
+    "hash": "6309d23284de298421f83dd414afe1a1e9ca9a17",
+    "en": "Stop the Landing"
+  },
+  {
+    "id": "boot:12ac68",
+    "hash": "1e97f0e23b3a2835ba49f7fb67ecccb105c3607a",
+    "en": "Destroy all enemy landing forces."
+  },
+  {
+    "id": "boot:12ac84",
+    "hash": "6ad3f2bb1e467b43bed1cf6385fd724c28d2c05e",
+    "en": "Zeon has begun landing forces near the English Channel.\nHold the coast and keep them off the European mainland."
+  },
+  {
+    "id": "boot:12ad14",
+    "hash": "0fbafe298cfc7c305de70289e7ebdeef70c1d547",
+    "en": "Stranded in the Snow"
+  },
+  {
+    "id": "boot:12ad3c",
+    "hash": "42f7a0b654f1dc2c30cda01c8ea60ccedbea1c38",
+    "en": "Destroy the pursuing forces.\nDefend the downed Medea."
+  },
+  {
+    "id": "boot:12ad6c",
+    "hash": "3e238baa0ff47672406e589863719a78eb488a01",
+    "en": "Rescue the VIP from the Medea."
+  },
+  {
+    "id": "boot:12ad88",
+    "hash": "5154320fa659c4cfa2a1b29453cb7a9820e69347",
+    "en": "Leave the combat zone."
+  },
+  {
+    "id": "boot:12ad9c",
+    "hash": "cb3a2e88a6dfdfb712064dd1dfb0ab616c4ec9c5",
+    "en": "A Zeon ambush forced a VIP's transport down in the Alps.\nDefeat the enemy MS, rescue the official and withdraw."
+  },
+  {
+    "id": "boot:12ae24",
+    "hash": "b37fecac59d71eb2339df2b5333c01c293124a56",
+    "en": "Ramba Ral's Attack!"
+  },
+  {
+    "id": "boot:12ae58",
+    "hash": "4452896b53b4bfeeca607a824fed2e21d4255407",
+    "en": "Defend White Base from attack.\nDestroy the enemy mobile suits."
+  },
+  {
+    "id": "boot:12ae90",
+    "hash": "dcc6d6b3976face26a03e6161f16826edd2cfa68",
+    "en": "A special unit has landed with orders to destroy White Base.\nRepel the Blue Giant Ramba Ral and his troops to protect it."
+  },
+  {
+    "id": "boot:12af28",
+    "hash": "4f2d7f8a14452088cec464d6ca68616d8f8bb257",
+    "en": "Encircling the Resistance"
+  },
+  {
+    "id": "boot:12af58",
+    "hash": "88ad50b28196fc525fada68d05b6c9a2ecbb9c43",
+    "en": "Destroy the Zanzibar-class cruiser."
+  },
+  {
+    "id": "boot:12af7c",
+    "hash": "1d8c0d3eaa9b7002b4aaf7981d52b4f828f760a6",
+    "en": "Zeon's Australian forces have begun retreating to space.\nDestroy the Zanzibar under repair to cut off their escape."
+  },
+  {
+    "id": "boot:12aff8",
+    "hash": "0508621adda5c41e73cabae9c80049d79c05c2d8",
+    "en": "The Devil's Coffin"
+  },
+  {
+    "id": "boot:12b024",
+    "hash": "dd934d2b2c59b2191f787ef48f1981798ec67fce",
+    "en": "Destroy only the Gallop's weapons.\nDestroy the enemy mobile suits."
+  },
+  {
+    "id": "boot:12b058",
+    "hash": "71ad802ffe3b4a75981c08f961a8b90f3f5b344a",
+    "en": "Disarm and capture the Gallop carrying the Astaroth bio-weapon.\nDo not destroy the hull or the weapon will be released."
+  },
+  {
+    "id": "boot:12b0e4",
+    "hash": "d139d961c3713876b48cdf66dde9dfeaeb69bf1e",
+    "en": "Treaty Violation"
+  },
+  {
+    "id": "boot:12b114",
+    "hash": "0d6e519a7a2a4ae655b235b3474eff4dbb738bf1",
+    "en": "Guard the nuclear stockpile.\nDestroy the enemy mobile suits."
+  },
+  {
+    "id": "boot:12b13c",
+    "hash": "149eae73a391baea6fcdc9640257864bc02d1896",
+    "en": "A Zeon unit is closing on Torrington's nuclear facility.\nDestroy its MS and protect the base's nuclear stockpile."
+  },
+  {
+    "id": "boot:12b1c0",
+    "hash": "b274ab2c8a09b8c8097d03ad72e6a15d228196dd",
+    "en": "Sky Sniper"
+  },
+  {
+    "id": "boot:12b1f0",
+    "hash": "3dc286b215afa75861a870860519231b0554324a",
+    "en": "Escort the GM Sniper II.\nProtect it until time runs out."
+  },
+  {
+    "id": "boot:12b230",
+    "hash": "3233d908f49e2ae107ead477e890739c6a23f78b",
+    "en": "Cut off enemy supplies to Odessa ahead of our operation.\nSecure the skies over the Black Sea coast and cover your ally."
+  },
+  {
+    "id": "boot:12b2b0",
+    "hash": "f53fd6bf5611ca4b6cb751daf6198095006b111b",
+    "en": "Attack of the Three Doms"
+  },
+  {
+    "id": "boot:12b2e4",
+    "hash": "90a43219e550eb9685f918aff35a35b9f518ceb9",
+    "en": "Defend White Base from attack.\nDestroy the Black Tri-Stars."
+  },
+  {
+    "id": "boot:12b31c",
+    "hash": "cf8c8e55c5b87bb23cc73f9f2c0413512f5db481",
+    "en": "The Black Tri-Stars have landed and are nearing White Base.\nRepel them while White Base undergoes repairs."
+  },
+  {
+    "id": "boot:12b3a0",
+    "hash": "0aeefc798a2e18c4096043f9c500d767448c7545",
+    "en": "The Battle of Odessa"
+  },
+  {
+    "id": "boot:12b3d4",
+    "hash": "91ab79355f158be0c378e1a0b354e5d209169282",
+    "en": "Destroy the HLV."
+  },
+  {
+    "id": "boot:12b3e8",
+    "hash": "5ebbfe9b2742a2e6ee1be9643bd2e1ef3fd8f158",
+    "en": "Zeon is losing at Odessa. Its main force is fleeing to space.\nStorm the launch site, destroy the HLV in time and withdraw."
+  },
+  {
+    "id": "boot:12b478",
+    "hash": "4b2e7b1cd6cf4f6de1e19c13c74041e6bc03e4ef",
+    "en": "The War Moves to Space"
+  },
+  {
+    "id": "boot:12b4ac",
+    "hash": "68543e086d84c2d1560ce07e7ed4867e19d3f5e8",
+    "en": "Defend the Magellan-class battleship.\nProtect it until time runs out."
+  },
+  {
+    "id": "boot:12b4f0",
+    "hash": "0f493cf74a7e50101ca80029fa687e3196cd408d",
+    "en": "A Magellan is under attack as it prepares to pursue stragglers.\nProtect it from enemy mobile suits until launch."
+  },
+  {
+    "id": "boot:12b574",
+    "hash": "c6c84ce7dca0fe75a5bcb4b90837e98213e7c7eb",
+    "en": "A Knight's Wish"
+  },
+  {
+    "id": "boot:12b59c",
+    "hash": "dcf102a3eb34f222fb960815af8a937ae271dd9d",
+    "en": "Pursue the Gallop-class land ship."
+  },
+  {
+    "id": "boot:12b5bc",
+    "hash": "fd8cb71a28a8ab9bafbd414540dd311b5e26f27e",
+    "en": "A Gallop fleeing Odessa was spotted in the Kishinev district.\nWatch its escorts and destroy it before it reaches Zeon lines."
+  }
+]

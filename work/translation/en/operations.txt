@@ -1,0 +1,138 @@
+12dc84 The Gates Open
+12dcac Find the switch and open the bulkhead.
+12dcd0 We've entered Jaburo and are preparing to attack Federation HQ.|Open the bulkhead around the base core to clear a path.
+12dd68 Destroy Federation headquarters.
+12dd88 We're launching a full assault on Federation HQ in Jaburo.|Find and destroy the command center to cut off their command chain.
+12de04 Central American Supply Line
+12de34 Protect the Gallop land ship.|Escort it out of the combat zone.
+12de6c We're dropping on Jaburo to regain ground lost at Odessa.|Escort the drop force from California Base.
+12def0 Approaching Footsteps
+12df24 Defend the arsenal.|Destroy all enemy mobile suits.
+12df58 The enemy infiltrated California Base during the drop.|Protect the weapons for the Jaburo assault and wipe them out.
+12dfd4 Well done, Woody!
+12e010 Something feels different inside Federation HQ at Jaburo.|It's unsettling, but we still have a base to capture.
+12e090 Space on Fire
+12e0c4 Defend the fortress entrance.|Destroy all enemy mobile suits.
+12e0f8 Defend the fortress entrance.|Destroy the Federation fleet.
+12e130 The Federation is attacking A Baoa Qu, our last line of defense.|Destroy all enemy warships and mobile suits. Hold the line.
+12e1bc Defend fortress headquarters.|Destroy all enemy mobile suits.
+12e1ec Federation forces have breached A Baoa Qu.|Clear the fortress of enemy units and defend headquarters.
+12e278 Destroy all enemy mobile suits.|Destroy all enemy ships.
+12e2a4 Destroy the MC Gundam.
+12e2c0 Both sides have suffered heavy losses. Command orders us to fight on.|Destroy the remaining Federation forces.
+12e344 After the Theft
+12e36c Protect Blue Destiny Unit 2.|Destroy all enemy mobile suits.
+12e39c We've captured a valuable EXAM unit from the Federation.|Join it and wipe out the mobile suits in pursuit.
+12e424 The Thoroughbred Duo
+12e454 A warship outside the main battle at A Baoa Qu may be a reinforcement.|Pursue it at once and eliminate the enemy.
+12e4cc Overcoming Grief
+12e500 Destroy the Federation fleet.|Destroy all enemy mobile suits.
+12e534 An enemy ship is closing on our warship bound for A Baoa Qu.|Destroy it and its forces before our ship comes within range.
+12e5b8 Infiltrate Gryps
+12e5e4 Enter the Green Noa residential area.|Use the switches to open the shutters.
+12e624 The Titans are testing new mobile suits inside Gryps.|Infiltrate Gryps and investigate the tests.
+12e6a8 The Black Gundam
+12e6d4 Protect the stolen Gundam Mk-II.|Destroy all pursuers.
+12e714 A boy who hates the Titans has taken the new Gundam.|Protect him and escape Gryps together.
+12e788 Far Side of the Moon
+12e7b0 Escort the Argama out of the combat zone.
+12e7d8 The AEUG warship Argama has left the lunar city of Amman.|Intercept the Titans' mobile suits and protect the Argama.
+12e858 Clashing Ambitions
+12e884 Destroy the Alexandria-class warship.
+12e8a8 The Titans are massing to disrupt the Jaburo drop.|Repel their mobile suits and the Alexandria to stop them.
+12e93c Free from Gravity
+12e970 As overcrowding drove humanity into space, pioneers gathered on the Moon.|Fight on to turn the eyes of those bound to Earth toward space.
+12ea08 Winds of Jaburo
+12ea34 Destroy base headquarters.
+12ea4c Our drop succeeded and our troops have entered Federation HQ.|Destroy the base facilities to finish the operation.
+12eac8 How to Fly
+12eaf0 Federation mobile suits are over the Bahamas.|Launch from the air on a Dodai Kai and wipe them out.
+12eb6c Audhumla's Escape
+12eba0 Escort the Audhumla out of the combat zone.
+12ebc0 Amuro Ray, hero of the One Year War, has left Federation custody for Karaba.|Escort the Audhumla and Amuro to safety.
+12ec48 Hong Kong City
+12ec78 Destroy the Psycho Gundam.
+12ec94 An unidentified giant mobile armor has appeared in Hong Kong.|Drive it off before it destroys the city.
+12ed0c Before the Storm
+12ed3c Protect the Audhumla.|Destroy the enemy mobile suits.
+12ed68 A Federation patrol spotted the Audhumla and attacked.|Launch on a Dodai Kai and defend the ship.
+12ede0 Storm over Kilimanjaro
+12ee18 Destroy the Marasai.
+12ee2c Kilimanjaro is the Titans' largest stronghold on Earth.|Support Karaba's assault on the base and strike the Titans.
+12eec0 Stop the stolen|Gundam Mk-II.
+12eee8 Wipe out the enemy mobile suits.
+12ef00 The stolen Gundam Mk-II is escaping with AEUG mobile suits.|Clear the colony of AEUG forces and recover the Gundam Mk-II.
+12efa4 Destroy the Argama before it escapes.
+12efc0 We spotted the AEUG flagship Argama leaving Amman.|Attack and sink it before it leaves lunar space.
+12f040 Rebels in the Shadows
+12f070 Find and protect allied mobile suits.|Destroy enemy mobile suits.
+12f0a0 AEUG rebels are gathering in an abandoned port at Side 1.|Enter the port and suppress them on sight.
+12f118 Breakthrough in Space
+12f14c Protect the Alexandria-class warship.|Destroy enemy mobile suits.
+12f184 The AEUG plans a drop on Federation HQ in Jaburo.|Cover the Alexandria as it moves to block the drop and wipe out the AEUG.
+12f224 AEUG drop troops are already inside Jaburo.|Hold positions around headquarters and intercept their suits.
+12f298 The Price of Carelessness
+12f2cc Deliver supplies to the target area.|Destroy all enemy mobile suits.
+12f304 A transport ran aground off the US West Coast, scattering supplies.|Recover them and watch for AEUG raiders.
+12f38c Cut Off the Escape
+12f3bc Destroy the Audhumla.|Destroy the enemy mobile suits.
+12f3e8 Captain Amuro escaped Federation custody and joined Karaba.|Shoot down the Garuda-class Audhumla to capture him.
+12f47c Protect the Psycho Gundam.|Destroy enemy mobile suits.
+12f4ac AEUG and Karaba members are hiding in Hong Kong.|Support the Psycho Gundam and eliminate the enemy.
+12f544 Destroy the Audhumla.
+12f55c The Audhumla is over the Red Sea and still appears to aid the AEUG.|Hurry there and destroy the ship and its mobile suits.
+12f5f8 AEUG mobile suits have dropped near Kilimanjaro Base.|Support the Psycho Gundam and wipe out the AEUG and Karaba forces.
+12f680 Earth in Our Hands
+12f6b0 Steel giants sense the human lust for battle and storm the jungle.|Fight to reclaim Earth from those who made the colonies their home.
+12f74c Duel in the Ruins
+12f770 Free-for-All
+12f77c Four players compete|on separate teams.
+12f7a4 Master of the Cliffs
+12f7cc Desert Duel
+12f7f4 Warriors of Odessa
+12f820 Ruler of the Seas
+12f848 War-Torn Beach
+12f870 Jungle Survival
+12f8b0 Battle in the Abyss
+12f8f4 Frozen Battlefield
+12f920 City at War
+12f950 Lost in the Void
+12f980 Battle in a Vacuum
+12f9b8 Sealed Battlefield
+12f9ec Showdown in the Depths
+12fa14 Wasteland Duel
+12fa48 War in the Wasteland
+12fa70 Blockade - Desert
+12fab0 Hunting
+12fac0 Destroy enemies fleeing the battlefield.|The player with the most kills wins.
+12fb04 Blockade - Mountain Base
+12fb2c Blockade - Islands
+12fb50 Blockade - Jungle
+12fb74 Blockade - Moon
+12fb98 Blockade - Snowy Peaks
+12fbbc Blockade - Colony Wall
+12fbe8 Dead Men's Cargo - City
+12fc20 Container Run
+12fc30 Take containers to your base.|The team with the most wins.
+12fc6c Dead Men's Cargo - Fortress
+12fc90 Giant in the Sands
+12fcd0 Big Target - Earth
+12fcec Team up to destroy|large weapons and warships.
+12fd18 Warship Corridor
+12fd40 A Ship on the Moon
+12fd7c Big Target - Space
+12fd98 Terror of Solomon
+12fdd0 Score for kills within the time limit|and for defeating every scheduled MS.
+12fe84 MS Parade
+12fe98 Team up to destroy|waves of enemy mobile suits.
+12fee0 Cover the Guntanks in the city.|Wipe out the advancing enemy force.
+12ff38 Deliver containers to the pickup point.
+12ff58 Take containers to the pickup point.|Guard the Gaw during recovery.
+12ff90 Recover and deliver the parts left behind|when we evacuated the outpost.
+12ffec Defend the Magellan-class battleship.|Protect it until launch.
+130030 Hold off the enemy until the Magellan|is ready to launch and see it safely off.
+130090 Rebels have breached Federation HQ.|Stand by near HQ and intercept them.
+1300ec Destroy Zeon's mobile suits.|Use the switches to open shutters.
+130128 Cover the allied breach of the fortress.
+130144 The gates of A Baoa Qu are open.|Wipe out all mobile suits inside.
+13019c A patrol spotted the Audhumla.|Launch from the air and prepare to intercept.

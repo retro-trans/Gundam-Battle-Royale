@@ -1,0 +1,57 @@
+122ce8 An ace pilot who flies the Gundam.|His Newtype powers begin to awaken.
+122d34 The Guncannon pilot.|His sarcasm can rub people the wrong way.
+122d78 The Guntank's gunner and pilot.|He feels inferior to Amuro.
+122dc8 Leader of the Kojima Battalion's 08th Team.|He pursues his ideals relentlessly.
+122e14 A test pilot with the G-4 unit.|She helped fine-tune the Alex.
+122e60 Leader of the Delta special forces team.|A flexible thinker with sound judgment.
+122eac Led the design of Gundam Unit 6.|Calm and collected, yet hot-tempered.
+122ef8 A pilot in the independent mechanized unit.|Entrusted with testing the EXAM system.
+122f48 A pilot in the 16th Independent Squadron.|A seasoned fighter who keeps a cool head.
+122f94 Gundam Unit 5's dedicated pilot.|Skilled but prone to reckless moves.
+122fe0 One of Zeon's finest aces.|Feared as the Red Comet.
+123028 A veteran known as the Blue Giant.|Excels at guerrilla warfare and close combat.
+123074 A decorated officer awarded the Zeon Cross.|Leads the Black Tri-Stars.
+1230c0 Daughter of Zeon's noble Sahalin family.|Test pilot for the Apsaras.
+123108 A rookie in the Cyclops Team.|He challenges the Alex in a Zaku II Kai.
+123154 A proud warrior loyal to the Sahalin family.|His skill in the Gouf is legendary.
+1231a0 A skilled commander of Zeon's foreign legion.|He puts his troops' survival first.
+1231e8 A self-styled knight of Zeon.|He has a deep hatred of Newtypes.
+123238 An ace known as the White Wolf.|He served as Vice Admiral Dozle's bodyguard.
+123280 An ace of the Chimera Corps.|His red suit earned him the name Crimson Lightning.
+1232d0 A young woman with immense Newtype gifts.|She sank two warships in her first battle.
+12331c Commander of the Space Attack Force at Solomon.|He shot down an MS while inspecting the front.
+123368 Joined the AEUG after stealing the Gundam Mk-II.|He has exceptional Newtype abilities.
+1233c0 A pilot of the highest caliber.|He helped found the AEUG.
+123408 A former ace held under house arrest as a threat.|He escaped by transport and joined Karaba.
+123458 Left the Titans to join the AEUG.|Intelligent and an excellent pilot.
+1234a4 A talented pilot with the Titans.|A proud elite officer.
+1234ec The fourth enhanced human at Murasame Labs.|She fights to recover her lost memories.
+123538 An ambitious and cunning strategist.|He has extraordinary Newtype powers.
+123584 A skilled Earth Federation commander.|He is also an exceptional pilot.
+123730 Alice Springs
+123744 Odessa
+123750 Karakum Desert
+123760 California
+123774 Kyrgyzstan
+123784 Grand Canyon
+123798 Gobi Desert
+1237a4 San Jose
+1237b0 Jaburo Underground Base
+1237c4 Singapore
+1237d4 Cebu Island
+1237dc Taklamakan Desert
+1237f0 Texas
+1237fc New York
+12380c Havana
+123814 Bangkok
+123820 Florida
+12382c Belfast
+12383c Lhasa
+123844 Lisbon
+123850 Lithuania
+12385c Libyan Desert
+123868 Hong Kong
+123870 Chongqing
+123878 Shanghai
+123880 Southeast Asian Jungle
+123894 South American Jungle

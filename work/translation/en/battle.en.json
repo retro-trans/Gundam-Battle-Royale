@@ -1,0 +1,357 @@
+[
+  {
+    "id": "boot:14c9c8",
+    "hash": "eada42b5db5909a6d0d71ad531f2f977c0cac735",
+    "en": "Save data."
+  },
+  {
+    "id": "boot:14a6fc",
+    "hash": "53a52bb09c95b2eb845ce09ee8dfba702518e243",
+    "en": "Retry the mission?\nAre you sure?"
+  },
+  {
+    "id": "boot:14a728",
+    "hash": "07f50e81b6d3b359666d5a706cc7ac25569a7b34",
+    "en": "Return to mission select?\nAre you sure?"
+  },
+  {
+    "id": "boot:14a758",
+    "hash": "0eba4360e2f1be66a62fa3e5b98feb2bcca55a83",
+    "en": "Return to briefing?\nAre you sure?"
+  },
+  {
+    "id": "boot:14a788",
+    "hash": "22d6cb30ffc0e82590e7e5e81d4c60b748b9ab8f",
+    "en": "Returning to the title without saving\nwill erase your progress.\nReturn to the title?"
+  },
+  {
+    "id": "boot:14a8c0",
+    "hash": "7a103be8003ce94884fc1b862191d9daf01ff46f",
+    "en": "Resume battle."
+  },
+  {
+    "id": "boot:14a8d4",
+    "hash": "a0cfa1994dd4ea0aaa7be15035a74319869aab23",
+    "en": "Restart this mission."
+  },
+  {
+    "id": "boot:14a8f8",
+    "hash": "149ceab1c80f62552700b6597fd1ab927dacb986",
+    "en": "Return to briefing."
+  },
+  {
+    "id": "boot:14a918",
+    "hash": "670a17b6380e121eaff1938da312c70d13324875",
+    "en": "Return to mission select."
+  },
+  {
+    "id": "boot:14a938",
+    "hash": "3fa23668e6e56f1aa526c7c4eb26c8c6e046cb21",
+    "en": "Return to the title."
+  },
+  {
+    "id": "boot:147c20",
+    "hash": "68103523788347aee882e2b1f51164914927dcba",
+    "en": "Federation guest pilots\ncan now gain levels."
+  },
+  {
+    "id": "boot:147c58",
+    "hash": "18c0e1076cc0ae55da7daaac2d443b3425a18c7c",
+    "en": "Zeon guest pilots\ncan now gain levels."
+  },
+  {
+    "id": "boot:147c90",
+    "hash": "d134e197ab91cd25bf1bb8f552b00708bd9413ec",
+    "en": "AEUG guest pilots\ncan now gain levels."
+  },
+  {
+    "id": "boot:147cc8",
+    "hash": "dcec9460378f59b49f896cbbad9223c3269dc0f2",
+    "en": "Titans guest pilots\ncan now gain levels."
+  },
+  {
+    "id": "boot:147d04",
+    "hash": "17f194cdf722248c4c1c5e1370f4074b702ac488",
+    "en": "Simulator Mode unlocked.\nUse any battlefield in Vs Mode."
+  },
+  {
+    "id": "boot:147d54",
+    "hash": "c957705c8216281c783014a1ea0acff05374ce71",
+    "en": "Hunting Mode unlocked.\nCapture enemy units in battle."
+  },
+  {
+    "id": "boot:147da8",
+    "hash": "918c756bca59ecbe827e0319a70eb7cc233fe48d",
+    "en": "All pilots can now\nreach level 99."
+  },
+  {
+    "id": "boot:147dec",
+    "hash": "f7f9e25691882586cad178aaf5bc9651c4fc0404",
+    "en": "Mobile suits can now\nbe tuned to level 99."
+  },
+  {
+    "id": "boot:147e2c",
+    "hash": "1fc18754ecd13d6ce8362dd4ea06006bba110609",
+    "en": "AEUG units can now\ndeploy in\nUC 0079 missions."
+  },
+  {
+    "id": "boot:147e6c",
+    "hash": "46e8386100c067a53d15d85ef722fca7824218a6",
+    "en": "UC 0079 units can now\ndeploy in\nAEUG missions."
+  },
+  {
+    "id": "boot:147eb0",
+    "hash": "5cf661db119d64df1af9e8daf0b13448423822a4",
+    "en": "Titans units can now\ndeploy in\nUC 0079 missions."
+  },
+  {
+    "id": "boot:147ef4",
+    "hash": "79a04b7355ad0ecad0e4f6c128dfe8f13dcf92e5",
+    "en": "UC 0079 units can now\ndeploy in\nTitans missions."
+  },
+  {
+    "id": "boot:147f3c",
+    "hash": "a724d654020fb6e638e933b21a1d9801a0d73809",
+    "en": "Increases the damage you can take."
+  },
+  {
+    "id": "boot:147f6c",
+    "hash": "6e942f03b09edecd2637c5715206a77cf321e87a",
+    "en": "Reduces staggering when hit."
+  },
+  {
+    "id": "boot:147f98",
+    "hash": "3387417efcc568d70672e85a6788fc93dce1599c",
+    "en": "Increases movement speed."
+  },
+  {
+    "id": "boot:147fb8",
+    "hash": "772b8375bb1faebe6b11101dafc0dc932775f247",
+    "en": "Extends the time you can use thrusters."
+  },
+  {
+    "id": "boot:147ffc",
+    "hash": "8bc5319d1db8e210fa79296d17018122e6a5e606",
+    "en": "Increases speed while boosting."
+  },
+  {
+    "id": "boot:148030",
+    "hash": "7ad2f101057f069223d2e8794251c672f38dfab0",
+    "en": "Extends your lock-on range."
+  },
+  {
+    "id": "boot:148074",
+    "hash": "aa3df7bbfdded8358342329488db76a64ed79896",
+    "en": "Shortens recovery time after landing."
+  },
+  {
+    "id": "boot:1480a8",
+    "hash": "063dd7923e45583b47231b9e8f1dae4d341b111e",
+    "en": "Lets your unit turn faster."
+  },
+  {
+    "id": "boot:1480e4",
+    "hash": "906abd08f29563f8f25c37e8fe60c5a16769e19e",
+    "en": "Increases ranged damage."
+  },
+  {
+    "id": "boot:148108",
+    "hash": "c28f3a80140e99b1794ddf43dc359e564c50f4a8",
+    "en": "Improves ranged accuracy."
+  },
+  {
+    "id": "boot:14812c",
+    "hash": "c7e2a966911165933d5fb1a4fa47899322867516",
+    "en": "Increases melee damage."
+  },
+  {
+    "id": "boot:148150",
+    "hash": "d378961aee586154a98d4ceb28d6d1d9f1c8f548",
+    "en": "Improves melee accuracy."
+  },
+  {
+    "id": "boot:1238a4",
+    "hash": "83a46aa95a349a087f1290ebf210e44284f0aa54",
+    "en": "Gundam"
+  },
+  {
+    "id": "boot:1238f0",
+    "hash": "a2c0fc740829e658dea8bc76d76c3f512bab8f6d",
+    "en": "Amuro's Gundam Unit 2.\nFeared as the Federation's White Devil."
+  },
+  {
+    "id": "boot:123934",
+    "hash": "dcf301acbc6a575bd607642c408817e373a16bc4",
+    "en": "The basis for many Gundam variants.\nExcels with beam weapons, conventional arms and melee attacks."
+  },
+  {
+    "id": "boot:1239a4",
+    "hash": "04d79cc302dad4143b389f1a74bae789f5b15135",
+    "en": "Prototype Gundam"
+  },
+  {
+    "id": "boot:1239dc",
+    "hash": "5d0dbac3e7033b1dc9de4c317acd21d3ca8c76df",
+    "en": "Gundam Unit 1, built under Project V.\nA Federation combat prototype."
+  },
+  {
+    "id": "boot:123a28",
+    "hash": "84e9a59df6e6085441c8d2270d14220fa050f09e",
+    "en": "Slightly weaker than the Gundam overall.\nThe Gundam Hammer replaces the beam saber."
+  },
+  {
+    "id": "boot:123a90",
+    "hash": "05e0cffc3a1bc50a2b5274262318fd7e3c277977",
+    "en": "Gundam (MC)"
+  },
+  {
+    "id": "boot:123abc",
+    "hash": "531dfb257c243c0afe33c2d49bc73d2730889791",
+    "en": "An upgraded Gundam Unit 2.\nIts response time is greatly improved."
+  },
+  {
+    "id": "boot:123b0c",
+    "hash": "46ea5c4f94dfb98c9ffbb55ed02f9bcaac0fa6ec",
+    "en": "Magnetic coating greatly improves mobility.\nIt wields twin beam sabers and fires two hyper bazookas for its special."
+  },
+  {
+    "id": "boot:123b98",
+    "hash": "b3f762a253d1e1a7203c3715975d455b463feecc",
+    "en": "G-3 Gundam"
+  },
+  {
+    "id": "boot:123bc0",
+    "hash": "94c998a55a33f71cb77acd76de2d5d998e1824cf",
+    "en": "A test unit for magnetic coating.\nMuch faster response time."
+  },
+  {
+    "id": "boot:123c04",
+    "hash": "88586b55f94571484255131f2a7eb23cbed47341",
+    "en": "An all-around upgrade to the Gundam.\nIts beam javelin can reach distant foes."
+  },
+  {
+    "id": "boot:123c60",
+    "hash": "e7909f21475092309c004e3afa9fedf53b29fd4c",
+    "en": "Guncannon"
+  },
+  {
+    "id": "boot:123c8c",
+    "hash": "87409a4a29398a2671bc918d2cb02d665102dac3",
+    "en": "Developed under Project V.\nBuilt for midrange fire and sniping."
+  },
+  {
+    "id": "boot:123cd0",
+    "hash": "0f55e4e3aae21e5c8b3318260cab28c95a1ca5b1",
+    "en": "Switch between the beam rifle and cannons as needed.\nPress Up to change the cannon arc and fire over cover."
+  },
+  {
+    "id": "boot:123d50",
+    "hash": "360c350e94925a8986d35abd149af2c5c9c1c15f",
+    "en": "Guntank"
+  },
+  {
+    "id": "boot:123d74",
+    "hash": "b80a3596c830f23a9a06e98ec9d52399460fc111",
+    "en": "Developed under Project V.\nBuilt for long-range fire support."
+  },
+  {
+    "id": "boot:123db8",
+    "hash": "e4851ff98920efd8288532543751893c833a4e75",
+    "en": "Slow and poor in melee, but its firepower is outstanding.\nIts special works well against units immune to beams."
+  },
+  {
+    "id": "boot:123e48",
+    "hash": "3d0ea018981b686918fbc310b6655e235b405614",
+    "en": "Based on the RX series.\nThe Federation's main mass-produced mobile suit."
+  },
+  {
+    "id": "boot:123e94",
+    "hash": "36f31343f9e70d3833636bd434889218cd9b1046",
+    "en": "Weak overall, but it can switch between a beam spray gun and a bazooka.\nWith tuning, it can be surprisingly effective."
+  },
+  {
+    "id": "boot:123f04",
+    "hash": "beb0b2acb662afc2e428113c8a84742955bc89d0",
+    "en": "GM (White Dingo)"
+  },
+  {
+    "id": "boot:123f24",
+    "hash": "3df45cca79d1e459cf18840f61c31f147741c2fb",
+    "en": "Used by the White Dingo special MS unit.\nPainted in the unit's colors."
+  },
+  {
+    "id": "boot:123f70",
+    "hash": "ac87abf6a79cfab9139e388d4f33b7030db547d9",
+    "en": "A minor upgrade to the GM.\nIt adds a fourth melee hit and slightly higher attack power."
+  },
+  {
+    "id": "boot:123fe4",
+    "hash": "fef7fd65b52555e6e864919eeaa67cae70c8cf87",
+    "en": "Ground GM"
+  },
+  {
+    "id": "boot:12400c",
+    "hash": "bdc58ce890a04c1dba6fef49b328e62ca7a0c301",
+    "en": "An early production Federation prototype.\nDesigned for ground combat."
+  },
+  {
+    "id": "boot:12404c",
+    "hash": "ef9cb59278672f3f496f765d48fd77bea386212a",
+    "en": "Weak like the GM, but it has a guided missile launcher.\nIts secondary weapon is a hand grenade, rare for Federation suits."
+  },
+  {
+    "id": "boot:1240cc",
+    "hash": "e6991682cf622ce68578fcb237e729ac38a23b71",
+    "en": "Ground Gundam"
+  },
+  {
+    "id": "boot:1240fc",
+    "hash": "19e3f27d8b81c95e8d0f105e3ed68e19c32bdd4e",
+    "en": "Built from surplus RX-78 parts.\nAn early production Gundam prototype."
+  },
+  {
+    "id": "boot:12413c",
+    "hash": "35074be87563defbb603d251e1246ea0689c6076",
+    "en": "Strong and well armed, but ground only.\nThe 180mm cannon can fire high arcs and deal devastating damage."
+  },
+  {
+    "id": "boot:1241bc",
+    "hash": "47a43a086f65bbe9697a0fcff721250b108ba2c8",
+    "en": "Ground Gundam (GM Head)"
+  },
+  {
+    "id": "boot:1241f0",
+    "hash": "fff97e077b409121c480af92ce3d63497a7f56dd",
+    "en": "A shortage of spare parts led to\nthe use of a GM head."
+  },
+  {
+    "id": "boot:124234",
+    "hash": "d0cf4b63aeeed83a56fd09a1644097ea6d70b5b4",
+    "en": "Same weapons as the Ground Gundam, but slightly weaker.\nIts special attack fires a burst instead of a single shot."
+  },
+  {
+    "id": "boot:1242b8",
+    "hash": "18716e74aa4904e00332c353252410267492534a",
+    "en": "Gundam Ez8"
+  },
+  {
+    "id": "boot:1242ec",
+    "hash": "632136807a736224343d47df72429ff631dccef8",
+    "en": "A Ground Gundam rebuilt after heavy damage\nin battle with the Apsaras II."
+  },
+  {
+    "id": "boot:19cd3c",
+    "hash": "e8b0ff4cafbf3bf17696df276c41f4f4a32fa4c5",
+    "en": "Delete save data?"
+  },
+  {
+    "id": "boot:19cd5c",
+    "hash": "8bf2faa4378c42a2937185c1fe2b40c0a6988c90",
+    "en": "Saving system data.\nDo not remove the Memory Stick."
+  },
+  {
+    "id": "boot:19cda8",
+    "hash": "825917f487d5ab3c504ae3c1f6869426e2141b1a",
+    "en": "Loading system data.\nDo not remove the Memory Stick."
+  }
+]

@@ -1,0 +1,62 @@
+148254 Pick
+14825c OK
+148264 Back
+1482e4 %s|is now available.
+148300 Enemy unit acquired.
+14831c New campaign unlocked.
+14833c New mission unlocked.
+14835c %s promoted|from %s to %s.
+1483cc Choose a mobile suit.
+1483e8 Choose a pilot.
+148408 Deploy.
+148424 Start the battle?|Are you sure?
+148448 Can't deploy.
+148464 Choose a mission.
+148484 Go
+14848c MS Tune
+14849c Pilot Status
+1484d4 Choose a stat to tune.
+148528 Arms
+148530 Tune
+14853c Unit
+148548 Level
+148554 Weapons
+148574 Returning to the title without saving|will erase your progress.|Return to the title?
+14bdb4 Connecting.
+14bdc4 Player %d left.|Network battle canceled.
+14bed8 Ranged
+14bee0 Melee
+14bee8 Defense
+14bef0 Sense
+14bef8 SP
+14bf18 increased.
+14bfa0 Zeon
+14bfac AEUG
+14bfb8 Titans
+14c048 System data load canceled.
+14c09c Pilot data load canceled.|Try again?
+14c0e0 System data save canceled.|Try again?
+14c120 Retry saving pilot data?
+14c14c Save complete.
+14c164 Retry saving system data?
+122c00 Corporal
+122c14 Sergeant
+122c28 Master Sergeant
+122c40 Ensign
+122c50 Lieutenant
+122c6c Captain
+122c7c Major
+122c8c Lt. Colonel
+122ca0 Colonel
+122cb0 Vice Admiral
+122cd4 Default
+123e2c GM
+139a08 New York
+139a18 Grand Canyon
+139a2c Desert
+139a34 Odessa
+139a40 Belfast
+139a50 Island
+139a54 Jaburo Surface
+139a64 Jaburo Underground
+139a74 Moon

@@ -1,0 +1,342 @@
+me 12a93c 12aa3c 12ab44 Concept_Mission 12ac38 12ad14 12ae24 12af28 12aff8 12b0e4 12b1c0 12b2b0 12b3a0 12b478 12b574 12b638 12b754 12b81c 12b970 12ba34 12bb14 12bbf4 12bd2c 12be50 12bf20 12c008 12c0f4 12c1d4 12c28c 12c3cc 12c48c 12c598 12c68c 12c758 12c80c
+mz 12c920 12ca00 12ab44 12cbf0 12ccb8 12ae24 12ce50 12cf64 12d054 12d13c 12b3a0 12b478 12d36c 12b638 12b754 12d5d8 12d6dc 12d7b0 12d8bc 12bbf4 12be50 12db64 12dc84 12c0f4 12de04 12def0 12dfd4 12e090 12c598 12c68c 12e344 12e424 12e4cc
+ma 12e5b8 12e6a8 12e788 12e858 12e93c 12ea08 12eac8 12eb6c 12ec48 12ed0c 12ede0
+mt 12e6a8 12e788 12f040 12f118 12ea08 12f298 12f38c 12ec48 12ed0c 12ede0 12f680
+mc 12fc90 Big_Target_-_Canyon Big_Target_-_Moon Big_Target_-_Fortress 12fa70 12fb04 12fb2c 12fb50 12fb74 12fb98 12fbbc 12fbe8 12fc6c 12f680 12e93c 12b638 12ca00 12b478 12ea08 12c598 12ed0c
+mv 12f74c 12f7a4 12f7cc 12f7f4 12f820 12f848 12f870 12f8b0 12f8f4 12f920 12f950 12f980 12f9b8 12f9ec 12fa14 12fa48 Free-for-All 12fa70 12fb04 12fb2c 12fb50 12fb74 12fb98 12fbbc 12fbe8 12fc6c
+ce 1301ec 130258 1302ac 13030c Assault_on_Solomon 1303b0 130434
+cz 1304a8 130258 1302ac 1305ac Defense_of_Solomon 130660 1306d0
+ca 130754 1307c8
+ct 130754 1307c8
+cm_h05 Katakana
+cm_h06 Hiragana
+cm_h07 ABC
+cm_h08 Symbols
+cm_h09 Done
+mi_r10 Ground
+mi_r11 Space
+mi_r12 Newtype
+mi_r13 Ground/NT
+mi_r14 Space/NT
+mi_r15 No Newtypes
+mi_r16 Ground/No NT
+cm_h00 Katakana
+cm_h01 Hiragana
+cm_h02 ABC
+cm_h03 Symbols
+cm_h04 Done
+mi_p02 Armor
+mi_p03 Move
+mi_p04 Boost
+mi_p05 Type
+mi_p06 Aim
+mi_p07 Melee
+mi_p08 Guard
+mi_p09 Sense
+mi_p11 Weapons
+mi_p13 Armor
+mi_p14 HP
+mi_p15 Move
+mi_p16 Boost
+mt_ft_01 Armor
+mt_ft_02 Mobility
+mt_ft_03 Thrust
+mt_ft_04 Boost Speed
+mt_ft_05 Radar
+mt_ft_06 Balance
+mt_ft_07 Turn Speed
+mt_ft_08 Ranged Power
+mt_ft_09 Ranged Aim
+mt_ft_10 Melee Power
+mt_ft_11 Melee Aim
+mt_tp_00 Burst
+mt_tp_01 3-Shot
+mt_tp_02 Blast
+mt_tp_03 Homing
+mt_tp_04 Cannon
+mt_tp_05 Throw
+mt_tp_06 Snipe
+mt_tp_07 Flash
+mt_tp_08 Decoy
+mt_tp_09 Stun
+mt_tp_10 Single
+mt_tp_11 Shock
+mt_tp_12 Psycommu
+mt_tp_13 Melee
+re_ft_05 Aim
+re_ft_06 Melee
+re_ft_07 Guard
+re_ft_08 Sense
+vs_n00 MS Battle
+vs_n01 Target
+vs_n02 Co-op
+vs_n10 Destroyer
+vs_n11 Survivor
+vs_n14 Dopp
+vs_n20 Ruins
+vs_n21 Canyon
+vs_n22 Desert
+vs_n23 Mountain Base
+vs_n24 Naval Port
+vs_n25 Islands
+vs_n26 Jungle
+vs_n27 Underground
+vs_n28 Random
+vs_n30 3 min
+vs_n31 5 min
+vs_n32 10 min
+vs_n40 Day
+vs_n41 Dusk
+vs_n42 Night
+vs_n43 Random
+vs_n50 Clear
+vs_n51 Cloudy
+vs_n52 Rain
+vs_n53 Random
+vs_n60 Good
+vs_n61 Poor
+vs_n62 Sandstorm
+vs_n63 Random
+vs_n70 Destroyer
+vs_n71 Survivor
+vs_n76 Normal
+vs_n77 Hover
+vs_n78 Aquatic
+vs_n80 Newtype
+vs_n81 Clear
+vs_n82 Cloudy
+vs_n83 Rain
+vs_n84 Dusk
+vs_n85 Night
+vs_m00 Ruins
+vs_m01 Canyon
+vs_m02 Desert
+vs_m03 Mountain
+vs_m04 Port
+vs_m05 Islands
+vs_m06 Jungle
+vs_m07 Underground
+vs_m08 Moon
+vs_m09 Snow
+vs_m10 City
+vs_m11 Colony Wall
+vs_m12 Fortress Wall
+vs_m13 Fortress
+vs_m14 Core
+vs_m15 Gorge
+vs_m16 Co-op
+vs_m23 Points
+vs_m24 Sudden Death
+vs_mp00 Ruins
+vs_mp01 Canyon
+vs_mp02 Desert
+vs_mp03 Mountain Base
+vs_mp04 Naval Port
+vs_mp05 Islands
+vs_mp06 Jungle
+vs_mp07 Underground
+vs_mp08 Moon
+vs_mp09 Snowy Peaks
+vs_mp10 City
+vs_mp11 Colony Wall
+vs_mp12 Fortress Wall
+vs_mp13 Fortress
+vs_mp14 Fortress Core
+vs_mp15 Gorge
+vs_mp16 Wasteland
+vs_mp17 Random
+vs_mt00 Battle Royale
+vs_mt01 1P vs 2P
+vs_mt02 Tag Match (CPU)
+vs_mt03 Tag Match
+vs_mt04 Free Battle
+vs_mt05 Hunting
+vs_mt06 Container Run
+vs_mt07 Big Target - Earth
+vs_mt08 Big Target - Space
+vs_mt09 MS Parade
+vs_mt10 Co-op 1
+vs_mt11 Co-op 2
+vs_mt12 Co-op 3
+vs_mt13 Co-op 4
+vs_mt14 Co-op 5
+vs_mt15 Co-op 6
+vs_mt16 Short Campaign 1
+vs_mt17 Short Campaign 2
+vs_mt18 Short Campaign 3
+vs_mt19 Short Campaign 4
+vs_mt20 Team Battle
+vs_x00 Mode
+vs_x01 Time
+vs_x02 Tune
+vs_x03 Rules
+vs_x04 Terrain
+mt_zan Left
+mt_pt_00 Type
+mt_pt_01 Shots
+mt_pt_02 Power
+mt_pt_03 Ammo
+mt_pt_04 Reload
+v_mc16 Team A
+v_mc17 Team B
+v_mc18 Team C
+v_mc19 Team D
+v_mc21 Battles
+v_mc22 W
+v_mc23 L
+v_mc24 Draws
+v_mc25 Player
+v_mc26 Score
+v_mc27 Kills
+v_mc28 Losses
+v_mc36 Cargo
+npa_amr Amuro Ray
+npa_ema Emma Sheen
+npa_kmi Kamille Bidan
+npa_qtr Quattro Bajeena
+npe_amr Amuro Ray
+npe_crs Christina Mackenzie
+npe_eig Agar
+npe_frd Ford Romfellow
+npe_hyt Hayato Kobayashi
+npe_kai Kai Shiden
+npe_mat Matt Healy
+npe_rth Luce Kassel
+npe_sro Shiro Amada
+npe_yuu Yuu Kajima
+npt_btk Buran Blutarch
+npt_ema Emma Sheen
+npt_for Four Murasame
+npt_jld Jerid Messa
+npt_src Paptimus Scirocco
+npz_ain Aina Sahalin
+npz_bnd Bernard Wiseman
+npz_chr Char Aznable
+npz_dzl Dozle Zabi
+npz_gia Gaia
+npz_jny Johnny Ridden
+npz_ken Ken Bederstadt
+npz_lra Lalah Sune
+npz_nmb Nimbus Schterzen
+npz_nrs Norris Packard
+npz_rnb Ramba Ral
+npz_sin Shin Matsunaga
+vs_font Minutes
+gp04 Kills
+gp05 Missions
+gp06 Mission
+gp07 Score       Time       Rank
+ope_i02 ENEMY MS ARRIVE
+ope_i03 ALLIED MS ARRIVE
+ope_i04 ACE PILOT APPEARS
+ope_i05 TARGET APPEARS
+ope_i06 ALLY DESTROYED
+ope_i07 TARGET DAMAGED
+ope_i08 TARGET IN CRITICAL CONDITION
+ope_i11 TARGET ESCAPING
+ope_i12 TARGET NEAR ESCAPE
+ope_i13 1 MINUTE LEFT
+co_s00 Main
+co_s01 Melee
+co_s02 Sub
+co_s03 Boost
+co_s04 Guard
+co_s05 Lock On
+co_s06 Special Attack
+co_s07 Special Shot
+co_s08 Menu
+co_s09 Camera
+co_s11 Switch Target
+co_s12 Charge Shot
+co_s13 Charge Melee
+co_s14 Switch Weapon
+co_s15 Charge Boost
+co_s16 Hyper Mode
+co_s17 Transform
+me_help00 OK
+me_help01 Back
+me_help02 Display
+me_help03 Delete
+me_help04 Move
+cf_m00 Corporal
+cf_m01 Sergeant
+cf_m02 Master Sgt.
+cf_m03 Ensign
+cf_m04 Lieutenant
+cf_m05 Captain
+cf_m06 Major
+cf_m07 Lt. Colonel
+cf_m08 Colonel
+cf_m09 Vice Admiral
+cf_m17 Lt. Colonel
+mi_p01 HP
+mi_p10 SP
+vs_s24 Ready
+vs_s00 Join
+vs_s09 Ready
+vs_s12 No Map
+vs_enter Join Match
+gm00 Overall
+gm01 Missions
+gm02 MS Record
+gm03 Versus
+gp03 Record
+gp08 Battles
+gp09 Kills
+gp10 Wins
+gp11 Draws
+gbgm02 Char's Theme
+gbgm03 Gundam Rising
+gbgm04 Long Sleep
+gbgm05 Fear of Battle
+gbgm07 Shine in the Storm
+gbgm08 Fictitious Sky
+gbgm28 Fleet Battle
+gbgm29 Blazing Escape
+gbgm30 Half Moon Love
+gbgm31 Racing Through Space
+gbgm32 MS Battle 01
+gbgm33 MS Battle 02
+gm_ed Staff Credits
+gm_op01 Tutorial 1
+gm_op02 Tutorial 2
+gm_efsf01 Operation Odessa
+gm_efsf02 Defense of Jaburo
+gm_efsf03 Assault on Solomon
+gm_efsf04 Assault on A Baoa Qu
+gm_efsf05 Federation Ending
+gm_zeon01 Defense of Odessa
+gm_zeon02 Assault on Jaburo
+gm_zeon03 Defense of Solomon
+gm_zeon04 Defense of A Baoa Qu
+gm_zeon05 Zeon Ending
+gm_aeug01 Gryps War - AEUG
+gm_aeug02 AEUG Epilogue
+gm_tita01 Gryps War - Titans
+gm_tita02 Titans Epilogue
+cm_s05 Corporal
+ex_02 EXAM ACTIVE
+ex_03 EXAM takes over your controls. Watch your speed!
+mi_ng00 Cannot deploy
+mi_ng01 Cannot pilot
+rb_06 Good luck out there!
+rb_07 Welcome back!
+rb_08 Mission unsuccessful
+rc_04 Good luck out there!
+rc_05 Victory is yours!
+rc_06 You lost this battle.
+rc_07 Calculating results...
+o_oi00 TARGET SPOTTED
+o_oi01 TARGET SPOTTED
+o_oi02 ALLIES ARRIVE
+o_oi03 ENEMIES ARRIVE
+o_oi04 ACE PILOT ARRIVES
+opew_03 TARGET SPOTTED
+opew_04 ENEMY MS ARRIVE
+opew_05 ALLIED MS ARRIVE
+opew_06 ACE PILOT ARRIVES
+opew_07 ALLY DESTROYED
+opew_10 TARGET DAMAGED
+opew_11 TARGET CRITICAL
+opew_12 TARGET ESCAPING
+opew_13 ESCAPE IMMINENT

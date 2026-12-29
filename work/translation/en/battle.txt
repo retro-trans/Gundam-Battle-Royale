@@ -1,0 +1,71 @@
+14c9c8 Save data.
+14a6fc Retry the mission?|Are you sure?
+14a728 Return to mission select?|Are you sure?
+14a758 Return to briefing?|Are you sure?
+14a788 Returning to the title without saving|will erase your progress.|Return to the title?
+14a8c0 Resume battle.
+14a8d4 Restart this mission.
+14a8f8 Return to briefing.
+14a918 Return to mission select.
+14a938 Return to the title.
+147c20 Federation guest pilots|can now gain levels.
+147c58 Zeon guest pilots|can now gain levels.
+147c90 AEUG guest pilots|can now gain levels.
+147cc8 Titans guest pilots|can now gain levels.
+147d04 Simulator Mode unlocked.|Use any battlefield in Vs Mode.
+147d54 Hunting Mode unlocked.|Capture enemy units in battle.
+147da8 All pilots can now|reach level 99.
+147dec Mobile suits can now|be tuned to level 99.
+147e2c AEUG units can now|deploy in|UC 0079 missions.
+147e6c UC 0079 units can now|deploy in|AEUG missions.
+147eb0 Titans units can now|deploy in|UC 0079 missions.
+147ef4 UC 0079 units can now|deploy in|Titans missions.
+147f3c Increases the damage you can take.
+147f6c Reduces staggering when hit.
+147f98 Increases movement speed.
+147fb8 Extends the time you can use thrusters.
+147ffc Increases speed while boosting.
+148030 Extends your lock-on range.
+148074 Shortens recovery time after landing.
+1480a8 Lets your unit turn faster.
+1480e4 Increases ranged damage.
+148108 Improves ranged accuracy.
+14812c Increases melee damage.
+148150 Improves melee accuracy.
+1238a4 Gundam
+1238f0 Amuro's Gundam Unit 2.|Feared as the Federation's White Devil.
+123934 The basis for many Gundam variants.|Excels with beam weapons, conventional arms and melee attacks.
+1239a4 Prototype Gundam
+1239dc Gundam Unit 1, built under Project V.|A Federation combat prototype.
+123a28 Slightly weaker than the Gundam overall.|The Gundam Hammer replaces the beam saber.
+123a90 Gundam (MC)
+123abc An upgraded Gundam Unit 2.|Its response time is greatly improved.
+123b0c Magnetic coating greatly improves mobility.|It wields twin beam sabers and fires two hyper bazookas for its special.
+123b98 G-3 Gundam
+123bc0 A test unit for magnetic coating.|Much faster response time.
+123c04 An all-around upgrade to the Gundam.|Its beam javelin can reach distant foes.
+123c60 Guncannon
+123c8c Developed under Project V.|Built for midrange fire and sniping.
+123cd0 Switch between the beam rifle and cannons as needed.|Press Up to change the cannon arc and fire over cover.
+123d50 Guntank
+123d74 Developed under Project V.|Built for long-range fire support.
+123db8 Slow and poor in melee, but its firepower is outstanding.|Its special works well against units immune to beams.
+123e48 Based on the RX series.|The Federation's main mass-produced mobile suit.
+123e94 Weak overall, but it can switch between a beam spray gun and a bazooka.|With tuning, it can be surprisingly effective.
+123f04 GM (White Dingo)
+123f24 Used by the White Dingo special MS unit.|Painted in the unit's colors.
+123f70 A minor upgrade to the GM.|It adds a fourth melee hit and slightly higher attack power.
+123fe4 Ground GM
+12400c An early production Federation prototype.|Designed for ground combat.
+12404c Weak like the GM, but it has a guided missile launcher.|Its secondary weapon is a hand grenade, rare for Federation suits.
+1240cc Ground Gundam
+1240fc Built from surplus RX-78 parts.|An early production Gundam prototype.
+12413c Strong and well armed, but ground only.|The 180mm cannon can fire high arcs and deal devastating damage.
+1241bc Ground Gundam (GM Head)
+1241f0 A shortage of spare parts led to|the use of a GM head.
+124234 Same weapons as the Ground Gundam, but slightly weaker.|Its special attack fires a burst instead of a single shot.
+1242b8 Gundam Ez8
+1242ec A Ground Gundam rebuilt after heavy damage|in battle with the Apsaras II.
+19cd3c Delete save data?
+19cd5c Saving system data.|Do not remove the Memory Stick.
+19cda8 Loading system data.|Do not remove the Memory Stick.

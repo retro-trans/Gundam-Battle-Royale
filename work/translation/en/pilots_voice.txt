@@ -1,0 +1,2233 @@
+vpa_amr_000 Yeah, I'll try!
+vpa_amr_001 I'll show you!
+vpa_amr_002 There!
+vpa_amr_003 Moving out!
+vpa_amr_004 Launching!
+vpa_amr_005 Amuro, moving out!
+vpa_amr_006 Found you!
+vpa_amr_007 I see it!
+vpa_amr_008 My shield!
+vpa_amr_009 You're good!
+vpa_amr_010 There!
+vpa_amr_011 Why, you!
+vpa_amr_012 Huh?!
+vpa_amr_013 Go!
+vpa_amr_014 I won't let you!
+vpa_amr_015 There! Right there!
+vpa_amr_016 No, you don't!
+vpa_amr_017 Still here!
+vpa_amr_018 Gah!
+vpa_amr_019 Direct hit!
+vpa_amr_020 You'll pay!
+vpa_amr_021 Where are you?
+vpa_amr_022 I can still fight!
+vpa_amr_023 Why come out here?
+vpa_amr_024 An enemy!
+vpa_amr_025 Persistent, aren't you?
+vpa_amr_026 You won't get away!
+vpa_amr_027 No choice!
+vpa_amr_028 Go down!
+vpa_amr_029 Sink!
+vpa_amr_030 Enemy down!
+vpa_amr_031 Objective destroyed!
+vpa_amr_032 Target down!
+vpa_amr_033 Too slow!
+vpa_amr_034 You won't hit me!
+vpa_amr_035 Too easy!
+vpa_amr_036 Missed?
+vpa_amr_037 Tch! Shot down?
+vpa_amr_038 That's it. I'm pulling back!
+vpa_amr_039 Too late!
+vpa_amr_040 I didn't make it in time...
+vpa_amr_041 They got you?
+vpa_amr_042 They got you?!
+vpa_amr_043 What?!
+vpa_amr_044 Is this it?
+vpa_amr_045 Blast!
+vpa_amr_046 Mission complete.
+vpa_amr_047 All right, let's go home!
+vpa_amr_048 Return to base immediately!
+vpa_amr_049 This pressure...
+vpa_amr_050 A Newtype?
+vpa_amr_051 Who are you?!
+vpa_amr_052 This feeling...
+vpa_amr_053 What is it?!
+vpa_amr_054 This one's...
+vpa_ema_000 Ready to deploy at any time!
+vpa_ema_001 Emma Sheen, moving out!
+vpa_ema_002 Moving out!
+vpa_ema_003 Launching!
+vpa_ema_004 Emma, moving out!
+vpa_ema_005 Found you!
+vpa_ema_006 That one!
+vpa_ema_007 My shield!
+vpa_ema_008 You're good!
+vpa_ema_009 There!
+vpa_ema_010 Take this!
+vpa_ema_011 Ugh!
+vpa_ema_012 Got you!
+vpa_ema_013 Right there!
+vpa_ema_014 Please hit!
+vpa_ema_015 I won't let you!
+vpa_ema_016 Not yet!
+vpa_ema_017 Hah!
+vpa_ema_018 Direct hit!
+vpa_ema_019 You'll pay for that!
+vpa_ema_020 I can manage.
+vpa_ema_021 I can still fight.
+vpa_ema_022 Stay out of my way!
+vpa_ema_023 You won't get away!
+vpa_ema_024 An enemy!
+vpa_ema_025 Careless!
+vpa_ema_026 I'll try!
+vpa_ema_027 Go down!
+vpa_ema_028 Sink!
+vpa_ema_029 Enemy down!
+vpa_ema_030 Objective destroyed!
+vpa_ema_031 Target down!
+vpa_ema_032 Too slow!
+vpa_ema_033 I can't let that hit me!
+vpa_ema_034 That won't work!
+vpa_ema_035 Missed?
+vpa_ema_036 Shot down?
+vpa_ema_037 I'm pulling out!
+vpa_ema_038 Too late...
+vpa_ema_039 I didn't make it...
+vpa_ema_040 They got me!
+vpa_ema_041 They got you?
+vpa_ema_042 No more!
+vpa_ema_043 Not here...
+vpa_ema_044 Oh no!
+vpa_ema_045 Operation complete.
+vpa_ema_046 Returning to base.
+vpa_ema_047 Mission accomplished.
+vpa_ema_048 Is that...
+vpa_ema_049 Fast!
+vpa_ema_050 Who is that?
+vpa_ema_051 From where?!
+vpa_ema_052 What is it?!
+vpa_ema_053 That suit...
+vpa_kmi_000 Ready to deploy.
+vpa_kmi_001 Kamille Bidan, moving out!
+vpa_kmi_002 Launching!
+vpa_kmi_003 Mk-II, moving out!
+vpa_kmi_004 Enemy sighted!
+vpa_kmi_005 Found you!
+vpa_kmi_006 There!
+vpa_kmi_007 Enemy contact!
+vpa_kmi_008 The enemy?!
+vpa_kmi_009 What are they doing here?!
+vpa_kmi_010 Lost them!
+vpa_kmi_011 I've lost the enemy!
+vpa_kmi_012 Where'd they go?
+vpa_kmi_013 Go down!
+vpa_kmi_014 I'll do it!
+vpa_kmi_015 Hit it!
+vpa_kmi_016 You're good!
+vpa_kmi_017 I won't let you!
+vpa_kmi_018 I won't lose!
+vpa_kmi_019 Die!
+vpa_kmi_020 Direct hit!
+vpa_kmi_021 Damn it!
+vpa_kmi_022 Enemy down!
+vpa_kmi_023 If you'd stayed put, you'd still be alive!
+vpa_kmi_024 How's that?!
+vpa_kmi_025 Target destroyed!
+vpa_kmi_026 Objective destroyed!
+vpa_kmi_027 Target down!
+vpa_kmi_028 Don't underestimate me!
+vpa_kmi_029 You won't hit me!
+vpa_kmi_030 No, you don't!
+vpa_kmi_031 That won't work!
+vpa_kmi_032 You're good!
+vpa_kmi_033 Gah!
+vpa_kmi_034 Aagh!
+vpa_kmi_035 Here they come!
+vpa_kmi_036 I can't take much more!
+vpa_kmi_037 Aagh!
+vpa_kmi_038 Sorry. I have to eject!
+vpa_kmi_039 No good. I'm pulling out!
+vpa_kmi_040 Roger!
+vpa_kmi_041 Understood!
+vpa_kmi_042 Let's go!
+vpa_kmi_043 Operation complete. Returning to base.
+vpa_kmi_044 Mission failed. I'm pulling out.
+vpa_kmi_045 What is this pressure?!
+vpa_kmi_046 I hate this prickling feeling!
+vpa_kmi_047 I'm a man!
+vpa_qtr_000 I'll give it a try.
+vpa_qtr_001 Quattro Bajeena, moving out.
+vpa_qtr_002 Deploying.
+vpa_qtr_003 Launching.
+vpa_qtr_004 Quattro's unit, moving out!
+vpa_qtr_005 There!
+vpa_qtr_006 I see it!
+vpa_qtr_007 My shield!
+vpa_qtr_008 You've got some skill.
+vpa_qtr_009 Careless.
+vpa_qtr_010 There!
+vpa_qtr_011 This should do it.
+vpa_qtr_012 You're mine.
+vpa_qtr_013 I'm not finished yet!
+vpa_qtr_014 I won't allow it!
+vpa_qtr_015 Impressive.
+vpa_qtr_016 A direct hit?!
+vpa_qtr_017 Gah!
+vpa_qtr_018 Tch!
+vpa_qtr_019 Hah!
+vpa_qtr_020 They're good!
+vpa_qtr_021 Blast!
+vpa_qtr_022 Stay out of my way!
+vpa_qtr_023 Numbers alone won't beat me.
+vpa_qtr_024 Out of my way!
+vpa_qtr_025 Tch! Enemy?
+vpa_qtr_026 An enemy?!
+vpa_qtr_027 Go down!
+vpa_qtr_028 Sink!
+vpa_qtr_029 Enemy down!
+vpa_qtr_030 Target down!
+vpa_qtr_031 Objective destroyed!
+vpa_qtr_032 You won't hit me!
+vpa_qtr_033 You won't hit me that easily.
+vpa_qtr_034 Too easy!
+vpa_qtr_035 Too slow!
+vpa_qtr_036 Shot down so easily...
+vpa_qtr_037 No choice. I'm pulling back.
+vpa_qtr_038 Tch! So this is it.
+vpa_qtr_039 Too late?
+vpa_qtr_040 They got you?
+vpa_qtr_041 They got you?!
+vpa_qtr_042 What?!
+vpa_qtr_043 You've done it now.
+vpa_qtr_044 Such power...
+vpa_qtr_045 Operation complete. Returning to base.
+vpa_qtr_046 All right. Heading back.
+vpa_qtr_047 Returning to base.
+vpa_qtr_048 This pressure...
+vpa_qtr_049 A Newtype?
+vpa_qtr_050 Who are you?!
+vpa_qtr_051 It couldn't be...
+vpa_qtr_052 I don't like this.
+vpa_qtr_053 All show, no substance.
+vpe_amr_000 I won't let you!
+vpe_amr_001 I'll do it!
+vpe_amr_002 I'll show you!
+vpe_amr_003 My shield!
+vpe_amr_004 They got my shield!
+vpe_amr_005 No, you don't!
+vpe_amr_006 Ah!
+vpe_amr_007 I'll be done for at this rate!
+vpe_amr_008 Think, Amuro! What do you do?
+vpe_amr_009 Did they get me?
+vpe_amr_010 Whoa!
+vpe_amr_011 Move! Come on, move!
+vpe_amr_012 Amuro, returning to base.
+vpe_amr_013 I can't take this enemy lightly!
+vpe_amr_014 Those moves... It's Char!
+vpe_amr_015 Who are you?!
+vpe_amr_016 Who's there?! Someone's watching me!
+vpe_amr_017 Here I go!
+vpe_amr_018 There!
+vpe_amr_019 Go!
+vpe_amr_020 You're good!
+vpe_amr_021 Gah!
+vpe_amr_022 Direct hit!
+vpe_amr_023 You'll pay for that!
+vpe_amr_024 All right!
+vpe_amr_025 Objective destroyed!
+vpe_amr_026 Target down!
+vpe_amr_027 Gah!
+vpe_amr_028 Aagh!
+vpe_amr_029 Amuro here. I'm pulling out!
+vpe_amr_030 Operation complete. Returning to base.
+vpe_amr_031 Mission failed. I'm pulling out.
+vpe_amr_032 Aagh!
+vpe_amr_033 So this is the battlefield...
+vpe_amr_034 Come on! Respond a little faster!
+vpe_amr_035 I can see it! I can see how they move!
+vpe_amr_036 Oh no!
+vpe_amr_037 Where's the enemy?
+vpe_amr_038 The battleship's about to launch!
+vpe_amr_039 What do I do? At this rate...
+vpe_amr_040 A trap?!
+vpe_amr_041 Huh? What?
+vpe_amr_042 Damn it!
+vpe_amr_043 This feeling...
+vpe_amr_044 Where? Where are you?
+vpe_amr_045 You won't get away!
+vpe_amr_046 How many enemies are there?!
+vpe_amr_047 Success!
+vpe_amr_048 Too late...
+vpe_amr_049 Is that an enemy carrier? It's huge!
+vpe_amr_050 Do I have to do this?
+vpe_amr_051 Was I wrong?!
+vpe_amr_052 Are you serious?!
+vpe_amr_053 Come on, Amuro. You can do this.
+vpe_amr_054 Go down!
+vpe_amr_055 There!
+vpe_amr_056 How's that?!
+vpe_amr_057 Not yet! It's only the shield!
+vpe_amr_058 I can still fight!
+vpe_amr_059 Please hold together!
+vpe_amr_060 Found you!
+vpe_amr_061 They got you? Damn it!
+vpe_amr_062 I did it!
+vpe_amr_063 Is it over?
+vpe_amr_064 You won't get away!
+vpe_amr_065 This one's different! It's nothing like a Zaku!
+vpe_amr_066 So far, so good, but...
+vpe_amr_067 Hah!
+vpe_amr_068 Here they come!
+vpe_amr_069 One! Next!
+vpe_amr_070 Two!
+vpe_amr_071 Three!
+vpe_amr_072 Four!
+vpe_amr_073 Five!
+vpe_amr_074 Six!
+vpe_amr_075 Seven!
+vpe_amr_076 Eight!
+vpe_amr_077 Nine!
+vpe_amr_078 Ten!
+vpe_amr_079 Eleven!
+vpe_amr_080 Twelve!
+vpe_amr_999 I'll show you!
+vpe_ans_000 Anish Lofman, moving out!
+vpe_ans_001 There!
+vpe_ans_002 The enemy?!
+vpe_ans_003 Lost them!
+vpe_ans_004 Where's the enemy?
+vpe_ans_005 It's nothing...
+vpe_ans_006 They're desperate too!
+vpe_ans_007 Anish here. Enemy down! How about that?
+vpe_ans_008 Anish here. Enemy down! This'll be easy.
+vpe_ans_009 Target destroyed!
+vpe_ans_010 Target down!
+vpe_ans_011 I can see right through you!
+vpe_ans_012 You're good!
+vpe_ans_013 Anish here! I'm in a little trouble!
+vpe_ans_014 You're really making a mess of things!
+vpe_ans_015 Anish here. I'm out. The rest is up to you!
+vpe_ans_016 Anish here! It's no use! Ejecting!
+vpe_ans_017 No good! Pull back!
+vpe_ans_018 Let's wrap this up quick.
+vpe_ans_019 Mission complete. Pulling out.
+vpe_ans_020 Mission failed... Sorry.
+vpe_ans_021 Can I pull this off?
+vpe_ans_022 Nice moves, but...
+vpe_ans_023 I can still do this!
+vpe_ans_024 Take that!
+vpe_ans_025 There!
+vpe_ans_026 Hah!
+vpe_ans_027 You...!
+vpe_ans_028 Defense dropping! This is bad!
+vpe_ans_029 Hah!
+vpe_ans_030 Too easy!
+vpe_ans_031 You're good!
+vpe_ans_032 Gah!
+vpe_ans_033 You'll pay for that!
+vpe_ans_034 You think you can do as you please?!
+vpe_ans_035 I'm going down! Someone cover me!
+vpe_chr_999 Let's see what that Federation suit can do.
+vpe_crs_000 I'll just do what I can.
+vpe_crs_001 Launching!
+vpe_crs_002 Hold still!
+vpe_crs_003 I can't run away!
+vpe_crs_004 Take this!
+vpe_crs_005 I can hit them from here!
+vpe_crs_006 My shield won't hold!
+vpe_crs_007 My shield's useless now?
+vpe_crs_008 Just as I expected.
+vpe_crs_009 Gah!
+vpe_crs_010 I can't lose!
+vpe_crs_011 Please respond!
+vpe_crs_012 Ah!
+vpe_crs_013 This really is different from the simulator.
+vpe_crs_014 Mission complete. Returning to base.
+vpe_crs_015 You're strong. But I can't afford to lose either!
+vpe_crs_016 Christina Mackenzie, moving out!
+vpe_crs_017 Launching!
+vpe_crs_018 Gundam Alex, launching!
+vpe_crs_019 There!
+vpe_crs_020 Lost them!
+vpe_crs_021 I've lost sight of the enemy!
+vpe_crs_022 Where are they?
+vpe_crs_023 Go down!
+vpe_crs_024 Sink!
+vpe_crs_025 You're good!
+vpe_crs_026 I can't run away!
+vpe_crs_027 Gah!
+vpe_crs_028 A direct hit?!
+vpe_crs_029 Blast!
+vpe_crs_030 One enemy unit down!
+vpe_crs_031 Objective destroyed!
+vpe_crs_032 Target down!
+vpe_crs_033 Too easy!
+vpe_crs_034 Here they come!
+vpe_crs_035 I can't take much more!
+vpe_crs_036 Aagh!
+vpe_crs_037 Sorry! I'm falling back!
+vpe_crs_038 Operation complete. Returning to base.
+vpe_crs_039 Mission failed. Sorry, I'm falling back.
+vpe_crs_040 I'm scared, but I have to fight.
+vpe_crs_041 You'll pay!
+vpe_crs_042 Maybe there's no right answer.
+vpe_crs_043 All I can do is my part.
+vpe_crs_044 Don't underestimate a test pilot!
+vpe_crs_045 Try this!
+vpe_crs_046 Hah!
+vpe_crs_047 It's over!
+vpe_crs_048 My turn to attack!
+vpe_crs_049 Enemy spotted!
+vpe_crs_050 There! Beginning my attack!
+vpe_crs_051 They got you?!
+vpe_crs_052 What's wrong? Don't tell me...
+vpe_crs_053 The rest are over there!
+vpe_crs_054 You did well against the Alex.
+vpe_crs_055 Please hit!
+vpe_crs_056 This will finish it!
+vpe_crs_057 I can't let you do any more damage!
+vpe_crs_058 Target spotted. Moving in to attack!
+vpe_crs_059 Hah!
+vpe_eig_000 Agar here. Moving out!
+vpe_eig_001 Launching!
+vpe_eig_002 Enemy unit confirmed!
+vpe_eig_003 There you are!
+vpe_eig_004 There!
+vpe_eig_005 Lost them!
+vpe_eig_006 Lost the enemy!
+vpe_eig_007 Damn it! Where'd they go?
+vpe_eig_008 Go down!
+vpe_eig_009 That's it? My turn!
+vpe_eig_010 This is the end!
+vpe_eig_011 Not bad!
+vpe_eig_012 You've got good aim, but...
+vpe_eig_013 Direct hit!
+vpe_eig_014 W-What?! What's happening?!
+vpe_eig_015 One enemy down!
+vpe_eig_016 Fool.
+vpe_eig_017 Objective destroyed!
+vpe_eig_018 Target down!
+vpe_eig_019 Don't underestimate me!
+vpe_eig_020 You're not hitting me!
+vpe_eig_021 No, you don't!
+vpe_eig_022 Damn...
+vpe_eig_023 You're good.
+vpe_eig_024 You little...
+vpe_eig_025 Here they come!
+vpe_eig_026 This is bad!
+vpe_eig_027 Aagh!
+vpe_eig_028 Agar here! Sorry, I'm falling back! Damn it!
+vpe_eig_029 Operation complete. Returning to base.
+vpe_eig_030 Mission failed!
+vpe_eig_031 I'll shoot right through you!
+vpe_eig_032 Looks like you're getting desperate.
+vpe_eig_033 Hah!
+vpe_eig_034 Let's go!
+vpe_eig_035 Hah!
+vpe_eig_036 Damn it! I won't lose!
+vpe_eig_037 Damn... What do I do?
+vpe_eig_038 W-What?!
+vpe_eig_039 Damn you! I'll pay you back for this!
+vpe_eig_040 They got you? Impossible!
+vpe_eig_041 Enemy down!
+vpe_eig_042 Mission accomplished!
+vpe_eig_043 Take that!
+vpe_eig_044 Impossible! They've got me cornered!
+vpe_frd_000 All right, let's fight!
+vpe_frd_001 In the combat zone! Time to show my stuff!
+vpe_frd_002 I'm ready anytime!
+vpe_frd_003 Here come the pests!
+vpe_frd_004 Defenses down! Now it's getting interesting!
+vpe_frd_005 Damn it! My shield!
+vpe_frd_006 Right there!
+vpe_frd_007 Hit it!
+vpe_frd_008 Careless!
+vpe_frd_009 You've got some nerve!
+vpe_frd_010 Cocky, aren't you?
+vpe_frd_011 Good. Just minor damage.
+vpe_frd_012 Hah!
+vpe_frd_013 Damn! They got me!
+vpe_frd_014 Direct hit! I'm not done yet!
+vpe_frd_015 Now, how do I take this one on?
+vpe_frd_016 Take that!
+vpe_frd_017 Gotcha!
+vpe_frd_018 Go down!
+vpe_frd_019 Yeah! Piece of cake!
+vpe_frd_020 All right! That's a new kill record!
+vpe_frd_021 That was close!
+vpe_frd_022 Whoa! Like you'd hit me!
+vpe_frd_023 Too easy! Way too easy!
+vpe_frd_024 What? They got you?!
+vpe_frd_025 Should've stayed behind me!
+vpe_frd_026 So this is real combat...
+vpe_frd_027 I can't let it end here!
+vpe_frd_028 They got you? I'll avenge you!
+vpe_frd_029 I'm hit! I'm ejecting! Come pick me up!
+vpe_frd_030 Damn it!
+vpe_frd_031 Finally over, huh?
+vpe_frd_032 All right! Mission accomplished!
+vpe_frd_033 That's it. Heading home!
+vpe_frd_034 What the hell is that monster?!
+vpe_frd_035 A will of its own? What's going on here?
+vpe_frd_036 These guys are different. They're no pushovers!
+vpe_frd_037 I can barely breathe! What's this pressure?!
+vpe_frd_038 No holding back with this one!
+vpe_frd_039 What's this pressure? A Newtype?!
+vpe_frd_040 I'm up against a Gundam? Now we're talking!
+vpe_frd_041 That fighting spirit's got me on edge!
+vpe_frd_042 This pressure... The Red Comet? Interesting!
+vpe_frd_043 This pilot's a tough one!
+vpe_frd_044 Let's go, partner! Show 'em what we've got!
+vpe_frd_045 Let's show 'em our teamwork!
+vpe_frd_046 Yeah, that's right.
+vpe_frd_047 I know!
+vpe_frd_048 All right, we stopped the Musai somehow!
+vpe_frd_049 Let's shut that Musai up!
+vpe_frd_050 Luce!
+vpe_frd_051 On it! Hurry, Luce, or I'll get 'em all!
+vpe_frd_052 Nice work, Luce! Can't let you outdo me!
+vpe_frd_053 Luce, don't push it!
+vpe_frd_054 Luce, back me up!
+vpe_hyt_000 Why, you!
+vpe_hyt_001 Aah!
+vpe_hyt_002 My shield!
+vpe_hyt_003 Damn it! My shield's broken!
+vpe_hyt_004 Even I can handle this!
+vpe_hyt_005 What? Still more?
+vpe_hyt_006 A direct hit!
+vpe_hyt_007 Did they get you?
+vpe_hyt_008 What was that? They got you?!
+vpe_hyt_009 They got you? I'll have to manage alone!
+vpe_hyt_010 I'm the only one doing this badly. Pathetic!
+vpe_hyt_011 See? Even I can do that much!
+vpe_hyt_012 Hayato here. Enemy down!
+vpe_hyt_013 I won't hold back!
+vpe_hyt_014 What intensity! But I can fight too!
+vpe_hyt_015 Is that so?
+vpe_hyt_016 Hayato, moving out!
+vpe_hyt_017 Here I go!
+vpe_hyt_018 There!
+vpe_hyt_019 Lost them?
+vpe_hyt_020 Go down!
+vpe_hyt_021 You're good!
+vpe_hyt_022 Gah!
+vpe_hyt_023 You'll pay!
+vpe_hyt_024 Yes! I did it!
+vpe_hyt_025 Objective destroyed!
+vpe_hyt_026 Target down!
+vpe_hyt_027 No, you don't!
+vpe_hyt_028 That won't work!
+vpe_hyt_029 That won't hurt me!
+vpe_hyt_030 Gah!
+vpe_hyt_031 Aagh!
+vpe_hyt_032 Here they come!
+vpe_hyt_033 I can't take much more!
+vpe_hyt_034 Aagh!
+vpe_hyt_035 Hayato here. Sorry, I'm pulling back!
+vpe_hyt_036 Operation complete. Returning to base.
+vpe_hyt_037 Mission failed. I'm pulling out.
+vpe_hyt_038 Over there?
+vpe_hyt_039 That one?
+vpe_hyt_040 Where's the enemy?
+vpe_hyt_041 Where did they go?!
+vpe_hyt_042 Got you!
+vpe_hyt_043 You won't get away!
+vpe_hyt_044 Blast!
+vpe_hyt_045 Why, you...!
+vpe_hyt_046 Here they come!
+vpe_hyt_047 New model or not, it doesn't matter now!
+vpe_hyt_048 Please hit!
+vpe_hyt_049 How's this?!
+vpe_hyt_050 Damn it! I won't lose over this!
+vpe_hyt_051 I can fight with this much damage!
+vpe_hyt_052 Hold together! Please!
+vpe_hyt_053 Damn it! Move! Move!
+vpe_hyt_054 They got me! Is this it?
+vpe_hyt_055 Enemy! Do I have to fight?
+vpe_hyt_056 Enemy down! Even I can do that!
+vpe_hyt_057 I can do it too!
+vpe_hyt_058 Take that!
+vpe_hyt_059 Damn! Is this it?
+vpe_hyt_060 This one's fast!
+vpe_kai_000 We'll still have a home to go back to, right?
+vpe_kai_001 Heh. You've got some nerve!
+vpe_kai_002 Hit it!
+vpe_kai_003 You little...!
+vpe_kai_004 Why, you!
+vpe_kai_005 How do you like this?!
+vpe_kai_006 No way I'm letting you!
+vpe_kai_007 Even I can hold them off!
+vpe_kai_008 Whoa! My shield!
+vpe_kai_009 What a flimsy shield!
+vpe_kai_010 Whoa!
+vpe_kai_011 You've got to be kidding!
+vpe_kai_012 They got you? Just my luck.
+vpe_kai_013 Damn it! Can't I even protect my allies?
+vpe_kai_014 Maybe I am a coward.
+vpe_kai_015 Whoa! That was a close one!
+vpe_kai_016 Sometimes fear pays off.
+vpe_kai_017 I can deliver when it counts, you know.
+vpe_kai_018 I've gotta take on Char?
+vpe_kai_019 They're pretty good. I think I can take 'em.
+vpe_kai_020 Something about them gives me the creeps. Easy now.
+vpe_kai_021 How am I supposed to beat that?!
+vpe_kai_022 Kai, moving out!
+vpe_kai_023 I'm heading out!
+vpe_kai_024 Found you!
+vpe_kai_025 Where the hell'd you go?
+vpe_kai_026 Go down!
+vpe_kai_027 No, you don't!
+vpe_kai_028 I won't let you!
+vpe_kai_029 Aagh!
+vpe_kai_030 Direct hit!
+vpe_kai_031 Now you've done it!
+vpe_kai_032 Target destroyed!
+vpe_kai_033 Target down!
+vpe_kai_034 Like you'd hit me!
+vpe_kai_035 Aagh!
+vpe_kai_036 Coming at me?!
+vpe_kai_037 That's a wrap! Heading home!
+vpe_kai_038 Tch! We blew it! I'm pulling back!
+vpe_kai_039 You've had your fun!
+vpe_kai_040 Back in a coffin again?
+vpe_kai_041 Gotcha!
+vpe_kai_042 Ow!
+vpe_kai_043 Lost sight of them!
+vpe_kai_044 Getting cocky, huh?
+vpe_kai_045 Things are getting rough again. Oh, great.
+vpe_kai_046 Draw 'em in closer!
+vpe_kai_047 Blast!
+vpe_kai_048 I did it! I did it!
+vpe_kai_049 Whoever panics first loses!
+vpe_kai_050 Woo-hoo!
+vpe_kai_051 You won't get away!
+vpe_kai_052 Damn it! Not yet!
+vpe_kai_053 I'm such a klutz!
+vpe_kai_054 Whoa! I might be in trouble!
+vpe_kai_055 Whew... That was close!
+vpe_kai_056 Tch! I screwed up!
+vpe_kai_057 It's them or me!
+vpe_kai_058 They got you? Too fast! Way too fast!
+vpe_kai_059 Gotcha! Serves you right!
+vpe_kai_060 Let's go!
+vpe_kai_061 Whoa! They're aiming at me!
+vpe_kai_062 Finally over, huh?
+vpe_krn_000 Moving out!
+vpe_krn_001 Found you!
+vpe_krn_002 There!
+vpe_krn_003 What are you doing here?
+vpe_krn_004 Where'd they go?
+vpe_krn_005 Over there!
+vpe_krn_006 I'll do it!
+vpe_krn_007 Hit it!
+vpe_krn_008 You're good!
+vpe_krn_009 I won't lose!
+vpe_krn_010 Gah!
+vpe_krn_011 A direct hit!
+vpe_krn_012 Damn it!
+vpe_krn_013 One enemy down!
+vpe_krn_014 All right!
+vpe_krn_015 Objective destroyed!
+vpe_krn_016 Target destroyed!
+vpe_krn_017 Don't underestimate me!
+vpe_krn_018 No, you don't!
+vpe_krn_019 You're good!
+vpe_krn_020 Agh!
+vpe_krn_021 Here they come?
+vpe_krn_022 I can't take much more!
+vpe_krn_023 Operation complete.
+vpe_krn_024 Mission failed... Sorry! I'm falling back!
+vpe_krn_025 Impossible!
+vpe_krn_026 Not yet!
+vpe_krn_027 Come and get me!
+vpe_krn_028 Nobody asked you!
+vpe_krn_029 Where are you?
+vpe_krn_030 Tch!
+vpe_krn_031 Come on! Give me all you've got!
+vpe_krn_032 Gah!
+vpe_krn_033 You'll pay for that!
+vpe_krn_034 I'm still alive!
+vpe_krn_035 Too slow!
+vpe_krn_036 Hah!
+vpe_krn_037 With skills like that...
+vpe_krn_038 I can't take any more.
+vpe_krn_039 Damn! Ejecting!
+vpe_krn_040 The captain told us to survive!
+vpe_krn_041 Let's see what you can do.
+vpe_krn_042 Mission failed. I'm pulling out.
+vpe_krn_043 Captain?
+vpe_krn_044 Can't take any more. Falling back!
+vpe_krn_045 Captain!
+vpe_krn_046 Visual on Point Charlie.
+vpe_mat_000 Matt Healy, moving out!
+vpe_mat_001 Launching!
+vpe_mat_002 There!
+vpe_mat_003 Found you!
+vpe_mat_004 There!
+vpe_mat_005 Lost them!
+vpe_mat_006 Lost the enemy!
+vpe_mat_007 Where's the enemy?
+vpe_mat_008 Whoa!
+vpe_mat_009 There!
+vpe_mat_010 You're not getting past me!
+vpe_mat_011 Why, you!
+vpe_mat_012 Ah!
+vpe_mat_013 A direct hit!
+vpe_mat_014 Damn it!
+vpe_mat_015 One enemy down!
+vpe_mat_016 Enemy destroyed!
+vpe_mat_017 Pilot, eject!
+vpe_mat_018 Objective destroyed!
+vpe_mat_019 Target down!
+vpe_mat_020 This one's tough!
+vpe_mat_021 You won't hit me!
+vpe_mat_022 No, you don't!
+vpe_mat_023 Too easy!
+vpe_mat_024 You're good!
+vpe_mat_025 Ow!
+vpe_mat_026 W-What?!
+vpe_mat_027 Here they come!
+vpe_mat_028 I can't take much more!
+vpe_mat_029 Aagh!
+vpe_mat_030 No good! Pull back!
+vpe_mat_031 Move out! All units, follow me!
+vpe_mat_032 Mission complete. Pulling out.
+vpe_mat_033 Mission failed. Sorry.
+vpe_mat_034 I can't abandon my team!
+vpe_mat_035 Not yet!
+vpe_mat_036 Fast! But I can't afford to lose!
+vpe_nmf_000 I'm a pilot too. I'll fight!
+vpe_nmf_001 In the mission area. Proceeding with my orders.
+vpe_nmf_002 Huh?
+vpe_nmf_003 Hit it!
+vpe_nmf_004 Out of range!
+vpe_nmf_005 Got you!
+vpe_nmf_006 Hah!
+vpe_nmf_007 At this range...
+vpe_nmf_008 Focus. Focus!
+vpe_nmf_009 This attack should do it!
+vpe_nmf_010 Get ready!
+vpe_nmf_011 Take this!
+vpe_nmf_012 Cover me, please!
+vpe_nmf_013 Can any allied units cover me?
+vpe_nmf_014 Thanks for the support!
+vpe_nmf_015 I can cover you!
+vpe_nmf_016 Do you need cover?
+vpe_nmf_017 I can help. Shall I?
+vpe_nmf_018 I'll cover you!
+vpe_nmf_019 Now!
+vpe_nmf_020 I'll show you!
+vpe_nmf_021 My shield...
+vpe_nmf_022 My shield's broken!
+vpe_nmf_023 Gah!
+vpe_nmf_024 I can dodge it!
+vpe_nmf_025 I didn't see that coming!
+vpe_nmf_026 Gah!
+vpe_nmf_027 Ouch!
+vpe_nmf_028 I'm still okay!
+vpe_nmf_029 Direct hit! At this rate...
+vpe_nmf_030 Oh no!
+vpe_nmf_031 I can't take another hit!
+vpe_nmf_032 Oh, I'm out of ammo!
+vpe_nmf_033 My energy...
+vpe_nmf_034 I'm out of ammo?!
+vpe_nmf_035 They got you? No...
+vpe_nmf_036 Direct hit! Eject!
+vpe_nmf_037 Shot down?! It's up to me now!
+vpe_nmf_038 They got me! Damn it!
+vpe_nmf_039 They're too strong! Ejecting!
+vpe_nmf_040 I lost a valuable suit. Some pilot I am.
+vpe_nmf_041 I can still fight!
+vpe_nmf_042 Mission complete! We did it!
+vpe_nmf_043 I don't like fighting, but I hate losing.
+vpe_nmf_044 We won somehow. Heading home!
+vpe_nmf_045 Wow! So this is the power of a Gundam!
+vpe_nmf_046 I can make myself useful in this!
+vpe_nmf_047 This suit's about right for my skill level.
+vpe_nmf_048 Can I really fight in this suit?
+vpe_nmf_049 Feels good. I can do this.
+vpe_nmf_050 Why did you have to get in my way?
+vpe_nmf_051 This one's strong!
+vpe_nmf_052 Why do we have to fight?
+vpe_nmf_053 What...? My head hurts.
+vpe_nmf_054 Do we really need to fight each other?
+vpe_nmf_055 I'm scared... But I can't slow the others down!
+vpe_nmf_056 I hate people who enjoy fighting like that!
+vpe_nmf_057 You're strong. All the more reason to stop you!
+vpe_nmf_058 You seem like a good person. I'm sorry.
+vpe_nmf_059 If only you didn't have that power...
+vpe_nmf_060 That headache again... This feeling...
+vpe_nmf_061 I have things I need to do, too!
+vpe_nmf_062 Such a strong urge to attack... Too dangerous!
+vpe_nmf_063 I'm counting on you for support!
+vpe_nmm_000 Beginning the operation.
+vpe_nmm_001 I won't let you!
+vpe_nmm_002 A soldier sees the mission through.
+vpe_nmm_003 There!
+vpe_nmm_004 Go down!
+vpe_nmm_005 You're in my way!
+vpe_nmm_006 Stay out of my way!
+vpe_nmm_007 Die!
+vpe_nmm_008 You're not getting away!
+vpe_nmm_009 Get lost!
+vpe_nmm_010 This is it!
+vpe_nmm_011 This'll shut you up!
+vpe_nmm_012 Go!
+vpe_nmm_013 Can't you cover me?
+vpe_nmm_014 Requesting backup!
+vpe_nmm_015 I need support!
+vpe_nmm_016 I can back you up.
+vpe_nmm_017 I can cover you now!
+vpe_nmm_018 Guess I'll cover you.
+vpe_nmm_019 No complaints, all right?
+vpe_nmm_020 Firing!
+vpe_nmm_021 I'll do my part.
+vpe_nmm_022 My shield's taking damage!
+vpe_nmm_023 They got my shield!
+vpe_nmm_024 Evade!
+vpe_nmm_025 Dodged it!
+vpe_nmm_026 A textbook attack like that...
+vpe_nmm_027 Huh?
+vpe_nmm_028 What?!
+vpe_nmm_029 It's nothing!
+vpe_nmm_030 Seriously?!
+vpe_nmm_031 A direct hit?!
+vpe_nmm_032 You've got some nerve!
+vpe_nmm_033 Out of ammo!
+vpe_nmm_034 Out of energy?
+vpe_nmm_035 I wasted too many shots.
+vpe_nmm_036 Huh? Shot down?
+vpe_nmm_037 They got me? Did I slip up?
+vpe_nmm_038 What's wrong? Answer me! ...No use.
+vpe_nmm_039 Is this it?
+vpe_nmm_040 Mission failed. Guess my time's up.
+vpe_nmm_041 Here, of all places... Pathetic.
+vpe_nmm_042 I can still fight!
+vpe_nmm_043 Mission complete. Returning as planned.
+vpe_nmm_044 Well, that's about what I expected.
+vpe_nmm_045 Why do I still feel so empty after all this fighting?
+vpe_nmm_046 A Gundam? It really lives up to its reputation.
+vpe_nmm_047 Am I going to make it home in this thing?
+vpe_nmm_048 I'm a little worried, but I'll manage.
+vpe_nmm_049 I can manage with this suit.
+vpe_nmm_050 Why are you attacking me?
+vpe_nmm_051 A rookie pilot. Why are you even out here?
+vpe_nmm_052 That's a skilled pilot.
+vpe_nmm_053 Get in my way and I'll fight you.
+vpe_nmm_054 The Black Tri-Stars! Better stay sharp.
+vpe_nmm_055 Did you come here just to get shot down?
+vpe_nmm_056 You're not ready for the front lines.
+vpe_nmm_057 I'd better give this one everything I've got.
+vpe_nmm_058 A Newtype? Stay out of my head!
+vpe_nmm_059 A Gundam? Just my luck.
+vpe_nmm_060 Give me the same suit and I'll more than match you!
+vpe_nmm_061 Bigger isn't always better!
+vpe_nmm_062 It's good to have someone watching my back.
+vpe_nmm_063 Hey, don't push yourself too hard.
+vpe_rly_000 Larry here. Moving out!
+vpe_rly_001 There!
+vpe_rly_002 An enemy?
+vpe_rly_003 Oh no!
+vpe_rly_004 Lost them!
+vpe_rly_005 I can't believe I lost them!
+vpe_rly_006 Hah!
+vpe_rly_007 How's this?
+vpe_rly_008 It's over!
+vpe_rly_009 Take that!
+vpe_rly_010 You...!
+vpe_rly_011 Quite a welcome!
+vpe_rly_012 This one's pretty good!
+vpe_rly_013 Larry here. Enemy down!
+vpe_rly_014 You're mine!
+vpe_rly_015 Objective destroyed!
+vpe_rly_016 Target destroyed!
+vpe_rly_017 You've got skills!
+vpe_rly_018 How's that?
+vpe_rly_019 Too easy!
+vpe_rly_020 This one's tough!
+vpe_rly_021 Gah!
+vpe_rly_022 Damn! Did I overdo it?
+vpe_rly_023 Not yet!
+vpe_rly_024 I can't take much more!
+vpe_rly_025 Larry here. Sorry, I'm ejecting!
+vpe_rly_026 No good! Pull back!
+vpe_rly_027 Let's go!
+vpe_rly_028 Mission complete. Pulling out.
+vpe_rly_029 We failed?
+vpe_rly_030 I'll show you what I can do!
+vpe_rly_031 No hard feelings!
+vpe_rth_000 All right. Starting combat!
+vpe_rth_001 Stay sharp!
+vpe_rth_002 Whoever I face, I'm keeping my guard up!
+vpe_rth_003 My shield!
+vpe_rth_004 Defenses down. I'll have to stay mobile!
+vpe_rth_005 This won't hold!
+vpe_rth_006 Go!
+vpe_rth_007 Go down!
+vpe_rth_008 I'm hit!
+vpe_rth_009 You've got some nerve!
+vpe_rth_010 An attack like that won't stop me!
+vpe_rth_011 Damn it!
+vpe_rth_012 Damage increasing, but I can keep going!
+vpe_rth_013 You're good!
+vpe_rth_014 You really want to fight?
+vpe_rth_015 There!
+vpe_rth_016 All right!
+vpe_rth_017 Damn!
+vpe_rth_018 Fire!
+vpe_rth_019 Take that!
+vpe_rth_020 Good, I've got you!
+vpe_rth_021 Evasion successful!
+vpe_rth_022 You'll never hit me like that.
+vpe_rth_023 Sorry. I couldn't cover you.
+vpe_rth_024 Damn! They got you?
+vpe_rth_025 Even with me here...
+vpe_rth_026 Looks like it's my turn at last.
+vpe_rth_027 My suit's had it. Ejecting!
+vpe_rth_028 All right! Mission complete!
+vpe_rth_029 Battle over. Heading home.
+vpe_rth_030 No hard feelings. Tomorrow it could be me.
+vpe_rth_031 A big one! I'll take it!
+vpe_rth_032 It's fast! Watch out!
+vpe_rth_033 Looks like I've got trouble.
+vpe_rth_034 The Newtype I've heard about? Bring it on!
+vpe_rth_035 The Red Comet, huh? Let's see what you've got.
+vpe_rth_036 This one's got plenty of combat experience.
+vpe_rth_037 This tension... Is this what a Newtype feels like?
+vpe_rth_038 I can back you up anytime.
+vpe_rth_039 I'll back you up! Count on me!
+vpe_rth_040 Cover me!
+vpe_rth_041 Roger!
+vpe_rth_042 First we take down the Musai.
+vpe_rth_043 Stay sharp!
+vpe_rth_044 Yeah, I know.
+vpe_rth_045 Ford, don't let up early! You always do that.
+vpe_rth_046 You've got talent, Ford. You can't beat me yet!
+vpe_rth_047 Ford, watch it! Don't get too far ahead!
+vpe_sro_000 All right! Let's move out!
+vpe_sro_001 There!
+vpe_sro_002 Lost them!
+vpe_sro_003 Damn it!
+vpe_sro_004 Go down!
+vpe_sro_005 I'll do it!
+vpe_sro_006 Hit it!
+vpe_sro_007 You're good!
+vpe_sro_008 I won't let you!
+vpe_sro_009 Aah!
+vpe_sro_010 A direct hit!
+vpe_sro_011 No!
+vpe_sro_012 Enemy down!
+vpe_sro_013 Objective destroyed!
+vpe_sro_014 Target destroyed!
+vpe_sro_015 Don't underestimate me!
+vpe_sro_016 You're not hitting me!
+vpe_sro_017 Tch!
+vpe_sro_018 Aagh!
+vpe_sro_019 Here they come?
+vpe_sro_020 I can't take much more!
+vpe_sro_021 Ah!
+vpe_sro_022 It's no good! Fall back!
+vpe_sro_023 Operation complete. Returning to base!
+vpe_sro_024 Mission failed... Sorry! I'm falling back!
+vpe_sro_025 I'm going to live!
+vpe_sro_026 I'll pay you back double!
+vpe_sro_027 Let's give it a try.
+vpe_sro_028 I'll take that one down myself!
+vpe_sro_029 Come and get me!
+vpe_sro_030 Where is he?
+vpe_sro_031 Come on, get in my sights!
+vpe_sro_032 Damn it! Where did he go?!
+vpe_sro_033 Damn it!
+vpe_sro_034 Will it hold?!
+vpe_sro_035 Not yet!
+vpe_sro_036 I did it!
+vpe_sro_037 Come on!
+vpe_sro_038 Fire!
+vpe_sro_039 Hah!
+vpe_sro_040 Stop it!
+vpe_sro_041 Sorry! I'm falling back!
+vpe_sro_042 We're all going home alive!
+vpe_sro_043 Mission complete. 08th Team, heading back!
+vpe_sro_044 There!
+vpe_sro_045 You should've stayed put!
+vpe_sro_046 Hah!
+vpe_sro_047 Aagh!
+vpe_sro_048 My shield...
+vpe_sro_049 I won't give up!
+vpe_sro_050 He's one step ahead of me!
+vpe_sro_051 I'm a disgrace as a captain!
+vpe_sro_052 Come on! Come on!
+vpe_sro_053 Pathetic! And I told them to leave it to me!
+vpe_sro_054 Not yet! Take down their leader!
+vpe_sro_055 Is it over?
+vpe_sro_056 Go!
+vpe_sro_057 How's that?!
+vpe_sro_058 This one's an ace!
+vpe_sro_059 Yes, that's it!
+vpe_sro_060 What the hell are they after?!
+vpe_sro_061 We'll wait for him here. Everyone, stay low!
+vpe_sro_062 All right! Let's go!
+vpe_sro_063 Blast!
+vpe_tds_000 Moving out!
+vpe_tds_001 What are you doing here?
+vpe_tds_002 Lost them!
+vpe_tds_003 Where'd they go?
+vpe_tds_004 Go down!
+vpe_tds_005 I'll do it!
+vpe_tds_006 Hit it!
+vpe_tds_007 You're good!
+vpe_tds_008 I won't lose!
+vpe_tds_009 The finishing blow!
+vpe_tds_010 One enemy down!
+vpe_tds_011 All right!
+vpe_tds_012 Objective destroyed!
+vpe_tds_013 Target destroyed!
+vpe_tds_014 Don't underestimate me!
+vpe_tds_015 I won't let you!
+vpe_tds_016 What?!
+vpe_tds_017 They're coming?
+vpe_tds_018 I can't take much more!
+vpe_tds_019 Aagh!
+vpe_tds_020 Sorry! I'm falling back. Damn it...
+vpe_tds_021 No good! Pull back!
+vpe_tds_022 Let's go!
+vpe_tds_023 Operation complete. Heading back.
+vpe_tds_024 Mission failed... Sorry. I'm falling back.
+vpe_tds_025 Impossible!
+vpe_tds_026 Not yet!
+vpe_tds_027 That one?
+vpe_tds_028 What?!
+vpe_tds_029 Guess my luck's finally run out.
+vpe_tds_030 How's that?!
+vpe_tds_031 I'm no Reaper!
+vpe_tds_032 I won't lose! I refuse to lose!
+vpe_tds_033 Damn it!
+vpe_tds_034 Did I get him?!
+vpe_tds_035 Damn it!
+vpe_tds_036 Hah!
+vpe_tds_037 Is this it?
+vpe_tds_038 Unable to fight. Falling back!
+vpe_tds_039 I've hit my limit! Pulling out!
+vpe_tds_040 Trust the captain!
+vpe_tds_041 Operation complete. Returning to base.
+vpe_tds_042 Mission failed. I'm pulling out.
+vpe_tds_043 The captain always finishes what he starts.
+vpe_tds_044 What the hell is this?!
+vpe_tds_045 Captain!
+vpe_tds_046 Captain, he's here!
+vpe_tds_047 Past Point Alpha. He's alone!
+vpe_tds_048 Fast!
+vpt_btk_000 All right, let's get started.
+vpt_btk_001 Buran Blutarch, moving out!
+vpt_btk_002 Deploying!
+vpt_btk_003 Launching!
+vpt_btk_004 All right, moving out!
+vpt_btk_005 There!
+vpt_btk_006 Found you!
+vpt_btk_007 My shield!
+vpt_btk_008 Did they get my shield?
+vpt_btk_009 You're mine!
+vpt_btk_010 Hah!
+vpt_btk_011 Careless of me!
+vpt_btk_012 How's that?
+vpt_btk_013 There!
+vpt_btk_014 I won't allow it!
+vpt_btk_015 What?!
+vpt_btk_016 Not bad!
+vpt_btk_017 A direct hit?!
+vpt_btk_018 What?!
+vpt_btk_019 Blast!
+vpt_btk_020 Not yet!
+vpt_btk_021 No!
+vpt_btk_022 You can't escape my sight!
+vpt_btk_023 Come out!
+vpt_btk_024 I'll take you down here!
+vpt_btk_025 Out of my way!
+vpt_btk_026 No mercy!
+vpt_btk_027 Go down!
+vpt_btk_028 Sink!
+vpt_btk_029 Enemy down!
+vpt_btk_030 Target down!
+vpt_btk_031 Objective destroyed!
+vpt_btk_032 Too easy!
+vpt_btk_033 Too slow!
+vpt_btk_034 Dodged it!
+vpt_btk_035 My shield!
+vpt_btk_036 Shot down?!
+vpt_btk_037 Do I have to withdraw?
+vpt_btk_038 I'm falling back.
+vpt_btk_039 This is it. No choice.
+vpt_btk_040 They got you?
+vpt_btk_041 They got you?!
+vpt_btk_042 What?!
+vpt_btk_043 They got me?!
+vpt_btk_044 Me, of all people...
+vpt_btk_045 Operation complete.
+vpt_btk_046 Let's head back!
+vpt_btk_047 Good. Mission complete.
+vpt_btk_048 My Asshimar!
+vpt_btk_049 You...!
+vpt_btk_050 Me?!
+vpt_btk_051 What is it?
+vpt_btk_052 It's fast!
+vpt_btk_053 That suit...
+vpt_for_000 I'll do things my way.
+vpt_for_001 Testing me, are you?
+vpt_for_002 Moving out!
+vpt_for_003 Launching!
+vpt_for_004 Here I go!
+vpt_for_005 Found you!
+vpt_for_006 There!
+vpt_for_007 My shield...
+vpt_for_008 You're pretty good!
+vpt_for_009 There!
+vpt_for_010 Hah!
+vpt_for_011 Disappear!
+vpt_for_012 Go!
+vpt_for_013 No way I'll let you!
+vpt_for_014 You're in my way!
+vpt_for_015 What?!
+vpt_for_016 They're landing hits!
+vpt_for_017 Gah!
+vpt_for_018 Direct hit?!
+vpt_for_019 What?!
+vpt_for_020 That's nothing!
+vpt_for_021 I won't let you!
+vpt_for_022 Why come out here?
+vpt_for_023 I'll blow you away!
+vpt_for_024 If you get in my way...
+vpt_for_025 You won't get away!
+vpt_for_026 An enemy!
+vpt_for_027 Go down!
+vpt_for_028 Sink!
+vpt_for_029 Enemy down!
+vpt_for_030 Objective destroyed!
+vpt_for_031 Target down!
+vpt_for_032 Too slow!
+vpt_for_033 You won't hit me!
+vpt_for_034 That's nothing!
+vpt_for_035 It's useless!
+vpt_for_036 Shot down?!
+vpt_for_037 I'll pay you back for this!
+vpt_for_038 Time's up!
+vpt_for_039 Is this it?
+vpt_for_040 They got you?
+vpt_for_041 They got you?!
+vpt_for_042 They got me?!
+vpt_for_043 Not here...
+vpt_for_044 Blast!
+vpt_for_045 Mission complete.
+vpt_for_046 Returning to base.
+vpt_for_047 Is that all?
+vpt_for_048 This pressure...
+vpt_for_049 That's it! This feeling!
+vpt_for_050 Who are you?!
+vpt_for_051 This feeling...
+vpt_for_052 What is it?
+vpt_jld_000 Ready when you are!
+vpt_jld_001 Ready to deploy at any time!
+vpt_jld_002 Moving out!
+vpt_jld_003 Launching!
+vpt_jld_004 Jerid Messa, moving out!
+vpt_jld_005 I've got a lock on the enemy!
+vpt_jld_006 They spotted me!
+vpt_jld_007 There!
+vpt_jld_008 Enemy contact!
+vpt_jld_009 The enemy?!
+vpt_jld_010 You just waltzed right in!
+vpt_jld_011 Lost them!
+vpt_jld_012 Lost the enemy!
+vpt_jld_013 Where?!
+vpt_jld_014 Go down!
+vpt_jld_015 I'll do it!
+vpt_jld_016 Move!
+vpt_jld_017 You!
+vpt_jld_018 No, you don't!
+vpt_jld_019 I won't lose!
+vpt_jld_020 Ugh!
+vpt_jld_021 A direct hit?
+vpt_jld_022 Damn it!
+vpt_jld_023 One enemy unit destroyed!
+vpt_jld_024 Hit confirmed!
+vpt_jld_025 All right!
+vpt_jld_026 Target destroyed!
+vpt_jld_027 Objective destroyed!
+vpt_jld_028 Target down!
+vpt_jld_029 Don't underestimate me!
+vpt_jld_030 You won't hit me!
+vpt_jld_031 No, you don't!
+vpt_jld_032 That won't work!
+vpt_jld_033 Dodged it!
+vpt_jld_034 I see it!
+vpt_jld_035 Gah!
+vpt_jld_036 This can't be...
+vpt_jld_037 I can't take much more!
+vpt_jld_038 Aagh!
+vpt_jld_039 Sorry! Falling back! Damn it!
+vpt_jld_040 No good! Pull back!
+vpt_jld_041 Roger!
+vpt_jld_042 Understood!
+vpt_jld_043 Let's go!
+vpt_jld_044 Someone cover me!
+vpt_jld_045 Where's my cover?!
+vpt_jld_046 I'm going down! Someone cover me!
+vpt_jld_047 Mission complete! Heading back!
+vpt_jld_048 We failed? Time to pull out.
+vpt_jld_049 I've got a duty to fulfill as a Titan!
+vpt_jld_050 I'll be back!
+vpt_jld_051 What the hell is this awful feeling?!
+vpt_jld_052 Confirmed. Launch as soon as you're ready!
+vpt_jld_053 Take out the battleship and it's ours, right?
+vpt_jld_054 Kamille!
+vpt_jld_055 I don't want to lose! Especially not to him!
+vpt_jld_056 I'll make the first move!
+vpt_jld_057 I'll take you down one on one!
+vpt_jld_058 Don't act like you know!
+vpt_jld_059 Even a Newtype isn't Superman!
+vpt_jld_060 Power... Power is everything!
+vpt_src_000 Let's see what you can do.
+vpt_src_001 Power alone won't win a battle.
+vpt_src_002 Deploying.
+vpt_src_003 Launching.
+vpt_src_004 Shall we go?
+vpt_src_005 I see you.
+vpt_src_006 That one?
+vpt_src_007 They got my shield?
+vpt_src_008 Not bad, but...
+vpt_src_009 There!
+vpt_src_010 Hmph!
+vpt_src_011 Time for you to disappear.
+vpt_src_012 This is the end.
+vpt_src_013 How unpleasant.
+vpt_src_014 I don't like this.
+vpt_src_015 What?!
+vpt_src_016 Did that hit?
+vpt_src_017 Ah!
+vpt_src_018 A direct hit?!
+vpt_src_019 This isn't good.
+vpt_src_020 Such power...
+vpt_src_021 That's quite enough.
+vpt_src_022 A surprise attack?
+vpt_src_023 You're in my way.
+vpt_src_024 You won't get away!
+vpt_src_025 An enemy?
+vpt_src_026 Foolish.
+vpt_src_027 Go down!
+vpt_src_028 Sink!
+vpt_src_029 Enemy down!
+vpt_src_030 Objective destroyed!
+vpt_src_031 Target down!
+vpt_src_032 Too slow!
+vpt_src_033 I see it!
+vpt_src_034 Too easy!
+vpt_src_035 Futile!
+vpt_src_036 Time to withdraw.
+vpt_src_037 Nothing to gain by staying in this sector.
+vpt_src_038 Timing one's retreat is crucial, I see.
+vpt_src_039 This appears to be the end.
+vpt_src_040 They got you?
+vpt_src_041 Hmm?
+vpt_src_042 I seem to have underestimated you.
+vpt_src_043 Did I take you too lightly?
+vpt_src_044 I let my guard down.
+vpt_src_045 A fair result.
+vpt_src_046 Good. Heading back!
+vpt_src_047 About what I expected.
+vpt_src_048 This pressure...
+vpt_src_049 A Newtype?
+vpt_src_050 Who are you?!
+vpt_src_051 This feeling...
+vpt_src_052 What is it?
+vpt_src_053 Fall, you gnat!
+vpz_ain_000 Moving out!
+vpz_ain_001 Apsaras, launching!
+vpz_ain_002 Aina Sahalin, moving out!
+vpz_ain_003 Found you!
+vpz_ain_004 Enemy sighted!
+vpz_ain_005 Here too?!
+vpz_ain_006 They vanished!
+vpz_ain_007 I've lost sight of the enemy!
+vpz_ain_008 Fire!
+vpz_ain_009 Do you want to die?!
+vpz_ain_010 Aah!
+vpz_ain_011 At this rate...
+vpz_ain_012 Ah!
+vpz_ain_013 They're targeting me!
+vpz_ain_014 A direct hit?!
+vpz_ain_015 Enemy down.
+vpz_ain_016 Enemy destroyed.
+vpz_ain_017 Objective destroyed.
+vpz_ain_018 Target down.
+vpz_ain_019 It's pointless.
+vpz_ain_020 Ah!
+vpz_ain_021 An attack like that...
+vpz_ain_022 Why are you coming after me?
+vpz_ain_023 Please stop. I don't want to fight.
+vpz_ain_024 Oh no! I'm losing power!
+vpz_ain_025 Aagh!
+vpz_ain_026 Here they come!
+vpz_ain_027 I can't hold out much longer!
+vpz_ain_028 Aagh!
+vpz_ain_029 Sorry! I'm falling back!
+vpz_ain_030 I'm retreating.
+vpz_ain_031 Operation complete. Returning to base.
+vpz_ain_032 Mission failed. Sorry.
+vpz_ain_033 No... It can't be!
+vpz_ain_034 Not yet!
+vpz_ain_035 I'll do what I can.
+vpz_ain_036 The Federation's nothing like what I was told.
+vpz_ain_037 How reckless!
+vpz_ain_038 I can't keep the suit steady!
+vpz_ain_039 Get away! Do you want to die?!
+vpz_ain_040 Ah!
+vpz_ain_041 Closing in on the target. Firing!
+vpz_ain_042 I hope this ends the war.
+vpz_bnd_000 I can't run away!
+vpz_bnd_001 Don't move!
+vpz_bnd_002 Take this!
+vpz_bnd_003 I've got no choice!
+vpz_bnd_004 My shield's gone! They're strong!
+vpz_bnd_005 I'm no rookie anymore!
+vpz_bnd_006 What?!
+vpz_bnd_007 It still moves. I can't give up!
+vpz_bnd_008 Did they get you?
+vpz_bnd_009 Shot down? If only I'd done better...
+vpz_bnd_010 Damn it!
+vpz_bnd_011 Just watch!
+vpz_bnd_012 Easy work for me!
+vpz_bnd_013 I've got to get them before they get me!
+vpz_bnd_014 Bernard Wiseman. Mission complete!
+vpz_bnd_015 In this suit? I might as well be a sitting duck!
+vpz_bnd_016 I don't know who they are, but I have to fight.
+vpz_bnd_017 Uh-oh. Looks like an ace pilot.
+vpz_bnd_018 Bernard Wiseman, launching!
+vpz_bnd_019 Enemy spotted!
+vpz_bnd_020 Found you!
+vpz_bnd_021 There!
+vpz_bnd_022 Lost them?
+vpz_bnd_023 Where'd they go?
+vpz_bnd_024 Go down!
+vpz_bnd_025 I'll do it!
+vpz_bnd_026 Come on, hit!
+vpz_bnd_027 Damn it!
+vpz_bnd_028 No, you don't!
+vpz_bnd_029 Take that!
+vpz_bnd_030 Direct hit!
+vpz_bnd_031 Blast!
+vpz_bnd_032 One enemy unit down!
+vpz_bnd_033 I did it!
+vpz_bnd_034 All right!
+vpz_bnd_035 Objective destroyed!
+vpz_bnd_036 Target down!
+vpz_bnd_037 You won't hit me!
+vpz_bnd_038 You're good!
+vpz_bnd_039 Gah!
+vpz_bnd_040 Aagh!
+vpz_bnd_041 I'm not going down yet!
+vpz_bnd_042 I'm hit! Falling back!
+vpz_bnd_043 Sorry! I'm pulling out!
+vpz_bnd_044 Let's go!
+vpz_bnd_045 Operation complete. Returning to base.
+vpz_bnd_046 Mission failed. I'm pulling out.
+vpz_bnd_047 Impossible!
+vpz_bnd_048 Not yet!
+vpz_bnd_049 This isn't a war game!
+vpz_bnd_050 This should do it!
+vpz_bnd_051 There!
+vpz_bnd_052 Take that!
+vpz_bnd_053 Hah!
+vpz_bnd_054 Gah!
+vpz_bnd_055 My shield!
+vpz_bnd_056 I'm the one who has to do it!
+vpz_bnd_057 I can't chicken out now!
+vpz_bnd_058 Don't underestimate a Zaku!
+vpz_bnd_059 Is this it?
+vpz_bnd_060 Found you!
+vpz_bnd_061 They got you?
+vpz_chr_000 I'll give it a try.
+vpz_chr_001 Go down!
+vpz_chr_002 Too slow!
+vpz_chr_003 A parting gift from me!
+vpz_chr_004 Curse your luck for having to face me!
+vpz_chr_005 My shield's useless now.
+vpz_chr_006 I see it!
+vpz_chr_007 I don't like this.
+vpz_chr_008 Did they get me?
+vpz_chr_009 What?! Is that enemy a monster?
+vpz_chr_010 I've never been a lucky man.
+vpz_chr_011 I hate to admit it.
+vpz_chr_012 War is cruel.
+vpz_chr_013 Who do you think I am?
+vpz_chr_014 Sorry, but I can't allow that.
+vpz_chr_015 A superior mobile suit alone won't decide a battle.
+vpz_chr_016 I'll show you that a better suit doesn't ensure victory.
+vpz_chr_017 Excellent. I can do this.
+vpz_chr_018 Out of my way.
+vpz_chr_019 Quite skilled, I see.
+vpz_chr_020 Impossible...
+vpz_chr_021 Let's see how far a crash course gets you.
+vpz_chr_022 This pressure... Who are you?
+vpz_chr_023 I can't leave you unchecked.
+vpz_chr_024 The Gundam, of all things.
+vpz_chr_025 Let's see what that Federation suit can do.
+vpz_chr_026 Launching!
+vpz_chr_027 It's me. I'm moving out!
+vpz_chr_028 Enemy spotted!
+vpz_chr_029 There!
+vpz_chr_030 Lost them!
+vpz_chr_031 Where did you go?
+vpz_chr_032 Go down!
+vpz_chr_033 You're good!
+vpz_chr_034 Tch!
+vpz_chr_035 Direct hit!
+vpz_chr_036 You've done it now!
+vpz_chr_037 Enemy down!
+vpz_chr_038 You'll never beat me with skills like that.
+vpz_chr_039 Objective destroyed!
+vpz_chr_040 Target down!
+vpz_chr_041 Don't underestimate me!
+vpz_chr_042 Gah!
+vpz_chr_043 A pilot who can put pressure on me?!
+vpz_chr_044 What?!
+vpz_chr_045 I can't take much more!
+vpz_chr_046 To think they'd get me...
+vpz_chr_047 Tch! Is this it?
+vpz_chr_048 Operation complete. Returning to base.
+vpz_chr_049 To think we'd fail...
+vpz_chr_050 I see. A sound strategy.
+vpz_chr_051 How do we defeat that enemy?
+vpz_chr_052 A battleship with no maneuverability...
+vpz_chr_053 Too slow!
+vpz_chr_054 Numbers alone won't beat me.
+vpz_chr_055 You don't even know how to fight.
+vpz_chr_056 Hmm? Returning to base.
+vpz_chr_057 Too late?!
+vpz_chr_058 Tch!
+vpz_chr_059 Do I have what it takes to be a Newtype?
+vpz_chr_060 I can see it! I can see the enemy too!
+vpz_chr_061 Hmm? What is it?
+vpz_chr_062 Do you see why I lured you here?
+vpz_chr_063 Hah!
+vpz_chr_064 Is the balancer off?
+vpz_chr_065 They got my shield!
+vpz_chr_066 It's not over yet!
+vpz_chr_067 Found you! Luck is on my side.
+vpz_chr_068 This is why they call me the Red Comet!
+vpz_chr_069 No, you don't!
+vpz_chr_070 Sink!
+vpz_chr_071 Is the Federation's mobile suit a monster?!
+vpz_chr_072 All show, no substance.
+vpz_chr_073 Open the hatch! We're pulling out!
+vpz_chr_074 How careless of me! Retreating!
+vpz_chr_075 Damn you!
+vpz_chr_076 All units, return to base!
+vpz_dzl_000 All right, moving out!
+vpz_dzl_001 Move out!
+vpz_dzl_002 Launching!
+vpz_dzl_003 Big Zam, moving out!
+vpz_dzl_004 Here come the little pests!
+vpz_dzl_005 Found you!
+vpz_dzl_006 There you are, small fry!
+vpz_dzl_007 An attack?!
+vpz_dzl_008 The enemy?!
+vpz_dzl_009 Quit darting around, you pests!
+vpz_dzl_010 Lost them?!
+vpz_dzl_011 Where? Where's the enemy?!
+vpz_dzl_012 Where did they go?!
+vpz_dzl_013 Go down!
+vpz_dzl_014 Ha ha ha!
+vpz_dzl_015 Disappear!
+vpz_dzl_016 Not bad!
+vpz_dzl_017 I won't let you!
+vpz_dzl_018 I won't let you near!
+vpz_dzl_019 Grr!
+vpz_dzl_020 A direct hit?!
+vpz_dzl_021 A trifle!
+vpz_dzl_022 Enemy down!
+vpz_dzl_023 Enemy destroyed!
+vpz_dzl_024 Fragile! So fragile!
+vpz_dzl_025 Target destroyed!
+vpz_dzl_026 Objective destroyed!
+vpz_dzl_027 Target down!
+vpz_dzl_028 Don't underestimate me!
+vpz_dzl_029 I won't let you!
+vpz_dzl_030 Too easy!
+vpz_dzl_031 Aagh!
+vpz_dzl_032 Here they come!
+vpz_dzl_033 I'll be the laughingstock of the whole country!
+vpz_dzl_034 Aagh!
+vpz_dzl_035 Sorry! I'm falling back!
+vpz_dzl_036 Roger!
+vpz_dzl_037 Very well!
+vpz_dzl_038 Stand firm! The battle's just begun!
+vpz_dzl_039 Send reinforcements!
+vpz_dzl_040 Where's my cover?!
+vpz_dzl_041 I'm going down! Can't anyone cover me?!
+vpz_dzl_042 Operation complete. Returning to base.
+vpz_dzl_043 Too easy!
+vpz_dzl_044 How's that?!
+vpz_dzl_045 Mission failed! No choice. Fall back!
+vpz_dzl_046 No good! Pull back!
+vpz_dzl_047 Ha! Long-range beams are nothing to this Big Zam!
+vpz_dzl_048 I'll take as many of you with me as I can!
+vpz_dzl_049 I'll drag as many of you to hell as I can!
+vpz_dzl_050 Our forces have been torn to shreds!
+vpz_dzl_051 Enemy down!
+vpz_dzl_052 I regret to say we must abandon ship!
+vpz_gia_000 Let's see what you're made of.
+vpz_gia_001 Too slow!
+vpz_gia_002 There!
+vpz_gia_003 I won't let you!
+vpz_gia_004 We can do it!
+vpz_gia_005 All right, we stop them here!
+vpz_gia_006 You can't dodge this attack!
+vpz_gia_007 Take that!
+vpz_gia_008 Got you!
+vpz_gia_009 Let's move!
+vpz_gia_010 My shield!
+vpz_gia_011 They got my shield!
+vpz_gia_012 I'm hit!
+vpz_gia_013 More than I expected...
+vpz_gia_014 They got you? This one's tough.
+vpz_gia_015 We'll need a new plan.
+vpz_gia_016 Against such a weak enemy...
+vpz_gia_017 There's still a way!
+vpz_gia_018 Black suits really are the best.
+vpz_gia_019 These enemies are nothing.
+vpz_gia_020 You've got talent, but you're still green.
+vpz_gia_021 This pilot's got real skill!
+vpz_gia_022 Gaia, moving out!
+vpz_gia_023 Ortega! Mash! Let's go!
+vpz_gia_024 There!
+vpz_gia_025 Lost them!
+vpz_gia_026 Where are they?
+vpz_gia_027 You're good!
+vpz_gia_028 No, you don't!
+vpz_gia_029 Gah!
+vpz_gia_030 What?!
+vpz_gia_031 Blast!
+vpz_gia_032 One enemy unit down!
+vpz_gia_033 All right!
+vpz_gia_034 Objective destroyed!
+vpz_gia_035 Target down!
+vpz_gia_036 Don't underestimate me!
+vpz_gia_037 What a pest!
+vpz_gia_038 Too close!
+vpz_gia_039 Damn you!
+vpz_gia_040 Here they come!
+vpz_gia_041 Sorry! Falling back! Damn it!
+vpz_gia_042 No good! Pull back!
+vpz_gia_043 Operation complete. Returning to base.
+vpz_gia_044 Mash! I'll go first!
+vpz_gia_045 What kind of enemy is that?!
+vpz_gia_046 Damn pesky flies!
+vpz_gia_047 Faster than I thought!
+vpz_gia_048 Ortega! Mash! Ready?!
+vpz_gia_049 Federation lackeys, huh?
+vpz_gia_050 Interesting! Show me what you've got!
+vpz_gia_051 Take that!
+vpz_gia_052 Ugh! You're good!
+vpz_gia_053 Damn! My armor!
+vpz_gia_054 You'll pay for that!
+vpz_gia_055 Aagh!
+vpz_gia_056 Enemy in sight. Beginning attack!
+vpz_gia_057 Too easy!
+vpz_gia_058 Gaia of the Black Tri-Stars. Target down!
+vpz_gia_059 That's how it's done!
+vpz_gia_060 How about this?
+vpz_gia_061 That Federation suit doesn't live up to the hype!
+vpz_gia_062 Let's try something. Ortega! Mash! Let's go!
+vpz_gia_063 Good! Mission complete. Let's head back!
+vpz_gsk_000 Garski here. Moving out!
+vpz_gsk_001 There!
+vpz_gsk_002 An enemy?
+vpz_gsk_003 What are you doing here?
+vpz_gsk_004 Lost them!
+vpz_gsk_005 Where's the enemy?
+vpz_gsk_006 Right there!
+vpz_gsk_007 Got you!
+vpz_gsk_008 That should finish it!
+vpz_gsk_009 You're not getting past me!
+vpz_gsk_010 Sorry!
+vpz_gsk_011 Hey, that hurts!
+vpz_gsk_012 Even a lousy shot gets lucky sometimes!
+vpz_gsk_013 Garski here. Got one! Who's next?
+vpz_gsk_014 Garski here! I took one down!
+vpz_gsk_015 Objective destroyed!
+vpz_gsk_016 Target destroyed!
+vpz_gsk_017 This one's tough!
+vpz_gsk_018 Now, in close!
+vpz_gsk_019 You're good!
+vpz_gsk_020 Gah!
+vpz_gsk_021 W-What?!
+vpz_gsk_022 Coming at me?
+vpz_gsk_023 I can't take much more!
+vpz_gsk_024 Sorry. I have to eject!
+vpz_gsk_025 Captain! I blew it! Ejecting!
+vpz_gsk_026 No good! Pull back!
+vpz_gsk_027 All right! Let's hit 'em hard!
+vpz_gsk_028 I'm going down! Someone cover me!
+vpz_gsk_029 Mission complete. Pulling out.
+vpz_gsk_030 Tch! We failed?
+vpz_gsk_031 Can you dodge this?
+vpz_gsk_032 Not yet!
+vpz_gsk_033 Sorry, but it's my job.
+vpz_jke_000 A job like this is easy for me!
+vpz_jke_001 Jake here. Moving out!
+vpz_jke_002 An enemy?!
+vpz_jke_003 Lost them!
+vpz_jke_004 Where's the enemy?
+vpz_jke_005 Take this!
+vpz_jke_006 You're mine!
+vpz_jke_007 Hah!
+vpz_jke_008 Time to say goodbye!
+vpz_jke_009 You...!
+vpz_jke_010 What?!
+vpz_jke_011 A direct hit!
+vpz_jke_012 Don't underestimate me!
+vpz_jke_013 Jake here. Took care of one.
+vpz_jke_014 You're ten years too early to take me on!
+vpz_jke_015 Objective destroyed!
+vpz_jke_016 Target destroyed!
+vpz_jke_017 This one's tough!
+vpz_jke_018 You're wide open!
+vpz_jke_019 Too easy!
+vpz_jke_020 You're good!
+vpz_jke_021 Huh?
+vpz_jke_022 W-What?!
+vpz_jke_023 Impossible! Me?!
+vpz_jke_024 I can't take much more!
+vpz_jke_025 How humiliating! Abandoning my mobile suit.
+vpz_jke_026 Impossible! Ejecting!
+vpz_jke_027 Let's go!
+vpz_jke_028 Mission complete. Pulling out.
+vpz_jke_029 Impossible! We failed?!
+vpz_jke_030 I'll put you to rest myself!
+vpz_jny_000 Ready to deploy anytime!
+vpz_jny_001 Ready to go whenever you are!
+vpz_jny_002 Johnny Ridden, moving out!
+vpz_jny_003 Launching!
+vpz_jny_004 Moving out!
+vpz_jny_005 I've got a lock on the enemy!
+vpz_jny_006 Found you!
+vpz_jny_007 Got you!
+vpz_jny_008 Whoa! An enemy?
+vpz_jny_009 The enemy?!
+vpz_jny_010 Damn it, an ambush?!
+vpz_jny_011 Lost them!
+vpz_jny_012 Lost sight of the enemy!
+vpz_jny_013 Where'd the enemy go?
+vpz_jny_014 Go down!
+vpz_jny_015 This is how you fight on the move!
+vpz_jny_016 How's that?!
+vpz_jny_017 You're good!
+vpz_jny_018 No, you don't!
+vpz_jny_019 Keeping up with me? You've got talent.
+vpz_jny_020 Gah!
+vpz_jny_021 Damn! A direct hit!
+vpz_jny_022 Blast!
+vpz_jny_023 From above!
+vpz_jny_024 From below!
+vpz_jny_025 From the right!
+vpz_jny_026 From the left!
+vpz_jny_027 Dead ahead!
+vpz_jny_028 Behind me!
+vpz_jny_029 Enemy shot down!
+vpz_jny_030 Enemy down! Who's next?!
+vpz_jny_031 Bad luck running into me.
+vpz_jny_032 Target destroyed!
+vpz_jny_033 Objective destroyed!
+vpz_jny_034 Target down!
+vpz_jny_035 Don't underestimate me!
+vpz_jny_036 Slow! Too slow! You look like you're standing still!
+vpz_jny_037 You won't beat me like that!
+vpz_jny_038 Too easy!
+vpz_jny_039 Isn't there a better pilot around?
+vpz_jny_040 Gah!
+vpz_jny_041 Out of ammo?!
+vpz_jny_042 Blast! Used too much!
+vpz_jny_043 What? Out of energy?!
+vpz_jny_044 Overheating!
+vpz_jny_045 I'm being pushed back?!
+vpz_jny_046 Here they come!
+vpz_jny_047 Damn! I can't take much more!
+vpz_jny_048 Aagh!
+vpz_jny_049 Sorry! Falling back! Damn it!
+vpz_jny_050 I'm hit! Can't keep fighting!
+vpz_jny_051 Roger!
+vpz_jny_052 Understood!
+vpz_jny_053 Idiot! Don't panic over a little thing like that!
+vpz_jny_054 Someone cover me!
+vpz_jny_055 Where's my cover?!
+vpz_jny_056 I'm going down! Someone cover me!
+vpz_jny_057 Operation complete. Returning to base.
+vpz_jny_058 We failed? Damn! I've shamed the Crimson Lightning!
+vpz_jny_059 I'll show you what the Crimson Lightning can do!
+vpz_jny_060 Remember this! I'm the Crimson Lightning!
+vpz_jny_061 Think you can keep up with me?
+vpz_ken_000 Ken Bederstadt, moving out!
+vpz_ken_001 Launching!
+vpz_ken_002 Enemy sighted!
+vpz_ken_003 Found you!
+vpz_ken_004 There!
+vpz_ken_005 Lost them?!
+vpz_ken_006 I lost the enemy!
+vpz_ken_007 Where's the enemy?
+vpz_ken_008 Whoa!
+vpz_ken_009 Drop dead!
+vpz_ken_010 There!
+vpz_ken_011 You're not getting through!
+vpz_ken_012 I'll take you down!
+vpz_ken_013 You bastard!
+vpz_ken_014 Hah!
+vpz_ken_015 A direct hit?!
+vpz_ken_016 Impossible! They hit me?!
+vpz_ken_017 One down!
+vpz_ken_018 Enemy down! Who's next?
+vpz_ken_019 Got 'em!
+vpz_ken_020 Objective destroyed!
+vpz_ken_021 Target down!
+vpz_ken_022 You!
+vpz_ken_023 No, you don't!
+vpz_ken_024 Too easy!
+vpz_ken_025 You're pretty good!
+vpz_ken_026 Gah!
+vpz_ken_027 What?!
+vpz_ken_028 Damn! Here they come!
+vpz_ken_029 I can't take much more!
+vpz_ken_030 Aagh!
+vpz_ken_031 No good! Pull back!
+vpz_ken_032 Mission complete. Pulling out.
+vpz_ken_033 We failed? Damn it! Pull out!
+vpz_ken_034 I'm pretty good myself, huh?
+vpz_ken_035 Not yet!
+vpz_ken_036 Sorry, but I can't die here.
+vpz_lra_000 Ready to deploy.
+vpz_lra_001 Ready to go anytime!
+vpz_lra_002 Moving out!
+vpz_lra_003 Launching!
+vpz_lra_004 Here I go!
+vpz_lra_005 What's that?
+vpz_lra_006 Found you.
+vpz_lra_007 There!
+vpz_lra_008 An enemy?
+vpz_lra_009 An enemy?!
+vpz_lra_010 It can't be...
+vpz_lra_011 I lost them.
+vpz_lra_012 Where's the enemy?
+vpz_lra_013 Where did they go?
+vpz_lra_014 Over there!
+vpz_lra_015 There!
+vpz_lra_016 Firing!
+vpz_lra_017 Gah!
+vpz_lra_018 An attack like that...
+vpz_lra_019 I won't let you!
+vpz_lra_020 My head...
+vpz_lra_021 Hmm?
+vpz_lra_022 Direct hit!
+vpz_lra_023 Oh no!
+vpz_lra_024 Next!
+vpz_lra_025 Enemy down. Next!
+vpz_lra_026 I did it.
+vpz_lra_027 Careless.
+vpz_lra_028 Target destroyed.
+vpz_lra_029 Objective destroyed!
+vpz_lra_030 Target down!
+vpz_lra_031 It's pointless.
+vpz_lra_032 Hmm?
+vpz_lra_033 I see it!
+vpz_lra_034 There!
+vpz_lra_035 Aah!
+vpz_lra_036 Here they come!
+vpz_lra_037 I can't take much more!
+vpz_lra_038 Aagh!
+vpz_lra_039 My head hurts... I'm falling back.
+vpz_lra_040 No... I'm retreating!
+vpz_lra_041 Roger!
+vpz_lra_042 Understood.
+vpz_lra_043 Someone cover me!
+vpz_lra_044 Where's my cover?
+vpz_lra_045 I'm going down! Someone cover me!
+vpz_lra_046 Operation complete. Returning to base.
+vpz_lra_047 Mission failed. Sorry, I'm falling back.
+vpz_lra_048 What is this feeling...?
+vpz_lra_049 You're good.
+vpz_lra_050 My head... But I can keep going!
+vpz_lra_051 This is it! What I've been sensing...
+vpz_lra_052 I did it! Colonel, I did it!
+vpz_lra_053 Colonel... If only you were here...
+vpz_msh_000 Mash, launching!
+vpz_msh_001 Found you!
+vpz_msh_002 There!
+vpz_msh_003 Lost them!
+vpz_msh_004 Where'd they go?
+vpz_msh_005 Too easy!
+vpz_msh_006 I'll do it!
+vpz_msh_007 Go down!
+vpz_msh_008 You're good!
+vpz_msh_009 You won't get me!
+vpz_msh_010 Where?
+vpz_msh_011 Damn it!
+vpz_msh_012 That's what I can do!
+vpz_msh_013 See that?
+vpz_msh_014 All right, I did it!
+vpz_msh_015 Objective destroyed!
+vpz_msh_016 Target destroyed!
+vpz_msh_017 Here they come!
+vpz_msh_018 No, you don't!
+vpz_msh_019 That's all?
+vpz_msh_020 You're good!
+vpz_msh_021 Hmph!
+vpz_msh_022 Ugh!
+vpz_msh_023 Don't underestimate me!
+vpz_msh_024 I can't take much more!
+vpz_msh_025 Blast!
+vpz_msh_026 Impossible! Me?!
+vpz_msh_027 Mash here! No good! Pull back!
+vpz_msh_028 Roger!
+vpz_msh_029 You bet!
+vpz_msh_030 Let's go!
+vpz_msh_031 Operation complete. Returning to base.
+vpz_msh_032 Mission failed! Pathetic!
+vpz_msh_033 Impossible!
+vpz_msh_034 Not yet!
+vpz_msh_035 You've got guts!
+vpz_nik_000 Nikki Roberto, moving out!
+vpz_nik_001 There!
+vpz_nik_002 What are you doing here?
+vpz_nik_003 Lost them!
+vpz_nik_004 Where'd they go?
+vpz_nik_005 All right, you're mine!
+vpz_nik_006 I'll do it!
+vpz_nik_007 Hit it!
+vpz_nik_008 You're good!
+vpz_nik_009 I won't lose!
+vpz_nik_010 Gah!
+vpz_nik_011 A direct hit!
+vpz_nik_012 They got me!
+vpz_nik_013 One enemy down!
+vpz_nik_014 All right!
+vpz_nik_015 All right! I'll do it!
+vpz_nik_016 Objective destroyed!
+vpz_nik_017 Target down!
+vpz_nik_018 You're good!
+vpz_nik_019 No, you don't!
+vpz_nik_020 What was that just now?!
+vpz_nik_021 Whoa, that was close!
+vpz_nik_022 Huh?
+vpz_nik_023 Hah!
+vpz_nik_024 Here they come!
+vpz_nik_025 What do I do?!
+vpz_nik_026 Aagh!
+vpz_nik_027 Sorry! I'm falling back!
+vpz_nik_028 I'm ejecting!
+vpz_nik_029 Operation complete. Returning to base.
+vpz_nik_030 We failed?
+vpz_nik_031 Ha! You can't call me a rookie anymore!
+vpz_nik_032 It's an honor to serve on the Fenrir team.
+vpz_nik_033 Sorry, but I can't afford to lose!
+vpz_nik_034 Our allies are taking heavy losses too!
+vpz_nik_035 At Alpha. Likely Jaburo's entrance. Guards nearby.
+vpz_nik_036 Enemies wiped out! Jaburo entrance secured!
+vpz_nmb_000 Your misfortune was letting me find you.
+vpz_nmb_001 My victory takes precedence over everything.
+vpz_nmb_002 Small fry!
+vpz_nmb_003 Lost them!
+vpz_nmb_004 Take that!
+vpz_nmb_005 This is your punishment!
+vpz_nmb_006 Regret it in the next world!
+vpz_nmb_007 I'll pass judgment on you!
+vpz_nmb_008 I can see you!
+vpz_nmb_009 I never expected to rely on my shield so much.
+vpz_nmb_010 Even without a shield...
+vpz_nmb_011 You won't hit me!
+vpz_nmb_012 Is that all?
+vpz_nmb_013 A direct hit? On me?!
+vpz_nmb_014 It's nothing.
+vpz_nmb_015 The likes of you...
+vpz_nmb_016 Tch. Is it the difference in our machines?
+vpz_nmb_017 Dead weight.
+vpz_nmb_018 Down already? No matter.
+vpz_nmb_019 I should've known better than to rely on commoners.
+vpz_nmb_020 I'm a knight! I can't lose to the likes of you!
+vpz_nmb_021 Absurd! How could I lose?
+vpz_nmb_022 There's no way I could lose!
+vpz_nmb_023 Challenging me was your mistake.
+vpz_nmb_024 I am Nimbus Schterzen, the chosen knight!
+vpz_nmb_025 To defy me? How foolish!
+vpz_nmb_026 You're no match for me.
+vpz_nmb_027 You're formidable, but I cannot lose!
+vpz_nmb_028 Newtypes! I'll surpass you all!
+vpz_nmb_029 So that's the one I've heard about. Interesting.
+vpz_nmb_030 Let's see who's the true knight!
+vpz_nmb_031 Know your place!
+vpz_nmb_032 Hah!
+vpz_nmb_033 It's over!
+vpz_nmb_034 I am the chosen knight! This is nothing!
+vpz_nmb_035 That won't defeat me!
+vpz_nmb_036 I cannot lose to the likes of you!
+vpz_nmb_037 Come to be my prey, have you?
+vpz_nmb_038 That's what happens when you face me!
+vpz_nmb_039 Challenging me was your mistake!
+vpz_nmb_040 You're in my way!
+vpz_nmb_041 EXAM System, stand by!
+vpz_nmf_000 In the combat zone. Starting the operation!
+vpz_nmf_001 Here I come! Don't hold back.
+vpz_nmf_002 You're not getting away!
+vpz_nmf_003 Go down!
+vpz_nmf_004 How's this?
+vpz_nmf_005 Too slow!
+vpz_nmf_006 I can't lose!
+vpz_nmf_007 An opening!
+vpz_nmf_008 I'll do it!
+vpz_nmf_009 What a pain. Hit it!
+vpz_nmf_010 Come on, hit it!
+vpz_nmf_011 Cover me, all right?
+vpz_nmf_012 I need backup.
+vpz_nmf_013 I can cover you.
+vpz_nmf_014 I'll cover you. Just say the word.
+vpz_nmf_015 I can help. Need a hand?
+vpz_nmf_016 Leave this to me!
+vpz_nmf_017 Try to keep up, okay?
+vpz_nmf_018 My shield might not hold.
+vpz_nmf_019 You broke my shield!
+vpz_nmf_020 Hey! Watch it!
+vpz_nmf_021 Here they come!
+vpz_nmf_022 I saw that coming a mile away!
+vpz_nmf_023 Did that hit me?!
+vpz_nmf_024 You scratched my suit!
+vpz_nmf_025 What?!
+vpz_nmf_026 You're pretty good!
+vpz_nmf_027 Direct hit? No way!
+vpz_nmf_028 What, have you got a grudge against me?
+vpz_nmf_029 Did I use too much ammo?
+vpz_nmf_030 Out of energy? How annoying!
+vpz_nmf_031 What? Out of ammo?!
+vpz_nmf_032 They got you? What do I do?
+vpz_nmf_033 No way! They shot you down?!
+vpz_nmf_034 Oh, they're pretty good!
+vpz_nmf_035 I guess I let my guard down.
+vpz_nmf_036 You'll pay for this! Ejecting!
+vpz_nmf_037 You're good. I'll let you win this time.
+vpz_nmf_038 How sweet of you to let me win!
+vpz_nmf_039 Just as planned! Too easy!
+vpz_nmf_040 Yes! The Gundam's a smooth ride!
+vpz_nmf_041 I can do this!
+vpz_nmf_042 Couldn't I get a better suit?
+vpz_nmf_043 I can fight just fine in this.
+vpz_nmf_044 Why are you coming after me?!
+vpz_nmf_045 Oh, you think you can fight with those skills?
+vpz_nmf_046 You're good! My turn now!
+vpz_nmf_047 I can't stand bratty kids.
+vpz_nmf_048 A big one! I'll take it down!
+vpz_nmf_049 I don't like your type. Let's get this over with.
+vpz_nmf_050 You've got potential, but you're not ready yet.
+vpz_nmf_051 What's with this one?! I'm in trouble!
+vpz_nmf_052 What a creepy feeling. Is this a Newtype?
+vpz_nmf_053 What's a Gundam doing here?!
+vpz_nmf_054 A real showdown? You're on!
+vpz_nmf_055 Well, aren't you an easy target?
+vpz_nmf_056 Keep me safe! I'm counting on you!
+vpz_nmm_000 I'll take you all down at once!
+vpz_nmm_001 I'm ready whenever you are.
+vpz_nmm_002 Hmph. Here they come.
+vpz_nmm_003 There!
+vpz_nmm_004 Go!
+vpz_nmm_005 What a pest!
+vpz_nmm_006 Want a fight?
+vpz_nmm_007 Aah!
+vpz_nmm_008 What's wrong? Scared?
+vpz_nmm_009 Know your place, you nobody!
+vpz_nmm_010 It's over! So long!
+vpz_nmm_011 Go down!
+vpz_nmm_012 Hey, cover me!
+vpz_nmm_013 Cover me! Fire!
+vpz_nmm_014 What's wrong? Give me cover!
+vpz_nmm_015 I can cover you!
+vpz_nmm_016 I'll help. You owe me big for this!
+vpz_nmm_017 I can't watch this. I'll cover you!
+vpz_nmm_018 I'll do it!
+vpz_nmm_019 Now sink!
+vpz_nmm_020 Ha ha ha ha!
+vpz_nmm_021 I'm relying too much on my shield!
+vpz_nmm_022 Lost my shield, huh? Fine.
+vpz_nmm_023 Too easy!
+vpz_nmm_024 That won't work!
+vpz_nmm_025 Give it all you've got!
+vpz_nmm_026 Is that all?
+vpz_nmm_027 Tch!
+vpz_nmm_028 You won't get me!
+vpz_nmm_029 Time to finish this.
+vpz_nmm_030 Don't get cocky!
+vpz_nmm_031 Tch! I owe you one for that!
+vpz_nmm_032 Out of ammo!
+vpz_nmm_033 Out of energy?!
+vpz_nmm_034 I can fight without ammo!
+vpz_nmm_035 What? Did they get you?
+vpz_nmm_036 You let your guard down!
+vpz_nmm_037 Shot down? I'll get you back!
+vpz_nmm_038 Am I dreaming? They actually got me?!
+vpz_nmm_039 Ejecting! I was so close...
+vpz_nmm_040 I was a little off my game today.
+vpz_nmm_041 I can still fight!
+vpz_nmm_042 Flawless operation. Returning to base.
+vpz_nmm_043 What was that? Too easy.
+vpz_nmm_044 Bring twice as many next time!
+vpz_nmm_045 A Gundam? The Federation's getting bold.
+vpz_nmm_046 Can this suit keep up with me?
+vpz_nmm_047 Tch. What an insult.
+vpz_nmm_048 This suit doesn't do me justice.
+vpz_nmm_049 Now this is a good suit! Let's go!
+vpz_nmm_050 You annoying little pests!
+vpz_nmm_051 You've got some skill!
+vpz_nmm_052 What makes you think you can take me on?
+vpz_nmm_053 The Red Comet? Why?
+vpz_nmm_054 So that's the famous pilot. You're mine!
+vpz_nmm_055 You've got talent, but I won't hold back.
+vpz_nmm_056 You haven't seen much combat, have you?
+vpz_nmm_057 I can't read those moves! Just flailing around?
+vpz_nmm_058 Nice moves! I was getting bored.
+vpz_nmm_059 Is that it? What a joke.
+vpz_nmm_060 That pressure... Show me what you've got!
+vpz_nmm_061 A Newtype?! Why, you!
+vpz_nmm_062 So the Gundam's finally here!
+vpz_nmm_063 Even odds? I've got this.
+vpz_nrs_000 Norris Packard, moving out!
+vpz_nrs_001 Launching!
+vpz_nrs_002 Enemy sighted!
+vpz_nrs_003 There!
+vpz_nrs_004 Found you!
+vpz_nrs_005 The enemy! I was careless!
+vpz_nrs_006 Lost them!
+vpz_nrs_007 Where'd they go?
+vpz_nrs_008 Go down!
+vpz_nrs_009 This is as far as you go!
+vpz_nrs_010 Interesting! The Federation has capable pilots too.
+vpz_nrs_011 Not bad!
+vpz_nrs_012 I won't allow it!
+vpz_nrs_013 What?!
+vpz_nrs_014 A direct hit?!
+vpz_nrs_015 I was careless!
+vpz_nrs_016 One enemy down!
+vpz_nrs_017 Enemy down!
+vpz_nrs_018 Too fragile! Far too fragile!
+vpz_nrs_019 Objective destroyed!
+vpz_nrs_020 Target down!
+vpz_nrs_021 Is that all?
+vpz_nrs_022 No, you don't!
+vpz_nrs_023 Why, you!
+vpz_nrs_024 You're quite good!
+vpz_nrs_025 Impressive for an enemy. I'm pulling back!
+vpz_nrs_026 No good! Pull back!
+vpz_nrs_027 Roger!
+vpz_nrs_028 Operation complete. Returning to base.
+vpz_nrs_029 I slipped up! Pulling back!
+vpz_nrs_030 A seasoned pilot, I see. But...
+vpz_nrs_031 I'll give you credit for daring to face me.
+vpz_nrs_032 Got you!
+vpz_nrs_033 There!
+vpz_nrs_034 Gah!
+vpz_nrs_035 I never needed a shield!
+vpz_nrs_036 Is that all?
+vpz_nrs_037 Ha! This is entertaining!
+vpz_nrs_038 Time to make my move!
+vpz_nrs_039 How careless of me!
+vpz_nrs_040 Getting shot down... Some soldier you are.
+vpz_nrs_041 So you've arrived!
+vpz_nrs_042 They're no match for me!
+vpz_nrs_043 I've played around too long.
+vpz_nrs_044 Sorry about that.
+vpz_nrs_045 This is my duty as a soldier.
+vpz_nrs_046 It's over!
+vpz_nrs_047 Reached the target area.
+vpz_nrs_048 Blast! Too late?!
+vpz_otg_000 Ortega here. Moving out!
+vpz_otg_001 Found you!
+vpz_otg_002 There!
+vpz_otg_003 What are you doing here?
+vpz_otg_004 Lost them!
+vpz_otg_005 Where'd they go?
+vpz_otg_006 Hah!
+vpz_otg_007 I'll do it!
+vpz_otg_008 Let's go!
+vpz_otg_009 Damn it! You'll pay for that!
+vpz_otg_010 I can't believe it!
+vpz_otg_011 You bastard!
+vpz_otg_012 Gah!
+vpz_otg_013 A direct hit!
+vpz_otg_014 Whoa!
+vpz_otg_015 Weak!
+vpz_otg_016 I'm just too strong. Don't take it personally.
+vpz_otg_017 Objective destroyed!
+vpz_otg_018 Target down!
+vpz_otg_019 Close one!
+vpz_otg_020 No, you don't!
+vpz_otg_021 You're pretty good!
+vpz_otg_022 Take that!
+vpz_otg_023 This guy...
+vpz_otg_024 They're pushing me back?!
+vpz_otg_025 Damn you! I was so close!
+vpz_otg_026 Sorry! Falling back! Damn it!
+vpz_otg_027 No good! Pull back!
+vpz_otg_028 Roger!
+vpz_otg_029 You bet!
+vpz_otg_030 Operation complete. Returning to base.
+vpz_otg_031 Mission failed? Sorry, I'm falling back!
+vpz_otg_032 Let's use the Jet Stream Attack!
+vpz_otg_033 That one's mine! Hands off!
+vpz_otg_034 Run while you can!
+vpz_otg_035 That one's mine!
+vpz_otg_036 You're weak!
+vpz_rnb_000 Ramba Ral, moving out!
+vpz_rnb_001 Time to deploy!
+vpz_rnb_002 Found you!
+vpz_rnb_003 There!
+vpz_rnb_004 Lost them!
+vpz_rnb_005 Blast! Where are you?
+vpz_rnb_006 Where did you go?!
+vpz_rnb_007 An inexperienced pilot!
+vpz_rnb_008 A pity, but you're mine!
+vpz_rnb_009 You're good!
+vpz_rnb_010 I won't let you!
+vpz_rnb_011 Go down!
+vpz_rnb_012 A direct hit?!
+vpz_rnb_013 Damn it!
+vpz_rnb_014 One enemy down!
+vpz_rnb_015 All right, got one!
+vpz_rnb_016 Objective destroyed!
+vpz_rnb_017 Target down!
+vpz_rnb_018 Don't underestimate me!
+vpz_rnb_019 Impressive. But...
+vpz_rnb_020 You've got guts.
+vpz_rnb_021 Hmph!
+vpz_rnb_022 Coming at me?
+vpz_rnb_023 I won't go down like this!
+vpz_rnb_024 In the heat of battle, I lost sight of the fight.
+vpz_rnb_025 Sorry! Falling back! Damn it!
+vpz_rnb_026 No good! Pull back!
+vpz_rnb_027 Operation complete. Returning to base.
+vpz_rnb_028 Mission failed!
+vpz_rnb_029 I'll show you how a guerrilla fights!
+vpz_rnb_030 This wind, this feeling on my skin... This is war!
+vpz_rnb_031 Oh! So that's the one!
+vpz_rnb_032 We've spread our forces too thin!
+vpz_rnb_033 This is no Zaku, boy!
+vpz_rnb_034 Amateur! Your guard's wide open!
+vpz_rnb_035 Aagh!
+vpz_rnb_036 I won't let that happen!
+vpz_rnb_037 I have no need of a shield!
+vpz_rnb_038 You've got guts. I like you!
+vpz_rnb_039 Hah!
+vpz_rnb_040 Found you, mobile suit!
+vpz_rnb_041 A bold pilot! A tough opponent.
+vpz_rnb_042 Impressive! But I won't let you!
+vpz_rnb_043 Ramba Ral here. Objective destroyed!
+vpz_rnb_044 Careless!
+vpz_rnb_045 I've got you, mobile suit!
+vpz_rnb_046 All right!
+vpz_rnb_047 If I can just force it into close combat...
+vpz_rnb_048 Is this what they call a Gundam?
+vpz_rnb_049 Is this it?!
+vpz_sin_000 Ready to deploy.
+vpz_sin_001 Ready to go anytime!
+vpz_sin_002 Shin Matsunaga, moving out!
+vpz_sin_003 Launching!
+vpz_sin_004 Moving out!
+vpz_sin_005 Enemy sighted!
+vpz_sin_006 Found you!
+vpz_sin_007 There!
+vpz_sin_008 Enemy contact!
+vpz_sin_009 The enemy?!
+vpz_sin_010 What are they doing here?!
+vpz_sin_011 Lost them!
+vpz_sin_012 Lost sight of the enemy!
+vpz_sin_013 Where did they go?
+vpz_sin_014 Go down!
+vpz_sin_015 It's time for you to die.
+vpz_sin_016 I'll put you out of your misery.
+vpz_sin_017 You're good.
+vpz_sin_018 No, you don't!
+vpz_sin_019 I can't afford to lose.
+vpz_sin_020 Ugh!
+vpz_sin_021 Direct hit!
+vpz_sin_022 Tch!
+vpz_sin_023 From above!
+vpz_sin_024 From below!
+vpz_sin_025 From the right!
+vpz_sin_026 From the left!
+vpz_sin_027 Dead ahead!
+vpz_sin_028 Behind me!
+vpz_sin_029 Enemy down!
+vpz_sin_030 Enemy down. Next!
+vpz_sin_031 Now you know the power of the White Wolf!
+vpz_sin_032 Target destroyed!
+vpz_sin_033 Objective destroyed!
+vpz_sin_034 Target down!
+vpz_sin_035 You've got skill, but you won't hit me.
+vpz_sin_036 It's useless!
+vpz_sin_037 Too easy!
+vpz_sin_038 I saw that coming!
+vpz_sin_039 You're good!
+vpz_sin_040 Gah!
+vpz_sin_041 Out of ammo?
+vpz_sin_042 Did I overdo it?
+vpz_sin_043 Out of energy?!
+vpz_sin_044 Overheating!
+vpz_sin_045 Strong! I never knew such an enemy existed.
+vpz_sin_046 Here they come!
+vpz_sin_047 I can't take much more!
+vpz_sin_048 How careless...
+vpz_sin_049 My apologies. Falling back. A bitter defeat.
+vpz_sin_050 Heavy damage. Retreating.
+vpz_sin_051 Roger!
+vpz_sin_052 Understood!
+vpz_sin_053 Fear nothing! Advance for our homeland!
+vpz_sin_054 Someone cover me!
+vpz_sin_055 Where's my cover?
+vpz_sin_056 Requesting support!
+vpz_sin_057 Heading home! This victory is for our homeland!
+vpz_sin_058 Mission failed. My apologies. Falling back.
+vpz_sin_059 You will remember the name White Wolf!
+vpz_sin_060 On the honor of House Matsunaga, I won't lose!
+vpz_sin_061 See the White Wolf again? Run for your life.
+vpz_sin_062 No shame in losing to me. It was inevitable.
+vpz_sin_063 Shin Matsunaga, engaging!
+vpz_srt_000 Charlotte, moving out!
+vpz_srt_001 Found you!
+vpz_srt_002 There!
+vpz_srt_003 An enemy?!
+vpz_srt_004 Lost them!
+vpz_srt_005 Where's the enemy?
+vpz_srt_006 Over here!
+vpz_srt_007 Please hit!
+vpz_srt_008 If I can score a direct hit...
+vpz_srt_009 You're good!
+vpz_srt_010 I have to return fire!
+vpz_srt_011 I won't lose!
+vpz_srt_012 One enemy down!
+vpz_srt_013 Of course I want to be an ace! I'm a pilot!
+vpz_srt_014 I did it!
+vpz_srt_015 Objective destroyed!
+vpz_srt_016 Too easy!
+vpz_srt_017 You won't hit me!
+vpz_srt_018 I saw through that!
+vpz_srt_019 That won't work!
+vpz_srt_020 You're good!
+vpz_srt_021 Ow!
+vpz_srt_022 Ah!
+vpz_srt_023 Coming at me?!
+vpz_srt_024 What? Impossible!
+vpz_srt_025 Aagh!
+vpz_srt_026 I can't hold out! Ejecting!
+vpz_srt_027 Sorry! I'm falling back!
+vpz_srt_028 I'm going down! Someone help!
+vpz_srt_029 We did it! Mission complete. Heading back!
+vpz_srt_030 We failed? Sorry. I'm falling back.
+vpz_srt_031 We stopped their advance! No enemies nearby.
+vpz_srt_032 Is that a new model?!
+vpz_srt_033 Captain! I took down the new enemy mobile suit!
+vpz_srt_034 No! I didn't make it in time!
+vpz_srt_035 Target successfully destroyed!
+vpz_srt_036 I couldn't stop them!
+vpz_srt_037 How many of them are there?! There's no end to them!
+vpz_srt_038 How are the other areas doing?

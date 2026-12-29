@@ -1,0 +1,347 @@
+[
+  {
+    "id": "boot:125b08",
+    "hash": "306706724ed48741840c59afd72354dd6e0b78d9",
+    "en": "Amphibious like the Z'Gok, but slightly weaker overall.\nIts extending arms let it strike from farther away."
+  },
+  {
+    "id": "boot:125b9c",
+    "hash": "9491613a26afa405afedb4f8543c59254255c61d",
+    "en": "Hygogg"
+  },
+  {
+    "id": "boot:125bc0",
+    "hash": "30a2c45cd8b0bbcc629b266bb3319bf5ebd39212",
+    "en": "An amphibious suit deployed late in the One Year War.\nIts arms house high-output mega particle cannons."
+  },
+  {
+    "id": "boot:125c18",
+    "hash": "04c64d7e6e3487a4c79c17a3e8a613cedf8214e0",
+    "en": "More agile than it looks.\nIts missile barrage special is devastating."
+  },
+  {
+    "id": "boot:125c80",
+    "hash": "59bf4059b72a2db6eb90d55d8e7dde74ee9ff74f",
+    "en": "Gelgoog"
+  },
+  {
+    "id": "boot:125ca4",
+    "hash": "795dd8ba44f13fd0c2692cb96cbdc87d91561f4b",
+    "en": "Deployed late in the One Year War.\nEquipped with a beam rifle as standard."
+  },
+  {
+    "id": "boot:125cf0",
+    "hash": "e6a45bd59d988e66c655a1d6f00e41f8aa550d84",
+    "en": "Zeon's best mass-production unit, with high stats and a beam rifle.\nIts double-ended beam naginata is effective when surrounded."
+  },
+  {
+    "id": "boot:125d7c",
+    "hash": "66acb75f844483971825d2a07c9ee6b64f076c85",
+    "en": "Gelgoog S"
+  },
+  {
+    "id": "boot:125da4",
+    "hash": "731cb18e5da750117704677ef1683c27b0e3d2db",
+    "en": "A slight upgrade to the Gelgoog for commanders.\nNearly identical stats, but it adds a beam machine gun."
+  },
+  {
+    "id": "boot:125e18",
+    "hash": "a417d9df6dd493119cfe7b5b1cbe261398100816",
+    "en": "Char's Gelgoog S"
+  },
+  {
+    "id": "boot:125e4c",
+    "hash": "d4b093196b709a48d3e52c853bba467b723ee704",
+    "en": "One of the first production units.\nFine-tuned for Char."
+  },
+  {
+    "id": "boot:125e90",
+    "hash": "aa2dd5873d19d02ea610e329e4365f3acc40173e",
+    "en": "Char's custom Gelgoog has much higher base stats.\nIt has unique beam naginata moves and a unique special attack."
+  },
+  {
+    "id": "boot:125f24",
+    "hash": "cf7cbf90ed39659c5ad3a43e55321219c6416497",
+    "en": "Kampfer"
+  },
+  {
+    "id": "boot:125f4c",
+    "hash": "745c3107d4699d2dd75209e305cb1a3b6b522736",
+    "en": "An assault suit deployed by special forces.\nHighly mobile and powerful."
+  },
+  {
+    "id": "boot:125f98",
+    "hash": "b6e31d663589b728b67a1ed769ab35c62b5d9c12",
+    "en": "A fast assault unit with a varied arsenal. A point-blank shotgun blast\nis devastating. Its chain mine is powerful but tricky to use."
+  },
+  {
+    "id": "boot:126030",
+    "hash": "cfc73f93dda7a69b58c5a76c0dbfdd2167cd0d1c",
+    "en": "Blue Destiny Unit 2"
+  },
+  {
+    "id": "boot:126070",
+    "hash": "123676e17ab2e64320e6cd825c694b807eced135",
+    "en": "An EXAM prototype stolen from the Federation\nby a special forces unit."
+  },
+  {
+    "id": "boot:1260b4",
+    "hash": "3779a8042c606f3f4965642ab2d851d5cee5135b",
+    "en": "Decent stats, but it shines once EXAM activates.\nIts beam weapon and guided missiles make a balanced set."
+  },
+  {
+    "id": "boot:126130",
+    "hash": "4adb1cf614ebfeecd1122edde43ea006def93ffe",
+    "en": "Efreet Kai"
+  },
+  {
+    "id": "boot:126168",
+    "hash": "ece89e653e8e27a818bcc4b247207ea47bdc9c28",
+    "en": "Zeon's EXAM-equipped mobile suit.\nModified for greater mobility."
+  },
+  {
+    "id": "boot:1261a8",
+    "hash": "5a8e7ef8a49da0d203f2c850578b4283f91bd9e9",
+    "en": "A powerful melee unit with EXAM.\nOnce active, it can close in at terrifying speed and unleash a combo."
+  },
+  {
+    "id": "boot:126228",
+    "hash": "d9e744065356dc841e47511e789f4229ec979455",
+    "en": "Rick Dom"
+  },
+  {
+    "id": "boot:126254",
+    "hash": "8c399a676531c36f18662599aa08f9a935c834dc",
+    "en": "A Dom modified for space combat\nwith extra thrusters."
+  },
+  {
+    "id": "boot:126298",
+    "hash": "27c2e2164897a3aac07c00a14c726330c91f4e5e",
+    "en": "Much like the Dom, but space only.\nThe secondary spread beam can immobilize enemies, a potent advantage."
+  },
+  {
+    "id": "boot:12631c",
+    "hash": "8c1a0329d39aec1c2f1c9160266be843693374e5",
+    "en": "Char's Rick Dom"
+  },
+  {
+    "id": "boot:126354",
+    "hash": "f91001c3afe108ceee3584316648505ca4e044dd",
+    "en": "Its high-output generator\npowers a beam bazooka."
+  },
+  {
+    "id": "boot:126394",
+    "hash": "3ef59b23eca023117766c71e6ff0dff0c1678b68",
+    "en": "Heavily upgraded for Char with improved base stats.\nIts beam bazooka is even more powerful than the giant bazooka."
+  },
+  {
+    "id": "boot:126428",
+    "hash": "5ddfeffc76eaebd6ea491fea798f089c5d69ae43",
+    "en": "Gyan"
+  },
+  {
+    "id": "boot:126448",
+    "hash": "f8b52dcf55dfee1ef9fa7b56ef94981ec1c377cc",
+    "en": "Only a few of these prototypes were built.\nEquipped for close combat."
+  },
+  {
+    "id": "boot:126490",
+    "hash": "736695d5d5021cb7a61d1f27ad0bd59e4ca3c637",
+    "en": "A high-performance melee specialist.\nIts needle missiles and hide bombs are unusual but powerful in skilled hands."
+  },
+  {
+    "id": "boot:126508",
+    "hash": "1ec3069d0d56864f6219ac74a30df366b2138952",
+    "en": "High Mobility Zaku R-1"
+  },
+  {
+    "id": "boot:12653c",
+    "hash": "5bfc1ae20ccf47f768e1a0422920f2ed02875b29",
+    "en": "A Zaku with improved mobility\nfor space operations only."
+  },
+  {
+    "id": "boot:12657c",
+    "hash": "1c1fc12ecc086040af69a76029e85e0024f50dcc",
+    "en": "Much faster than a Zaku, with stats rivaling the Gelgoog.\nThis high-mobility model is tuned for melee."
+  },
+  {
+    "id": "boot:12660c",
+    "hash": "9f93ef1b61b8c959d9c2174e81a451173bd09c59",
+    "en": "High Mobility Zaku R-1A"
+  },
+  {
+    "id": "boot:126640",
+    "hash": "c65a543caa3cc521aaa79d196125f6751ce1ac2d",
+    "en": "An R-type with cartridge fuel tanks\nfor easier maintenance."
+  },
+  {
+    "id": "boot:126684",
+    "hash": "52c4ad4700a9d20bbab31159809b78676ed76668",
+    "en": "Similar to the R-1 and very powerful for a Zaku.\nTuned slightly toward ranged attacks."
+  },
+  {
+    "id": "boot:1266f4",
+    "hash": "63dd976a98839df5655ea6fe971245217d2cbd4a",
+    "en": "High Mobility Zaku R-2"
+  },
+  {
+    "id": "boot:126728",
+    "hash": "c9dc91552b58942c94926693fa7e2fdd5c588737",
+    "en": "Only three of these advanced suits saw combat.\nEquipped with large fuel tanks."
+  },
+  {
+    "id": "boot:12676c",
+    "hash": "84b14ce3bb84d923836ac40594cfd1b891af4fa3",
+    "en": "Similar to other High Mobility Zakus, but better at ranged combat.\nIts giant bazooka delivers more damage."
+  },
+  {
+    "id": "boot:1267f4",
+    "hash": "d391f47cb9a7e54d87dea7997a63160b3d6a6002",
+    "en": "Psycommu Test Zaku"
+  },
+  {
+    "id": "boot:126830",
+    "hash": "68fc124978eda9f0971d5bc7a71158d2a0691487",
+    "en": "A test unit used to gather Psycommu data\nbefore the Zeong was completed."
+  },
+  {
+    "id": "boot:126880",
+    "hash": "084a3e913832908011414aec28a23898e9a82bdc",
+    "en": "A unique Newtype-only unit armed with hand beams.\nUse the main weapon for direct fire and the sub-weapon for remote attacks."
+  },
+  {
+    "id": "boot:126900",
+    "hash": "29c9f031faefe6904a365db5d7072dbfca8a7848",
+    "en": "Zeong"
+  },
+  {
+    "id": "boot:126924",
+    "hash": "8da69dbddb1ae624200ece2074af55d2050f3342",
+    "en": "A Newtype-only mobile suit designed\nto carry Psycommu weapons."
+  },
+  {
+    "id": "boot:12696c",
+    "hash": "42f766bca0f28e0512011a408a1267477c219de3",
+    "en": "Both arms can attack from any angle.\nCombine the sub-weapon with directional inputs to change formations."
+  },
+  {
+    "id": "boot:1269e4",
+    "hash": "5adcf3eae2963344f0abc54bae9d4fd309f26b04",
+    "en": "Perfect Zeong"
+  },
+  {
+    "id": "boot:126a14",
+    "hash": "fb29fc8e0f8d8d9351dc706c244575d0c83dca64",
+    "en": "A Zeong fitted with legs\nfor combat on the ground."
+  },
+  {
+    "id": "boot:126a58",
+    "hash": "064ce76ee955a257904f4ebabfee9ff5a4390910",
+    "en": "The legs allow ground deployment and improve base stats.\nIts larger size makes it an easier target."
+  },
+  {
+    "id": "boot:126ad0",
+    "hash": "3a7401aa843ac54789396eb2b82397eccd3e87b2",
+    "en": "Casval's Gundam"
+  },
+  {
+    "id": "boot:126b0c",
+    "hash": "ecaa3c8596d94f6ca545a08e96099ad1f6120e30",
+    "en": "Developed using data from the RX-78\nand Zeon technology."
+  },
+  {
+    "id": "boot:126b54",
+    "hash": "4e6b13ccc0f231aaf78682ec09ecae30e64bc5eb",
+    "en": "Tuned for melee more than the standard Gundam.\nLike Char's Zaku, it has a wide range of kicks."
+  },
+  {
+    "id": "boot:126bc8",
+    "hash": "0ed10a2e7ecbc6da30027d315da7066ed6437209",
+    "en": "Agg"
+  },
+  {
+    "id": "boot:126be4",
+    "hash": "59bc49c1aea23005a15c6874eb8598f7e213bd7f",
+    "en": "Mining drills on both arms.\nOriginally built to dig tunnels."
+  },
+  {
+    "id": "boot:126c28",
+    "hash": "7a487bac0864a44b123557decf88c2e6febf8ddc",
+    "en": "A tunneling unit with poor stats and weak attacks.\nUse its small size to dodge fire and close in for melee."
+  },
+  {
+    "id": "boot:126cac",
+    "hash": "5aece1b03843ba36f278f959a9f9ed25bf15f8f9",
+    "en": "Zogok"
+  },
+  {
+    "id": "boot:126cd0",
+    "hash": "c4197c63d4e68e2fefe661538f65b01046d58a34",
+    "en": "A Z'Gok variant\nwith improved ground combat capabilities."
+  },
+  {
+    "id": "boot:126d14",
+    "hash": "ac9d7748fa50491c92fe45720410a52604f9601c",
+    "en": "A Z'Gok tuned for melee.\nIts boomerang missiles and wide cutters are unusual weapons."
+  },
+  {
+    "id": "boot:126d80",
+    "hash": "53af55b05f55c7159c91f2da73cbebfee63091ef",
+    "en": "Matsunaga's High Mobility Gelgoog"
+  },
+  {
+    "id": "boot:126dc4",
+    "hash": "557baa174f4386ebdda6d640c9f356416132eb2c",
+    "en": "Painted white,\nthe White Wolf's personal color."
+  },
+  {
+    "id": "boot:126e04",
+    "hash": "666b5298f85cb76338ec783640afadc6745e575a",
+    "en": "A Gelgoog tuned for Shin Matsunaga.\nLike his High Mobility Zaku, it's built for melee."
+  },
+  {
+    "id": "boot:126e70",
+    "hash": "aa9e06860337f67a54e82cb9787fced68b6c5210",
+    "en": "Ridden's High Mobility Gelgoog"
+  },
+  {
+    "id": "boot:126eac",
+    "hash": "8922f2b38627626bf113580225a067a48b88b97a",
+    "en": "A large backpack improves\nmobility and maneuverability."
+  },
+  {
+    "id": "boot:126ef0",
+    "hash": "a9cd7b1cecc96441f5b5a96f62bd8797fdf41028",
+    "en": "A Gelgoog tuned for Johnny Ridden.\nLike his High Mobility Zaku, it specializes in ranged attacks."
+  },
+  {
+    "id": "boot:126f64",
+    "hash": "a74ee514c37048d4c1b2d1019a8011923ed3e451",
+    "en": "Gelgoog Cannon"
+  },
+  {
+    "id": "boot:126f98",
+    "hash": "291b674b2c50cdd57bff6c28aff0b3b1510e64c1",
+    "en": "A backpack cannon lets it fight\nat close and medium range."
+  },
+  {
+    "id": "boot:126fe0",
+    "hash": "43fabd092889eced7b2f694ae44559800d6109e4",
+    "en": "Its secondary beam cannon gives it long-range capability.\nIt also adds a missile launcher and retains the Gelgoog's base stats."
+  },
+  {
+    "id": "boot:12706c",
+    "hash": "6d1f8c43142dbc6812418af4a12f84256ad42477",
+    "en": "Apsaras II"
+  },
+  {
+    "id": "boot:127098",
+    "hash": "ddd378ca59d0d6ec6dd6ae2d0a4c618415e9207a",
+    "en": "A Minovsky craft test unit\narmed with a mega particle cannon."
+  },
+  {
+    "id": "boot:1270dc",
+    "hash": "9b9fe22feac56c8f35ea5ca367045b1e4db52ace",
+    "en": "Its giant mega particle cannon is devastating. Its special pierces walls.\nIt's a large target and cannot deploy in space."
+  }
+]

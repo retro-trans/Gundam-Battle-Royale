@@ -1,0 +1,952 @@
+[
+  {
+    "id": "boot:1284f0",
+    "hash": "3430dc585ccf59b9a043694b43c9025001884f52",
+    "en": "Beam Rifle (Hyaku Shiki)"
+  },
+  {
+    "id": "boot:128524",
+    "hash": "8a86fb32259019a30ca280ad638d17494f9003e6",
+    "en": "Beam Saber (Hyaku Shiki)"
+  },
+  {
+    "id": "boot:128558",
+    "hash": "4d0d2e30bcf2321fe34f5faf405661811429ab6c",
+    "en": "Mega Bazooka Launcher (Hyaku Shiki)"
+  },
+  {
+    "id": "boot:128598",
+    "hash": "d20a0b39d773569f3b4471d646854244543be708",
+    "en": "Laser Torch (Agg)"
+  },
+  {
+    "id": "boot:1285c0",
+    "hash": "64eedecc7621fcea855ea98c0a2b14146bb3b69e",
+    "en": "Heavy Drill (Agg)"
+  },
+  {
+    "id": "boot:1285e0",
+    "hash": "caffbb3c97dfcb6a7ac034d977b2ba88513dc7ac",
+    "en": "Quad Missile Pod"
+  },
+  {
+    "id": "boot:128604",
+    "hash": "c30dd0d69f674de6760553ba1efa69e28d61e3ba",
+    "en": "Large Beam Rifle (Asshimar)"
+  },
+  {
+    "id": "boot:128634",
+    "hash": "d974efde13de0793cdf17c7e0c4900b472639636",
+    "en": "100mm Machine Gun (BD1)"
+  },
+  {
+    "id": "boot:12866c",
+    "hash": "72330b402133b61e3376023a751c8f8bc4507b50",
+    "en": "Beam Rifle (BD1)"
+  },
+  {
+    "id": "boot:128690",
+    "hash": "8f1644ca176b557bf289aae5f7f91735d0e26e59",
+    "en": "Beam Saber (BD1)"
+  },
+  {
+    "id": "boot:1286b4",
+    "hash": "aba3b07b83bed7e5a0318b6c12c86605a1bd3229",
+    "en": "Beam Saber (BD2)"
+  },
+  {
+    "id": "boot:1286d8",
+    "hash": "55eeb93f42cb01ab0f75d85b113c99aa27e52915",
+    "en": "Beam Rifle (BD3)"
+  },
+  {
+    "id": "boot:1286fc",
+    "hash": "3c61384d30b247efe070d7b0d300644c05cfa913",
+    "en": "Chest Missiles (BD)"
+  },
+  {
+    "id": "boot:128724",
+    "hash": "318ff075d32d2c3cfc56e7b21cb9e3d9dead9823",
+    "en": "Beam Bazooka (Char's Rick Dom)"
+  },
+  {
+    "id": "boot:128768",
+    "hash": "971fdc46a8f6a45c2ba258bf9f99beb448d3a07c",
+    "en": "Giant Bazooka (Dom)"
+  },
+  {
+    "id": "boot:1287a0",
+    "hash": "75702c7e019650b9ee449aa16065d1ad1895647b",
+    "en": "Heat Saber (Dom)"
+  },
+  {
+    "id": "boot:1287d8",
+    "hash": "3e1d78b227975c5a57c7ab3d1a3b35ce26fff081",
+    "en": "Spread Beam (Dom)"
+  },
+  {
+    "id": "boot:128804",
+    "hash": "d2868ba34aa3808e747d9b78eed63454cc062c5c",
+    "en": "Heat Saber (Efreet Kai)"
+  },
+  {
+    "id": "boot:128834",
+    "hash": "23b17e6c1c0d8a8da4cc137838902f57bda164b5",
+    "en": "Twin Grenades (Efreet Kai)"
+  },
+  {
+    "id": "boot:128860",
+    "hash": "49cbb01e902f06a1f0e6550d1d427b196e2d1193",
+    "en": "Leg Missile Pod (Efreet Kai)"
+  },
+  {
+    "id": "boot:128888",
+    "hash": "4d85a572aef4ae0ee7d81d7d5f0ba85a9bb24b91",
+    "en": "Beam Rifle (Ez8)"
+  },
+  {
+    "id": "boot:1288ac",
+    "hash": "55d347b2989774ea4f6627962acc35a34c9d4df3",
+    "en": "Hyper Bazooka (Ez8)"
+  },
+  {
+    "id": "boot:1288e4",
+    "hash": "fdd9a3f2f42e7be7e9b8ced81403b05ad75195a7",
+    "en": "Beam Saber (Ez8)"
+  },
+  {
+    "id": "boot:128908",
+    "hash": "e14416cb2745ba62a63b9fa05ef863256b6b3ca7",
+    "en": "Twin Beam Gun (Full Armor Gundam)"
+  },
+  {
+    "id": "boot:128940",
+    "hash": "5b6f66ac714a0486e402a31112a34356850c6294",
+    "en": "7-Tube Missile Pod (Full Armor Gundam)"
+  },
+  {
+    "id": "boot:128970",
+    "hash": "dc4b2a99297bd21ab1607e1a789296db47b7de46",
+    "en": "240mm Cannon (Full Armor Gundam)"
+  },
+  {
+    "id": "boot:1289a4",
+    "hash": "71c0162e54601b6d7ac66cf1fcd081d68be7b223",
+    "en": "MMP-80 Machine Gun (Zaku II Kai)"
+  },
+  {
+    "id": "boot:1289e4",
+    "hash": "eec54819ca88c979bbd8fb64ba83b3013456b7c0",
+    "en": "Grenade (Zaku Kai, Gelgoog, Asshimar)"
+  },
+  {
+    "id": "boot:128a38",
+    "hash": "b149cb14cd0122334c566d4cc12bf42001f907ca",
+    "en": "Heat Hawk (Zaku II Kai)"
+  },
+  {
+    "id": "boot:128a6c",
+    "hash": "a037402deb63342c56efcc12fc330f050669ea06",
+    "en": "Beam Rifle (Guncannon)"
+  },
+  {
+    "id": "boot:128a98",
+    "hash": "75f9ed68e056555366db12ff1609dc8293e79d58",
+    "en": "Bullpup Machine Gun (GM Command)"
+  },
+  {
+    "id": "boot:128ad8",
+    "hash": "9cdde8ff94b6d79a3f9876b152a864b6a7c47a76",
+    "en": "Beam Saber (GM Command)"
+  },
+  {
+    "id": "boot:128b14",
+    "hash": "b6a9fb69263d8426d9ab78baa33fe88204ea663e",
+    "en": "Beam Gun (GM Command Space)"
+  },
+  {
+    "id": "boot:128b44",
+    "hash": "c0d419f780fcd2b6f04bae99b09a8c17188db089",
+    "en": "Beam Rifle (Gelgoog)"
+  },
+  {
+    "id": "boot:128b70",
+    "hash": "631a45deb97aee67b83e5ba81e4057b071da423a",
+    "en": "Beam Machine Gun (Gelgoog S)"
+  },
+  {
+    "id": "boot:128bb0",
+    "hash": "6422cb183aebae42f0be384c13a296d5809838ee",
+    "en": "Beam Naginata (Gelgoog)"
+  },
+  {
+    "id": "boot:128bf0",
+    "hash": "9f8c8af8647463f75fbd4ad0e2f927004df44cd8",
+    "en": "Heat Rod (Gouf Custom)"
+  },
+  {
+    "id": "boot:128c28",
+    "hash": "1b6a3265ffc4e3105edd52c95e86dea585e2496d",
+    "en": "Heat Saber (Gouf Custom)"
+  },
+  {
+    "id": "boot:128c58",
+    "hash": "ea28c49893ecbfde451bec39cf1e08b621cbe3df",
+    "en": "Gatling Shield (Gouf Custom)"
+  },
+  {
+    "id": "boot:128c90",
+    "hash": "a102a9865aea87e7d1f7a8bf7da8992b887ca3f8",
+    "en": "Beam Spray Gun (GM)"
+  },
+  {
+    "id": "boot:128ccc",
+    "hash": "2f96bd12dfbe518e4b3ff4621a8250f5cc621f72",
+    "en": "Hyper Bazooka (GM)"
+  },
+  {
+    "id": "boot:128cf8",
+    "hash": "93031200e3e494680d9cc5d7e8853b08f14c6272",
+    "en": "Beam Saber (GM)"
+  },
+  {
+    "id": "boot:128d1c",
+    "hash": "fe318d99a0991934bc9aafceddf4d615ad943b73",
+    "en": "Beam Saber (GM WD)"
+  },
+  {
+    "id": "boot:128d44",
+    "hash": "01b11aa26628c0c5160f383f44e035fa770cbe3b",
+    "en": "Triple Missile Launcher (Gelgoog Cannon)"
+  },
+  {
+    "id": "boot:128d84",
+    "hash": "58f97251626f7d2d19e73d69fb539ff6c1f67ce4",
+    "en": "Beam Rifle (GM II)"
+  },
+  {
+    "id": "boot:128db0",
+    "hash": "ff079c1d8a289112832bfbed850d4745eb57a923",
+    "en": "Sticky Launcher (GM II)"
+  },
+  {
+    "id": "boot:128de8",
+    "hash": "268c9e1b03e12c1cdc31563db717a330342f49bc",
+    "en": "Beam Saber (GM II AEUG)"
+  },
+  {
+    "id": "boot:128e18",
+    "hash": "eb8e6bee785530c71e370488d1970c781f7bf35d",
+    "en": "Beam Saber (GM II Federation)"
+  },
+  {
+    "id": "boot:128e44",
+    "hash": "ff949e19c98561db3f3cf14180de6c6e51c20055",
+    "en": "100mm Machine Gun (Ground GM)"
+  },
+  {
+    "id": "boot:128e6c",
+    "hash": "71954d6453009168b6008e58dc94621c9a8b69be",
+    "en": "Grenade (Ground GM)"
+  },
+  {
+    "id": "boot:128e9c",
+    "hash": "e41448db6b4f05ba7b3ef6cc9828a98e8fcd5059",
+    "en": "Beam Saber (Ground GM)"
+  },
+  {
+    "id": "boot:128ec4",
+    "hash": "b91a111d547319d193cde8d3154a0ebbb5c0e6b3",
+    "en": "Hyper Bazooka (G-3 Gundam)"
+  },
+  {
+    "id": "boot:128ef4",
+    "hash": "15bfb775c0fc9de1a94b865b9889bba0d8f2743e",
+    "en": "Beam Javelin (G-3 Gundam)"
+  },
+  {
+    "id": "boot:128f24",
+    "hash": "3024ddc6a8479f2a46fdb9f0761ad9df547d6193",
+    "en": "Hyper Beam Rifle (Gundam Unit 4)"
+  },
+  {
+    "id": "boot:128f74",
+    "hash": "7cfd6eb95393ed72eeca65f1f7e819538ed541da",
+    "en": "Mega Beam Launcher (Gundam Unit 4)"
+  },
+  {
+    "id": "boot:128fbc",
+    "hash": "58591f5c9ce4e85cc88d0e65509ff12d390e7e44",
+    "en": "Beam Saber (Gundam Unit 4)"
+  },
+  {
+    "id": "boot:128fec",
+    "hash": "df8000084dbc01e027a92f9744301af480091457",
+    "en": "Giant Gatling (Gundam Unit 5)"
+  },
+  {
+    "id": "boot:129030",
+    "hash": "81325df51423beb9bf3390401f7ef3a024dc7e84",
+    "en": "Beam Saber (Gundam Unit 5)"
+  },
+  {
+    "id": "boot:129060",
+    "hash": "9387ac6189521e6419d6b0774b28c83ea9fc80a1",
+    "en": "300mm Recoilless Cannon (Gundam Unit 6)"
+  },
+  {
+    "id": "boot:129094",
+    "hash": "87c0534d1f56e7fc5364c9b0e46c817df5c2c1a5",
+    "en": "Beam Saber (Gundam Unit 6)"
+  },
+  {
+    "id": "boot:1290c4",
+    "hash": "2867cb1c1ad1182123f28d87133e194aad9fc56e",
+    "en": "Hyper Bazooka (Casval's Gundam)"
+  },
+  {
+    "id": "boot:1290fc",
+    "hash": "779052619b2423f3c83d923eccf749d148022f2d",
+    "en": "Beam Saber (Casval's Gundam)"
+  },
+  {
+    "id": "boot:129130",
+    "hash": "051de234bced2ce5ad82ef2b31d09f33fed9be77",
+    "en": "Beam Rifle (Gundam)"
+  },
+  {
+    "id": "boot:12915c",
+    "hash": "12764ff6fdffcab90d3d7f2463d5f14b4b50cd41",
+    "en": "Hyper Bazooka (Gundam)"
+  },
+  {
+    "id": "boot:12918c",
+    "hash": "98fecddb577e7a4e2ec45f3d904bb93b3c7c9ca9",
+    "en": "Beam Saber (Gundam)"
+  },
+  {
+    "id": "boot:1291b8",
+    "hash": "962ced69d5c7e45dfceb614a33e0834a6e840b77",
+    "en": "Twin Beam Sabers (MC Gundam)"
+  },
+  {
+    "id": "boot:1291e0",
+    "hash": "49f6e445a173106b10a36a3eed90454d93793543",
+    "en": "100mm Machine Gun (Ground Gundam)"
+  },
+  {
+    "id": "boot:12920c",
+    "hash": "ef0dd48d9d7b5c5d90d7bd2d2b588d1888b95efc",
+    "en": "Missile Launcher (Ground Gundam and GM)"
+  },
+  {
+    "id": "boot:12924c",
+    "hash": "f4e86bc473cbeef3a9ac757ac9c2a783c1fceb85",
+    "en": "180mm Cannon (Ground Gundam)"
+  },
+  {
+    "id": "boot:129284",
+    "hash": "b518e8bb3f5653a9bf2bd28a0b08ee2dca0b637c",
+    "en": "Beam Saber (Ground Gundam)"
+  },
+  {
+    "id": "boot:1292b4",
+    "hash": "b2c95bfb4bc9de9267652ce648ee335d6cb5de5c",
+    "en": "Beam Rifle (Prototype Gundam)"
+  },
+  {
+    "id": "boot:1292e8",
+    "hash": "533aacfbea36879a5bc39037ecaa960d106eff6f",
+    "en": "Beam Saber (Prototype Gundam)"
+  },
+  {
+    "id": "boot:12931c",
+    "hash": "46b9e05682d703d460f41602fde9e96ab2d0109a",
+    "en": "Gundam Hammer (Prototype Gundam)"
+  },
+  {
+    "id": "boot:129364",
+    "hash": "913bd0f344c53253935cb5d2ea36ca62bbedeb11",
+    "en": "Gundam Hammer Grip"
+  },
+  {
+    "id": "boot:129390",
+    "hash": "aa18ac6824b4fa28f0329cb887ab7848f61e1077",
+    "en": "Heat Saber (Gouf)"
+  },
+  {
+    "id": "boot:1293b8",
+    "hash": "adbe3c8b6a1c776e2e46b749937364d2308aa1c1",
+    "en": "Five-Barrel Finger Vulcan (Gouf)"
+  },
+  {
+    "id": "boot:1293ec",
+    "hash": "d985afcf3d534cc0b7894865a4e4a3e0fe39a1ab",
+    "en": "Heat Rod (Gouf)"
+  },
+  {
+    "id": "boot:129410",
+    "hash": "ff3aab5b109a02d0c875bf714513618f0fdad1db",
+    "en": "Needle Missiles (Gyan)"
+  },
+  {
+    "id": "boot:12943c",
+    "hash": "21237e9564bc1c40b61d89e54663dbf5a71bce8f",
+    "en": "Hide Bomb (Gyan)"
+  },
+  {
+    "id": "boot:129464",
+    "hash": "b9a9ac83885af2aef151c8db7babba8841010a0d",
+    "en": "Beam Saber (Gyan)"
+  },
+  {
+    "id": "boot:12948c",
+    "hash": "b29df0b32978bf88a50f225e9f5bdc47ef2ebc3a",
+    "en": "Zaku Machine Gun Kai (Hizack)"
+  },
+  {
+    "id": "boot:1294d4",
+    "hash": "062501ddb2bcfbe944fb210a4c414ff0808a72eb",
+    "en": "Beam Rifle (Hizack and Marasai)"
+  },
+  {
+    "id": "boot:129510",
+    "hash": "8ce2be973e13e87c80479f22caa224ca62e9d7fb",
+    "en": "Waist Missiles (Titans Hizack)"
+  },
+  {
+    "id": "boot:129538",
+    "hash": "bc180bca93b0c49dc7cb3ee2ccbc88bbbd057320",
+    "en": "Heat Hawk (Titans Hizack)"
+  },
+  {
+    "id": "boot:129570",
+    "hash": "9c3689efe8c13109bc340d21387f1fa85b94859d",
+    "en": "Heat Hawk (Federation Hizack)"
+  },
+  {
+    "id": "boot:1295a0",
+    "hash": "1f7a236d8045a345ddfda39eb9e427822bac67bd",
+    "en": "Beam Naginata (Ridden's Gelgoog)"
+  },
+  {
+    "id": "boot:1295dc",
+    "hash": "230e20993d3e306b1cbc5a5b09e8d3b1a6c38a31",
+    "en": "Beam Naginata (Matsunaga's Gelgoog)"
+  },
+  {
+    "id": "boot:129618",
+    "hash": "9efd2d5cee90c4c6675d21b0a6935379e70ce2c3",
+    "en": "Beam Naginata (Gelgoog Cannon)"
+  },
+  {
+    "id": "boot:12964c",
+    "hash": "028b46c6b230892c3e30e5932f906841855d85a4",
+    "en": "Rapid Cannon (High Mobility Gelgoog)"
+  },
+  {
+    "id": "boot:12967c",
+    "hash": "ce6b30370cb441c5f81565c7f647db09cd78523c",
+    "en": "Rocket Launcher (High Mobility Gelgoog)"
+  },
+  {
+    "id": "boot:1296c4",
+    "hash": "7c1205650a8d2c10f9281b3798c93af2eea39f47",
+    "en": "Beam Cannon (Gelgoog Cannon)"
+  },
+  {
+    "id": "boot:1296f8",
+    "hash": "805a45434e1ce649341687b09035b4c24994f59c",
+    "en": "Shotgun (Kampfer)"
+  },
+  {
+    "id": "boot:129730",
+    "hash": "7847d6586ff062efaa57d62c620f95f231403b05",
+    "en": "Giant Bazooka (Kampfer)"
+  },
+  {
+    "id": "boot:129760",
+    "hash": "0c30d1280284d77a0cc828c39b9fa4644e1a2822",
+    "en": "Chain Mine (Kampfer)"
+  },
+  {
+    "id": "boot:12979c",
+    "hash": "17ab4841b5261d4d6fc41bf65b94cba2c296caad",
+    "en": "Beam Saber (Kampfer)"
+  },
+  {
+    "id": "boot:1297cc",
+    "hash": "a6525c59593660df8548e91ec6ade5a2064bb019",
+    "en": "Sturm Faust (Kampfer)"
+  },
+  {
+    "id": "boot:12980c",
+    "hash": "f1aa668e3df7565d6811cbac77c471982957c40b",
+    "en": "Hand Missile (Kampfer)"
+  },
+  {
+    "id": "boot:12983c",
+    "hash": "9b2bf4f58a047ade8d8be3440740d6c956d29563",
+    "en": "Beam Rifle (AEUG Mk-II)"
+  },
+  {
+    "id": "boot:12986c",
+    "hash": "94898578cba2960df24453c1b5438bf5f5bd3da9",
+    "en": "Hyper Bazooka (AEUG Mk-II)"
+  },
+  {
+    "id": "boot:1298a0",
+    "hash": "ce78b984fa81229f3eb4a4cc4e1869170decdfc0",
+    "en": "Beam Saber (AEUG Mk-II)"
+  },
+  {
+    "id": "boot:1298d0",
+    "hash": "a282c19b0bf47905377724026dffef619c167ebd",
+    "en": "Beam Rifle (Titans Mk-II)"
+  },
+  {
+    "id": "boot:129904",
+    "hash": "fba17ffc7eecd25384bf0dc60f9c9fbf18a869af",
+    "en": "Hyper Bazooka (Titans Mk-II)"
+  },
+  {
+    "id": "boot:12993c",
+    "hash": "5beb45d12e98484e7c654c6ba3609952ca937365",
+    "en": "Beam Saber (Titans Mk-II)"
+  },
+  {
+    "id": "boot:129970",
+    "hash": "17608c52ac86f19dda35873924ba6906c3394726",
+    "en": "Vulcan Pod (Mk-II)"
+  },
+  {
+    "id": "boot:12999c",
+    "hash": "839898fb396c152f016e7ecd304607f5ecc800b0",
+    "en": "Dummy Balloon (Marasai)"
+  },
+  {
+    "id": "boot:1299d0",
+    "hash": "0740a53d73bb39dc5bfcf25561d9469ccb0b2a3a",
+    "en": "Beam Saber (Marasai)"
+  },
+  {
+    "id": "boot:1299fc",
+    "hash": "0f973fc6d2694cd7e882cd72b66e9da9e7803acf",
+    "en": "Beam Saber (Messala)"
+  },
+  {
+    "id": "boot:129a28",
+    "hash": "4925f7e0eb2f9e53dc61390de263949d555cdae8",
+    "en": "Mega Particle Cannon (Messala)"
+  },
+  {
+    "id": "boot:129a54",
+    "hash": "3164efbfaa5218a072c4f2e61508475eeac7c384",
+    "en": "9-Tube Missile Pod (Messala)"
+  },
+  {
+    "id": "boot:129a78",
+    "hash": "be020fc193ae10517155b6821e10d784e8ea3885",
+    "en": "Grenade Launcher (Messala)"
+  },
+  {
+    "id": "boot:129ab0",
+    "hash": "6a0a36b3e6ab0de6f78c7ccbde58ed4e2b83acf4",
+    "en": "Beam Rifle (Alex)"
+  },
+  {
+    "id": "boot:129adc",
+    "hash": "7abbdb115f2957bf423c148742ec89f39e85717f",
+    "en": "Arm Gatling (Alex)"
+  },
+  {
+    "id": "boot:129b0c",
+    "hash": "4d4e0121e16037dcd3cb55591275df46b7032025",
+    "en": "Beam Saber (Alex)"
+  },
+  {
+    "id": "boot:129b38",
+    "hash": "9f12ddf993e626f006ebe430a75475fda27f6745",
+    "en": "Beam Pistol (Rick Dias)"
+  },
+  {
+    "id": "boot:129b78",
+    "hash": "10babf71e8cb64d923570d98dafaeaa5f963334e",
+    "en": "Dummy Balloon (Red Rick Dias)"
+  },
+  {
+    "id": "boot:129ba4",
+    "hash": "09d7657614ae0189cd2f06f4d254ae6829806642",
+    "en": "Dummy Balloon (Rick Dias)"
+  },
+  {
+    "id": "boot:129bd0",
+    "hash": "a64fe61fc2f37fcab2c5d7218af0cd740e86a193",
+    "en": "Clay Bazooka (Rick Dias and Hyaku Shiki)"
+  },
+  {
+    "id": "boot:129c1c",
+    "hash": "b1001b4a8bc71dcf53a64ad4d1840789caf7afc6",
+    "en": "Beam Saber (Red Rick Dias)"
+  },
+  {
+    "id": "boot:129c50",
+    "hash": "d640891db65bbd56b4c46d97d492c4c07e7e555f",
+    "en": "Beam Saber (Rick Dias)"
+  },
+  {
+    "id": "boot:129c80",
+    "hash": "4fe795ece847e6785da3fdf64101b83efecd5554",
+    "en": "Heat Hawk (Ramba Ral's Zaku I)"
+  },
+  {
+    "id": "boot:129cb4",
+    "hash": "4b4fcbfd446e3f07ec9c60c6fb3858b51a5c22cd",
+    "en": "Sniper Rifle (GM Sniper II)"
+  },
+  {
+    "id": "boot:129cfc",
+    "hash": "97b13268cf12bdd7c0aecd49b0f47b8735ff7185",
+    "en": "Beam Saber (GM Sniper II)"
+  },
+  {
+    "id": "boot:129d2c",
+    "hash": "82a7e9494dd0a04c7cfecdbdf16b2cfa07a5b17a",
+    "en": "Sniper Rifle (GM Sniper II WD)"
+  },
+  {
+    "id": "boot:129d60",
+    "hash": "be6ecc5eadb1917908fe56b9023ea7e2881c6e65",
+    "en": "Beam Saber (GM Sniper II WD)"
+  },
+  {
+    "id": "boot:129d94",
+    "hash": "8ca43d8a939f175c485ac18977e73902a4a7f01f",
+    "en": "Wire-Guided Five-Barrel MPC (Psycommu Zaku)"
+  },
+  {
+    "id": "boot:129dec",
+    "hash": "420cb5bcb41a2eed4aa2d0a3dfb3423811e21fc1",
+    "en": "Wire-Guided Five-Barrel MPC"
+  },
+  {
+    "id": "boot:129e24",
+    "hash": "74d39fb50dc2302339a7b2951a7fba2b33bf9e8f",
+    "en": "Torso Mega Particle Cannon (Zeong)"
+  },
+  {
+    "id": "boot:129e44",
+    "hash": "77d62d0399dcd7fd5dcbd3142579ae54922b6518",
+    "en": "Head Mega Particle Cannon (Zeong)"
+  },
+  {
+    "id": "boot:129e64",
+    "hash": "e3d738f9056eb566884a55f9215be44641898c8f",
+    "en": "Head Boomerang Missiles (Zogok)"
+  },
+  {
+    "id": "boot:129e9c",
+    "hash": "aca6a1d9a49c32b3a2178af418a77afc2453f3df",
+    "en": "Belly Wide Cutter (Zogok)"
+  },
+  {
+    "id": "boot:129ec8",
+    "hash": "98a264263df7735651113d8b90e79fcbba4914c1",
+    "en": "Beam Rifle (Zeta Gundam)"
+  },
+  {
+    "id": "boot:129ef8",
+    "hash": "2efc8428b9e006ff986eecb071f7d46f8fcb7733",
+    "en": "Hyper Mega Launcher (Zeta Gundam)"
+  },
+  {
+    "id": "boot:129f40",
+    "hash": "9e1a1124065c458c31fe3ca624b37ac89f960a70",
+    "en": "Beam Saber (Zeta Gundam)"
+  },
+  {
+    "id": "boot:129f70",
+    "hash": "04ff90754720002b84521cf2c9cf5aa2009bc929",
+    "en": "Grenade Launcher (Zeta Gundam)"
+  },
+  {
+    "id": "boot:129f9c",
+    "hash": "15e0a5713d4fdf74ae1c43fbd93b378f21086c09",
+    "en": "Zaku Machine Gun"
+  },
+  {
+    "id": "boot:129fd8",
+    "hash": "0069dd2803f16b7504c5c4f6f51ea9e402c716fa",
+    "en": "Zaku Bazooka"
+  },
+  {
+    "id": "boot:12a010",
+    "hash": "b4867753f35bf919e003c960c55e7aaf9e10c9dd",
+    "en": "Magella Top Cannon (Zaku)"
+  },
+  {
+    "id": "boot:12a048",
+    "hash": "ae97a0480d9474279af83341641550544a31171e",
+    "en": "Cracker (Zaku II)"
+  },
+  {
+    "id": "boot:12a078",
+    "hash": "8a995408a76eae4d5e3588207592c82962201945",
+    "en": "Heat Hawk (Zaku)"
+  },
+  {
+    "id": "boot:12a0a0",
+    "hash": "42ec7d5cb8693d0dbb81a56d4ff4f9dda3059f28",
+    "en": "Beam Smart Gun (Zeta Plus C1)"
+  },
+  {
+    "id": "boot:12a0e4",
+    "hash": "e335339a7ec4a2aaedeb1cf40c0cb9e060140cd7",
+    "en": "Beam Rifle (Zeta Plus A1)"
+  },
+  {
+    "id": "boot:12a114",
+    "hash": "b00a60a625e4a1a5dc8001e3f806f2f6ea1b7ca9",
+    "en": "Beam Saber (Zeta Plus A1)"
+  },
+  {
+    "id": "boot:12a144",
+    "hash": "59a77118dbd394adad33ab05fcf5f1c7572aac6c",
+    "en": "Waist Beam Cannon (Zeta Plus A1)"
+  },
+  {
+    "id": "boot:12a168",
+    "hash": "497b50c4794d4a52be7273630b3db3f978a5e007",
+    "en": "Waist Beam Cannon (Zeta Plus C1)"
+  },
+  {
+    "id": "boot:12a18c",
+    "hash": "90e8e5d1c96c1e923f61d58abb2bcc6492eae2f2",
+    "en": "Bop Missiles (Guntank)"
+  },
+  {
+    "id": "boot:12a1b8",
+    "hash": "be1b24d01c054f98b645aedee035ac2abdbbf3df",
+    "en": "Ground Gundam Special"
+  },
+  {
+    "id": "boot:12a1d8",
+    "hash": "5ec6285d746963199522a27370c5de46d74bbe8a",
+    "en": "Head Vulcan (Federation)"
+  },
+  {
+    "id": "boot:12a200",
+    "hash": "0e57eb2ea4fa7b4362309c9c72d8d597fe2e04a1",
+    "en": "240mm Cannon (Guncannon)"
+  },
+  {
+    "id": "boot:12a220",
+    "hash": "0d8b1d00f99050d07362e9595997c3e4689bb622",
+    "en": "120mm Recoilless Cannon (Guntank)"
+  },
+  {
+    "id": "boot:12a250",
+    "hash": "be874829de72201fdf4490d4ad88a5be7e6aa615",
+    "en": "Chest Flare (Ground Gundam)"
+  },
+  {
+    "id": "boot:12a280",
+    "hash": "537006c71b9560bca63c945c2450fecdc8a0d2c6",
+    "en": "Six-Tube Missile Cannon (Z'Gok)"
+  },
+  {
+    "id": "boot:12a2ac",
+    "hash": "36a1d29839538386549c5144273951fccab24d85",
+    "en": "Iron Nail (Z'Gok)"
+  },
+  {
+    "id": "boot:12a2d4",
+    "hash": "1edc04fc188b71c2f0282cbca1cf10317e8f66b5",
+    "en": "Mega Particle Cannon (Char's Z'Gok)"
+  },
+  {
+    "id": "boot:12a2f8",
+    "hash": "10e846167e8f24901bc174cb78222e3b474cbc73",
+    "en": "Mega Particle Cannon (Acguy)"
+  },
+  {
+    "id": "boot:12a310",
+    "hash": "d9e3723d0d6e25919c4725d3b83db86e341952ee",
+    "en": "Iron Nail (Acguy)"
+  },
+  {
+    "id": "boot:12a32c",
+    "hash": "13f4c660d8f83af637c234655aceca99482dc578",
+    "en": "Six-Tube Missile Launcher (Acguy)"
+  },
+  {
+    "id": "boot:12a354",
+    "hash": "7077d37f9778bd5a61435b764c3b7af14ca243b1",
+    "en": "Torpedo (Hygogg)"
+  },
+  {
+    "id": "boot:12a370",
+    "hash": "4eacfccf53f4044d50585f7634f02255b5df1be9",
+    "en": "Iron Nail (Hygogg)"
+  },
+  {
+    "id": "boot:12a390",
+    "hash": "80c799a8d98accbd52b4cbb543c32c5e67704b7e",
+    "en": "Mega Particle Cannon (Hygogg)"
+  },
+  {
+    "id": "boot:12a3ac",
+    "hash": "f867275997260103f40025cbc3cf0e276bd7182a",
+    "en": "Bits (Elmeth)"
+  },
+  {
+    "id": "boot:12a3cc",
+    "hash": "a4de66ccb90d36621b383989a6d3663fc6831113",
+    "en": "Mega Particle Cannon (Elmeth)"
+  },
+  {
+    "id": "boot:12a3e4",
+    "hash": "1cc39152e28cf04b66fbeae785001eee2aa11d14",
+    "en": "Heavy Mega Particle Cannon (Apsaras II)"
+  },
+  {
+    "id": "boot:12a418",
+    "hash": "eea54f7ba21f261128bc39f5ba57ae96f88b036c",
+    "en": "Shock Wave (Apsaras II)"
+  },
+  {
+    "id": "boot:12a43c",
+    "hash": "c158b4b4864304445b0c7107e5f534aa5392db18",
+    "en": "Heavy Mega Particle Cannon (Big Zam)"
+  },
+  {
+    "id": "boot:12a45c",
+    "hash": "4a18eee6efd87634aae4ea0b259965cca9ea13f3",
+    "en": "Mega Particle Cannon (Big Zam)"
+  },
+  {
+    "id": "boot:12a478",
+    "hash": "cb0efc41385ce93436e07f0e8c59f33975dcae87",
+    "en": "Anti-Air Missiles (Big Zam)"
+  },
+  {
+    "id": "boot:12a494",
+    "hash": "358d1d76a4cac011285c5e23c30fa2f8b93de0b1",
+    "en": "Finger Beam Cannons (Psycho Gundam)"
+  },
+  {
+    "id": "boot:12a4c0",
+    "hash": "44a34f2f30c94cb0540dba32be1dadbe41d5e595",
+    "en": "Triple Spread MPC (Psycho Gundam)"
+  },
+  {
+    "id": "boot:12a4f8",
+    "hash": "5879d3013f743376f6bdcf43e61bc2377e721b08",
+    "en": "Head Mega Particle Cannon (Psycho Gundam)"
+  },
+  {
+    "id": "boot:12a524",
+    "hash": "b01307908a3011b3a36907efd29bec5a8797a80e",
+    "en": "GNM Special"
+  },
+  {
+    "id": "boot:12a540",
+    "hash": "841fcc9bf49395f9f2a7d4b066e66eeac347c848",
+    "en": "Special 01 (Both Hands)"
+  },
+  {
+    "id": "boot:12a564",
+    "hash": "1bef7900b465a1b1105bebc2db0a3e4c620e95be",
+    "en": "Special 10 (Both Hands)"
+  },
+  {
+    "id": "boot:12a588",
+    "hash": "e114814341975521ba3433394f4f9a4c01177832",
+    "en": "ZGK Special"
+  },
+  {
+    "id": "boot:12a5a4",
+    "hash": "426ae7027a3ad14caa41be146bce4ae0df96dd91",
+    "en": "Acguy Vulcan"
+  },
+  {
+    "id": "boot:12a5c4",
+    "hash": "79161cafab0c056116387ee09a0940ce942c4391",
+    "en": "Asshimar Melee"
+  },
+  {
+    "id": "boot:12a5dc",
+    "hash": "818238a4265ca559f811e712e2c9bd0d08655a41",
+    "en": "Big Zam Melee"
+  },
+  {
+    "id": "boot:12a5ec",
+    "hash": "636c5cdc7027e9f2e8d9d1d629d839dac364cd65",
+    "en": "Full Armor Gundam Melee"
+  },
+  {
+    "id": "boot:12a5fc",
+    "hash": "91d248827e3cb139d3b79a89590ebd7c49f6abfc",
+    "en": "Guncannon Melee"
+  },
+  {
+    "id": "boot:12a610",
+    "hash": "65f763214e557f2b1f09f710dbe11d94df6c9301",
+    "en": "Psycho Gundam Melee"
+  },
+  {
+    "id": "boot:12a624",
+    "hash": "dde211cddae5de4e32afb9d96fe43cf2461bc237",
+    "en": "Psycommu Zaku Melee"
+  },
+  {
+    "id": "boot:12a638",
+    "hash": "65ed609855c1696788bfebb1057d71f097a9f390",
+    "en": "Zeong Melee"
+  },
+  {
+    "id": "boot:12a648",
+    "hash": "f4001c48f8e6730a158427bcc07624b25df40daf",
+    "en": "Zeta Plus C1 Melee"
+  },
+  {
+    "id": "boot:12a658",
+    "hash": "eca380b1ce9e657bb9935a9e3b2e3b05f6c4fa14",
+    "en": "Zogok Melee"
+  },
+  {
+    "id": "boot:12a668",
+    "hash": "2a1df60bb7719897bce40f71b986566ba15fece7",
+    "en": "Apsaras II Ram"
+  },
+  {
+    "id": "boot:12a68c",
+    "hash": "82c1080c2c8273f1a90e1a513a5e10edf81cc9f7",
+    "en": "Elmeth Ram"
+  },
+  {
+    "id": "boot:12a6a0",
+    "hash": "8f8b7692343989a75a6d657e2032ba0fd58d22c9",
+    "en": "Guntank Ram"
+  },
+  {
+    "id": "boot:12a6b4",
+    "hash": "4a2495003d62508cd58ce725aa908dc3462fbb87",
+    "en": "Saku Machine Gun"
+  },
+  {
+    "id": "boot:12a6dc",
+    "hash": "fac501ef33270f184ebcb0158a46fc3bfe67db04",
+    "en": "Sam Beam Spray Gun (GM)"
+  },
+  {
+    "id": "boot:12a700",
+    "hash": "4abfb02d7e98011a2d776d7f9481912a4090daa0",
+    "en": "Saku Melee (Tentacles)"
+  },
+  {
+    "id": "boot:12a714",
+    "hash": "3aab4dc486437316259c7b1e161f95f56e77ef66",
+    "en": "Sam Ram (Headbutt)"
+  }
+]

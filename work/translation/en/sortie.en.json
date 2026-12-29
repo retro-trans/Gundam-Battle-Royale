@@ -1,0 +1,312 @@
+[
+  {
+    "id": "boot:148254",
+    "hash": "de80de9c63beadc00c9421485dca2b1193d91bbe",
+    "en": "Pick"
+  },
+  {
+    "id": "boot:14825c",
+    "hash": "6f231ef54d3391e78d231513a6ed0c9f449e3759",
+    "en": "OK"
+  },
+  {
+    "id": "boot:148264",
+    "hash": "9d372260276764b2d630974a0bbb62cf7ab95373",
+    "en": "Back"
+  },
+  {
+    "id": "boot:1482e4",
+    "hash": "c47c6a43208360e011ff9f7c069870e8a92956b0",
+    "en": "%s\nis now available."
+  },
+  {
+    "id": "boot:148300",
+    "hash": "23f62894716a6a49514b8434b7ae1e8319225206",
+    "en": "Enemy unit acquired."
+  },
+  {
+    "id": "boot:14831c",
+    "hash": "a0c990d2175b1b6bb7065ba8da3c0e45c7183cd6",
+    "en": "New campaign unlocked."
+  },
+  {
+    "id": "boot:14833c",
+    "hash": "0c4f629a6fe8ccba11514259fbd17e0f2b6f1807",
+    "en": "New mission unlocked."
+  },
+  {
+    "id": "boot:14835c",
+    "hash": "45508d677a684a32699bf0dfa95e5a55703867e3",
+    "en": "%s promoted\nfrom %s to %s."
+  },
+  {
+    "id": "boot:1483cc",
+    "hash": "85d26221704236f1273403d57873417b34ec2095",
+    "en": "Choose a mobile suit."
+  },
+  {
+    "id": "boot:1483e8",
+    "hash": "79252b3a13d884959c73ddfeda60f254d567affd",
+    "en": "Choose a pilot."
+  },
+  {
+    "id": "boot:148408",
+    "hash": "2a4de0dcdbfa4803ca0b98455647f7e98f6e6c3e",
+    "en": "Deploy."
+  },
+  {
+    "id": "boot:148424",
+    "hash": "4ec169fef4fbcb938dcdb5a6641801fd7fda3474",
+    "en": "Start the battle?\nAre you sure?"
+  },
+  {
+    "id": "boot:148448",
+    "hash": "42142f6b80ba4bed20012f0f2ae113828e0e584b",
+    "en": "Can't deploy."
+  },
+  {
+    "id": "boot:148464",
+    "hash": "d78915b03c202ec8aaf98628116450adc4d93126",
+    "en": "Choose a mission."
+  },
+  {
+    "id": "boot:148484",
+    "hash": "491bbe2212db9077d59f2a616a49a2aa02e36ef9",
+    "en": "Go"
+  },
+  {
+    "id": "boot:14848c",
+    "hash": "7c5ad1a56b119f7579cf6290961af3de6f233a55",
+    "en": "MS Tune"
+  },
+  {
+    "id": "boot:14849c",
+    "hash": "16da002ac53a1fc44b4715cc73d756b5f080328e",
+    "en": "Pilot Status"
+  },
+  {
+    "id": "boot:1484d4",
+    "hash": "d8355eed020e4caf220ee06a33124a06daf5bb43",
+    "en": "Choose a stat to tune."
+  },
+  {
+    "id": "boot:148528",
+    "hash": "b87a923e3c6775ed68f0c5d6cc0c0776c144ac9e",
+    "en": "Arms"
+  },
+  {
+    "id": "boot:148530",
+    "hash": "3df1d044cf6c3cf74f5233cd54c17eaacb802ebf",
+    "en": "Tune"
+  },
+  {
+    "id": "boot:14853c",
+    "hash": "80c979928ab91f909922d4cd6c52b97e754a7f43",
+    "en": "Unit"
+  },
+  {
+    "id": "boot:148548",
+    "hash": "f74ef818e39811802f46b93842f1a7ba81e47809",
+    "en": "Level"
+  },
+  {
+    "id": "boot:148554",
+    "hash": "7547afc2debb9ebe53ce20cacb8806e0e8502a3f",
+    "en": "Weapons"
+  },
+  {
+    "id": "boot:148574",
+    "hash": "22d6cb30ffc0e82590e7e5e81d4c60b748b9ab8f",
+    "en": "Returning to the title without saving\nwill erase your progress.\nReturn to the title?"
+  },
+  {
+    "id": "boot:14bdb4",
+    "hash": "31d16184ecc3274ec46255db32d6724555a79b9a",
+    "en": "Connecting."
+  },
+  {
+    "id": "boot:14bdc4",
+    "hash": "450dd66b1d81864ba5b88e71bf60e273d20f6442",
+    "en": "Player %d left.\nNetwork battle canceled."
+  },
+  {
+    "id": "boot:14bed8",
+    "hash": "2bf024954a7d5f7fb763d60f2e8c8ad81d63b8c8",
+    "en": "Ranged"
+  },
+  {
+    "id": "boot:14bee0",
+    "hash": "c119e51ec78f9f1158e73a1300af2231d505d34e",
+    "en": "Melee"
+  },
+  {
+    "id": "boot:14bee8",
+    "hash": "bee8929fdc31b4a577225cf01d9ecb3d80685d3d",
+    "en": "Defense"
+  },
+  {
+    "id": "boot:14bef0",
+    "hash": "435ff2a78e8f397448324aa94fb74fc70d118c3f",
+    "en": "Sense"
+  },
+  {
+    "id": "boot:14bef8",
+    "hash": "1f8de94acc8dc98cf4f438bf607540a699bb3380",
+    "en": "SP"
+  },
+  {
+    "id": "boot:14bf18",
+    "hash": "da1bfe3dd9d2c966bbf82bdeb65079d3b08420a8",
+    "en": "increased."
+  },
+  {
+    "id": "boot:14bfa0",
+    "hash": "7f870891848918ae51e4c827199d07846413a67f",
+    "en": "Zeon"
+  },
+  {
+    "id": "boot:14bfac",
+    "hash": "504eeee30fddc3ed124378da9e354d3b26bf09c0",
+    "en": "AEUG"
+  },
+  {
+    "id": "boot:14bfb8",
+    "hash": "bcac4fd122aa2333b13382edf0dab1ed90740c18",
+    "en": "Titans"
+  },
+  {
+    "id": "boot:14c048",
+    "hash": "b297d6e7ff8b186b42185c9cf3ba25c05a438d51",
+    "en": "System data load canceled."
+  },
+  {
+    "id": "boot:14c09c",
+    "hash": "9e0e6ad6621eeef0fac8ea6e3358561987733e40",
+    "en": "Pilot data load canceled.\nTry again?"
+  },
+  {
+    "id": "boot:14c0e0",
+    "hash": "501cc016a59ed0630d6ba44067c365d6031f3de0",
+    "en": "System data save canceled.\nTry again?"
+  },
+  {
+    "id": "boot:14c120",
+    "hash": "756243c2455e47c2ef209469e73201a168901c9f",
+    "en": "Retry saving pilot data?"
+  },
+  {
+    "id": "boot:14c14c",
+    "hash": "14f0e479a33f4ba00c4965c516282bd200888b1d",
+    "en": "Save complete."
+  },
+  {
+    "id": "boot:14c164",
+    "hash": "e258c0e13c301b3f4444e955364a2a5b98923f47",
+    "en": "Retry saving system data?"
+  },
+  {
+    "id": "boot:122c00",
+    "hash": "a052b645eba5c343114e46371d550c8c833c296d",
+    "en": "Corporal"
+  },
+  {
+    "id": "boot:122c14",
+    "hash": "8592a965bbd6e4c236962cc5778d6acf2e0f5079",
+    "en": "Sergeant"
+  },
+  {
+    "id": "boot:122c28",
+    "hash": "d6352590cfa7436bbc46f568868672833e134f4c",
+    "en": "Master Sergeant"
+  },
+  {
+    "id": "boot:122c40",
+    "hash": "02fd86a5a9b89c3448b5af1398a87014fae69a12",
+    "en": "Ensign"
+  },
+  {
+    "id": "boot:122c50",
+    "hash": "4bdce1f8470658127965cc08ea3e464170d83585",
+    "en": "Lieutenant"
+  },
+  {
+    "id": "boot:122c6c",
+    "hash": "30ec33b921cb0d1295fbe06bc2f93a804d26152f",
+    "en": "Captain"
+  },
+  {
+    "id": "boot:122c7c",
+    "hash": "1201b65bcd562a3126e0948aeec7143a9f5fa35b",
+    "en": "Major"
+  },
+  {
+    "id": "boot:122c8c",
+    "hash": "65eb78fb6bd1b4aee5deaf8f2f2a73a59c2955cb",
+    "en": "Lt. Colonel"
+  },
+  {
+    "id": "boot:122ca0",
+    "hash": "1a481baa221aa64315f8ed235513ec590dd7f55a",
+    "en": "Colonel"
+  },
+  {
+    "id": "boot:122cb0",
+    "hash": "a26623bfea87ce046638444c0dd017e2129d808d",
+    "en": "Vice Admiral"
+  },
+  {
+    "id": "boot:122cd4",
+    "hash": "3c0c5f301fdc573ce65d24a0e48222bcc2c0249f",
+    "en": "Default"
+  },
+  {
+    "id": "boot:123e2c",
+    "hash": "adcee362d88c604af87162f216ba85f25658730e",
+    "en": "GM"
+  },
+  {
+    "id": "boot:139a08",
+    "hash": "4d7124ad36d71adbcc5e07844bd3006422ad9495",
+    "en": "New York"
+  },
+  {
+    "id": "boot:139a18",
+    "hash": "9eb7e1cf35779a3cd4178ed83de9f4881b5afb45",
+    "en": "Grand Canyon"
+  },
+  {
+    "id": "boot:139a2c",
+    "hash": "d72f7f19d348e129393f7388d480cfea2b9c267c",
+    "en": "Desert"
+  },
+  {
+    "id": "boot:139a34",
+    "hash": "4af60396b22a4fd5cba67582d1a216377b67c4a0",
+    "en": "Odessa"
+  },
+  {
+    "id": "boot:139a40",
+    "hash": "471392560dd0b8cea213c54d1b5080906e977e57",
+    "en": "Belfast"
+  },
+  {
+    "id": "boot:139a50",
+    "hash": "e648ad1625211886c6617e82c0166140b984d314",
+    "en": "Island"
+  },
+  {
+    "id": "boot:139a54",
+    "hash": "7966f5e72de6e04f3993f6a128b116236699bb90",
+    "en": "Jaburo Surface"
+  },
+  {
+    "id": "boot:139a64",
+    "hash": "d318f472f3d8760b7744c812d2ba1dc2bb5ff601",
+    "en": "Jaburo Underground"
+  },
+  {
+    "id": "boot:139a74",
+    "hash": "659f94a50429e531a0a3c5d4fa6b6d027926f7ac",
+    "en": "Moon"
+  }
+]

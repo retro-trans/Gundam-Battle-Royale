@@ -1,0 +1,140 @@
+000 You're clear to launch. Come back safe.
+001 All clear. Go ahead and launch.
+002 Begin the operation!
+003 Engage the enemy. Good luck!
+004 Mission start. Stay sharp!|Battle stations. Be careful!
+005 We've entered the mission area.
+006 We've entered the combat zone.
+007 Mission accomplished!
+008 The operation was a success!|Mission complete. You did it!
+009 Mission complete.|Operation successful. Return to base.
+010 The operation was a success.
+011 Operation successful. You did it!|Mission complete.
+012 Mission complete. Good work!|The operation was a success.
+013 Operation successful. Return to base.|All units, withdraw.
+014 I'm afraid the operation has failed.
+015 Operation failed. What a shame.|Operation failed.
+016 Mission failed.
+017 Enemy sighted!
+018 Enemy contact! Intercept them!
+019 Enemy units confirmed.
+020 Enemy reinforcements spotted.
+021 Enemy reinforcements confirmed.
+022 Enemy reinforcements! Engage them!
+023 They keep sending reinforcements! Hold out!
+024 Enemies closing fast! Intercept them!
+025 Your suit has taken minor damage.
+026 You're taking more hits. Watch out!|Damage is building up. Be careful.
+027 Your suit's at its limit! Eject!
+028 Defensive objective located.
+029 The defense objective is under fire!
+030 The defense objective is taking more damage!
+031 The defense objective is in danger!
+032 The defense objective was destroyed.
+033 The defense objective is safe.
+034 The defense objective left the combat zone.
+035 Objective badly damaged! Protect it!|Objective badly damaged! Send backup!
+036 Target detected in the area.|Defensive objective located.
+037 Target spotted. Stay sharp!
+038 The target is taking more damage!
+039 The target is still operational.
+040 Target destruction confirmed!
+041 The target is crossing the combat zone.
+042 The target has left the combat zone.|The target is still operational.
+043 Destroy the remaining targets.
+044 We've lost the target.
+045 The target has entered the combat zone.|We've located the target in the area.
+046 We still have plenty of time.
+047 Half our time is up.
+048 We're almost out of time!
+049 Time's up. I'm sorry.
+050 Warning! You're outside the combat zone.
+051 We're clear of the combat zone. Pulling out.
+052 You're cleared to withdraw from the combat zone.
+053 Our allies are requesting support!
+054 Allies are engaging the enemy.|Our allies are in combat. Cover them!
+055 An allied unit is engaging the enemy.
+056 An allied unit is in danger!
+057 Allied unit heavily damaged!
+058 I'm afraid your wingman is out of action.|Your wingman can't continue the mission.
+059 Hurry!
+060 Be careful.
+061 Be very careful!
+062 Stay alert.
+063 Keep your guard up!
+064 Securing the target is our top priority.
+065 Orders are to capture the target.
+066 Take up escort positions.
+067 Escort them until they leave the area.
+068 Find a way to take it down!
+069 Be careful not to destroy it.
+070 First, focus on finding our ally.
+071 Find and recover the supplies.
+072 Good work! Now recover the rest.
+073 Do not fire on the facility!
+074 Guard the facility and wipe out the enemy.
+075 Keep the enemy away from the facility.
+076 Stop the enemy advance at all costs!
+077 Please, save at least one of them!
+078 Buy us some time!
+079 We'll buy time for the retreating troops.
+080 Our job is to hold off the pursuit force.
+081 Withdraw when the time is right.
+082 Before the drop team moves in...
+083 Before the assault team arrives...
+084 Until the target reaches the area...
+085 Until launch...
+086 All turrets in this sector are down.
+087 You're making good progress on the turrets.
+088 Unidentified contact approaching!
+089 Unidentified enemy mobile suit approaching!
+090 An unidentified unit is closing in!
+091 We've picked up a unit closing fast!
+092 Unidentified enemy approaching!
+093 Buy time until the target reaches the area.
+094 Escort the target until it reaches the area.
+095 Hold the enemy back until the target arrives!
+096 Delay the pursuit force until the target arrives!
+097 Buy time until launch.
+098 Maintain escort until launch.
+099 Keep the enemy away until launch.
+100 Destroy it before launch!
+101 Shoot it down before the drop team moves in!
+102 Shoot it down before the assault team arrives!
+103 I'm Noel Anderson, your operator. Good to meet you.|I'm Yuki Nakasato, your operator. Good to meet you.
+104 I'll brief you and keep you posted during battle.
+105 We're on the same team again! Good to see you.
+106 Move with the directional buttons.
+107 Tap a direction twice to step.
+108 Hold that direction after a step to dash.
+109 Press the thruster button to jump.
+110 You can step and dash in midair.
+111 Watch your thruster gauge as you step, dash and jump.
+112 Press lock-on to target an enemy.
+113 Use the analog stick to switch lock-on targets.
+114 Press the main weapon button to fire.
+115 Press guard and sub-weapon to switch main weapons.
+116 Press the sub-weapon button to attack.
+117 Press the melee button for a close-range attack.
+118 Tap melee repeatedly to chain attacks.
+119 You can use melee attacks mid-dash or in midair.
+120 Press guard to block.
+121 Guard just before a melee hit to parry and stun.
+122 Press sub-weapon and thrust to transform.
+123 Turn left or right. Press up or down to change altitude.
+124 Lock on and move in to board. Sub-weapon to exit.
+125 Lock on and approach cargo. Sub-weapon to drop it.
+126 Use your special gauge for powerful attacks.
+127 Press guard and main weapon for a charged shot.
+128 Press guard and melee for a charged melee attack.
+129 Follow up after knocking an enemy away.
+130 Press guard and thrust for a charge boost.
+131 Press main weapon and melee for a special attack.
+132 Press guard, main weapon and melee for Hyper Mode.
+133 Hold main weapon to lead your target.
+134 Some weapons let you aim freely with the cursor.
+135 Approach a downed enemy and press melee to strike.
+136 Use the directional buttons to steer during a dash.
+137 Dash, thrust, then repeat to double jump.
+138 In flight mode, hold guard to fly toward your target.
+139 You can spend your special gauge during melee attacks.

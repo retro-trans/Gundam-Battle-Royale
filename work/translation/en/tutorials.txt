@@ -1,0 +1,36 @@
+[8]
+8 14 Move with the directional buttons.
+14 24 Tap the same direction twice to step.
+24 30.3 Keep holding that direction after a step to dash.
+32 38 Press the thruster button to jump.
+38 44.4 You can step and dash in midair.
+45.5 52 Watch your thruster gauge when you step, dash or jump.
+55.2 62 Press the lock-on button to lock onto an enemy.
+62 68.8 While locked on, use the analog stick to switch targets.
+70 76.8 Press the main weapon button to attack with your main weapon.
+78 88.9 If your suit carries multiple main weapons, press guard and the sub-weapon button together to switch between them.
+90 96.8 Press the sub-weapon button to attack with your sub-weapon.
+98 104 Press the melee button to attack with your melee weapon.
+104 112 Tap the melee button repeatedly to chain attacks.
+112 118 You can use melee attacks while dashing or airborne.
+120 126 Press the guard button to block.
+126 137 Guard just before a melee attack lands to parry it and briefly stun your enemy.
+139 147 Lock onto a vehicle and approach it to board. Press the sub-weapon button to dismount.
+148 156 Lock onto a container and approach it to pick it up. Press the sub-weapon button to put it down.
+157 166 In a transformable mobile suit, press the sub-weapon and thruster buttons together to switch to mobile armor mode.
+166 174 In flight, press left or right to turn and up or down to climb or descend.
+177.3 184 Spend your special gauge to unleash powerful attacks.
+185.2 192 Press guard and the thruster button together for a charge boost. This uses 20% of your special gauge.
+193.2 200 Press guard and the main weapon button together for a charged shot. This uses 20% of your special gauge.
+201.3 208 Press guard and the melee button together for a charged melee attack. This uses 20% of your special gauge.
+209.3 216 Follow up with another attack after knocking an enemy away.
+217.3 225.8 Press the main weapon and melee buttons together for your suit's special attack. This costs one full gauge.
+225.8 234 Press guard, main weapon and melee together to enter Hyper Mode. This costs two full gauges.
+[9]
+8 16 Hold the main weapon button to lead a moving target and fire more accurately.
+16 24 With some weapons, you can move the cursor to aim anywhere.
+26 34 Approach a downed enemy and press the melee button to strike it on the ground.
+36 44.8 Use the directional buttons to change course while dashing.
+46 55.2 To double jump, dash, use your thrusters, then dash and use your thrusters again.
+56 66 In flight mode, hold guard to fly toward your locked target.
+67 76 You can spend your special gauge to perform a move even in the middle of a melee attack.

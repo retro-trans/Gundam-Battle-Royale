@@ -1,0 +1,377 @@
+[
+  {
+    "id": "boot:124330",
+    "hash": "0744e3a1fbe6682fee2eb6b84950629b2d96e070",
+    "en": "Better overall performance than the Ground Gundam, but fewer weapons.\nThe only Gundam that can use hand grenades."
+  },
+  {
+    "id": "boot:1243b4",
+    "hash": "402bf51356be374306d8e937c50924485908b1d2",
+    "en": "GM Sniper II"
+  },
+  {
+    "id": "boot:1243e8",
+    "hash": "7be41b57f5a60404b8d256940b076c3fb1b7166d",
+    "en": "A high-performance custom GM.\nEquipped with a long-range sniper rifle."
+  },
+  {
+    "id": "boot:124430",
+    "hash": "73410223e6d20344a0d0da1ce0e6ae1dce8c7b8b",
+    "en": "Built for long-range support. Its radar covers almost the entire map.\nIts long-range beam rifle is its only main weapon, but packs a punch."
+  },
+  {
+    "id": "boot:1244d0",
+    "hash": "7a997512e5bcc30ee08d6e52de76abb1b9385c3d",
+    "en": "GM Sniper II (White Dingo)"
+  },
+  {
+    "id": "boot:124504",
+    "hash": "d466275db452504c66a133600dab50efc9a7c299",
+    "en": "Used by the White Dingo Team.\nIts weapons are also customized."
+  },
+  {
+    "id": "boot:124550",
+    "hash": "a6767542b3790d148ce21dc63aaceaeb64c18cb3",
+    "en": "A slight upgrade to the GM Sniper II.\nIts sniper weapon lets you aim anywhere."
+  },
+  {
+    "id": "boot:1245c8",
+    "hash": "315fd359fee505d99a3c300c3cd99a8ecefafa15",
+    "en": "Alex"
+  },
+  {
+    "id": "boot:1245f0",
+    "hash": "f396b94559bb82513abe8960c76d85ee40669808",
+    "en": "Designed for Newtypes\nat the Augusta Research Institute."
+  },
+  {
+    "id": "boot:124638",
+    "hash": "176cb5ee72e95ebca6d515d9859e509a82bfb7da",
+    "en": "Its only main weapon is a beam rifle, but it's among the best Gundams.\nIts mobility makes it formidable at any range."
+  },
+  {
+    "id": "boot:1246c0",
+    "hash": "e6dcfcfa7bdf3d1ad32394ded2e3a5c9dd2fa5c9",
+    "en": "Blue Destiny Unit 1"
+  },
+  {
+    "id": "boot:124700",
+    "hash": "af2aa0052eff240caa0ee818dee8b05f8ff44a6d",
+    "en": "A test unit for the EXAM system.\nIts appearance earned it the name Blue Death."
+  },
+  {
+    "id": "boot:124740",
+    "hash": "6bba4fa987c07543ee258b01039d50cc80b5314c",
+    "en": "Average base stats, but its EXAM special unlocks its true potential.\nNewtypes cannot pilot it."
+  },
+  {
+    "id": "boot:1247c4",
+    "hash": "56120d4fbb13a1445238d82d1b8c431937f671f2",
+    "en": "Blue Destiny Unit 3"
+  },
+  {
+    "id": "boot:124804",
+    "hash": "c2bd386c3eeb96e28eabaa68bd5e3a2bffdfe048",
+    "en": "The third unit in the Blue series.\nEquipped with the EXAM system."
+  },
+  {
+    "id": "boot:124840",
+    "hash": "3ffac09a59b445ce023d3c6f4e9e2016133d51cb",
+    "en": "Its only main weapon is a beam rifle. It outperforms Unit 1, especially\nwith EXAM active. Like Unit 1, it cannot be piloted by Newtypes."
+  },
+  {
+    "id": "boot:1248cc",
+    "hash": "3007b5681fe62c737735288977c8899a6fc36eb8",
+    "en": "Mudrock"
+  },
+  {
+    "id": "boot:12491c",
+    "hash": "ab8958cc614166d423d8644f0627652fa6c56d7e",
+    "en": "Gundam Unit 6, equipped with\nlong-range cannons."
+  },
+  {
+    "id": "boot:124958",
+    "hash": "27f97b90e2088af1dc85cb0058929e3ce600e16c",
+    "en": "The Federation's only hover unit. Excellent all-around performance.\nPowerful secondary cannons and high mobility, but ground only."
+  },
+  {
+    "id": "boot:1249d8",
+    "hash": "8facb3266f3567f8302737aceb619fd29be16a09",
+    "en": "Full Armor Gundam"
+  },
+  {
+    "id": "boot:124a0c",
+    "hash": "5267701bfc7d5bd3afac44ccbea17edd0f68e4bb",
+    "en": "A Gundam fitted with removable armor,\nextra weapons and auxiliary thrusters."
+  },
+  {
+    "id": "boot:124a50",
+    "hash": "4901d10d30e7c77f8ae2cbc06718e7cd08b91ee8",
+    "en": "Added beams, missiles and cannons give this Gundam immense firepower.\nThe extra weapons prevent it from using beam sabers."
+  },
+  {
+    "id": "boot:124ae0",
+    "hash": "8372801e6f3b34176417a268ee722582fe21b6cc",
+    "en": "GM Command"
+  },
+  {
+    "id": "boot:124b0c",
+    "hash": "22c3990e51b342644e78246c3867610d6b567693",
+    "en": "A production variant of the GM\ndeployed late in the One Year War."
+  },
+  {
+    "id": "boot:124b50",
+    "hash": "33cce0dddd0b62c09ea65c623b1c2b8f2cb1ba0c",
+    "en": "An upgraded GM with only a machine gun as its main weapon.\nOne of the few GMs with a rapid-fire special attack."
+  },
+  {
+    "id": "boot:124bcc",
+    "hash": "401a76384c2d2a4b6d0b537faebd313e831facca",
+    "en": "GM Command (Space)"
+  },
+  {
+    "id": "boot:124c0c",
+    "hash": "3688986a36fc85f6295fa990ec24b607238b6806",
+    "en": "Its backpack was replaced\nto improve mobility in space."
+  },
+  {
+    "id": "boot:124c50",
+    "hash": "b5ac809683b1a7598c0dd67c6181811dd6923ab2",
+    "en": "Like the GM Command, but with a beam gun.\nIts special also fires a burst."
+  },
+  {
+    "id": "boot:124cb4",
+    "hash": "90379df4ad62d263b4360544b3dbd84e696c4fd3",
+    "en": "Gundam Unit 4"
+  },
+  {
+    "id": "boot:124ce0",
+    "hash": "d0c7c688f9dffdfef1a748ff755dc67aed226d0b",
+    "en": "Its high-output generator powers\nlarge-caliber beam weapons."
+  },
+  {
+    "id": "boot:124d24",
+    "hash": "9892f31f86b90be2acbaa513865af1de03ab15eb",
+    "en": "A Gundam with a powerful mega beam launcher.\nIts performance is close to Unit 5's."
+  },
+  {
+    "id": "boot:124d88",
+    "hash": "e24a232b896e13a27efb5470b8baa1af7d8652a0",
+    "en": "Gundam Unit 5"
+  },
+  {
+    "id": "boot:124db4",
+    "hash": "18a3dc4a2ef5bf5961c0eaa09b4e01fea4dc055e",
+    "en": "Improved agility and mobility\nto handle a heavy Gatling gun."
+  },
+  {
+    "id": "boot:124df4",
+    "hash": "833a30a971e422098854f19bd8953211fae2e6af",
+    "en": "A Gundam equipped with a giant Gatling gun.\nIts special and charged shots bring out its full potential."
+  },
+  {
+    "id": "boot:124e64",
+    "hash": "4167c4fc97dea37950e50fc18dcaa85f64ba9191",
+    "en": "Sam"
+  },
+  {
+    "id": "boot:124e80",
+    "hash": "601c2fe05cd1f86f7d02baa46ba1f65b47284f00",
+    "en": "A GM simplified for mass production.\nCheaper to build than a Ball."
+  },
+  {
+    "id": "boot:124ec8",
+    "hash": "dd84dccda70ee9dd40b3a986dd207f3c0a706803",
+    "en": "Terrible stats, unlimited potential. Its beam gun might just do the trick.\nIts cartwheels, throws and guard poses are adorable."
+  },
+  {
+    "id": "boot:124f48",
+    "hash": "a9f1ad96f10ef383d22700a3ba0ad6530e33ed27",
+    "en": "Zaku II"
+  },
+  {
+    "id": "boot:124f6c",
+    "hash": "dbb5e49c27d068cb0fffc61824b22ee2062025b7",
+    "en": "Zeon's mass-produced mobile suit.\nA refined design with many variants."
+  },
+  {
+    "id": "boot:124fb4",
+    "hash": "3f3e555486b32989741d0b7886d7077afad9bdf7",
+    "en": "Modest stats, but enough weapons for any situation.\nPress Up to fire the powerful Magella Top cannon over cover."
+  },
+  {
+    "id": "boot:125044",
+    "hash": "ba5ce028debdc68517fb8ddd19d8ce567055cf50",
+    "en": "Zaku II S"
+  },
+  {
+    "id": "boot:12506c",
+    "hash": "80aedba71d41cd2c47d5f6be83bb91a49ac61332",
+    "en": "A command unit with a blade antenna\nfor improved communications."
+  },
+  {
+    "id": "boot:1250b0",
+    "hash": "0453aacf5d317c2befa495c31023ee6157215b5f",
+    "en": "A slightly stronger Zaku with the same weapons.\nIts charged machine gun burst locks onto multiple targets."
+  },
+  {
+    "id": "boot:12512c",
+    "hash": "6931d68d61f06a2e472552f86cd89e2291f95ad9",
+    "en": "Char's Zaku II S"
+  },
+  {
+    "id": "boot:125158",
+    "hash": "90949f25c5f599883f8f94eb03155b193a8f0220",
+    "en": "Char's skill and the S model's mobility\nmade it infamous for being three times as fast as a Zaku."
+  },
+  {
+    "id": "boot:1251a4",
+    "hash": "5645a0c1ff23667c4688f779333619ae4a21c055",
+    "en": "Heavily tuned for much better performance than a regular Zaku.\nExcels at kicks, including its special and charged melee attacks."
+  },
+  {
+    "id": "boot:12521c",
+    "hash": "926f9dc60e0c2c60c497593110fd61e218dded9d",
+    "en": "Zaku II Kai"
+  },
+  {
+    "id": "boot:125244",
+    "hash": "f9dcc2e34f5be5b77ba12b93221d8667670d8721",
+    "en": "The final production model of the One Year War.\nRevised using combat data."
+  },
+  {
+    "id": "boot:125288",
+    "hash": "526cfca7395c079d69449380866026e3a91b76c0",
+    "en": "Outperforms even the command model.\nIts smaller arsenal makes it harder to use."
+  },
+  {
+    "id": "boot:1252f8",
+    "hash": "cb8f2456e22615cdd1c4fb063d15818ef0c61d9f",
+    "en": "Zaku I"
+  },
+  {
+    "id": "boot:125318",
+    "hash": "9dba7ba28e715ad5caf28e913039fd2eb7591189",
+    "en": "Zeon's first mass-produced mobile suit.\nIt remained in service until the war's end."
+  },
+  {
+    "id": "boot:12535c",
+    "hash": "d634f790a8ed7a5bb8341cf93421926c0ef0a786",
+    "en": "An older Zaku with lower base stats.\nIts special is the classic shoulder tackle."
+  },
+  {
+    "id": "boot:1253c0",
+    "hash": "2896db643bd99632c92b9632f2db038306a9f852",
+    "en": "Ramba Ral's Zaku I"
+  },
+  {
+    "id": "boot:1253f0",
+    "hash": "997c931973a6633d3b368cfc18c470b2e4502b62",
+    "en": "Captain Ramba Ral piloted this unit early in the war.\nIt has a blue paint scheme."
+  },
+  {
+    "id": "boot:125440",
+    "hash": "369570be1d2b9570106b023fa3b8ac93248b5d67",
+    "en": "Tuned for close combat to match Ramba Ral's style.\nFurther tuning can make it a melee specialist."
+  },
+  {
+    "id": "boot:1254b8",
+    "hash": "5fddaa0297df996311459caf989eff944af4e37c",
+    "en": "Black Tri-Stars' Zaku I"
+  },
+  {
+    "id": "boot:1254e8",
+    "hash": "e6d82cfc51f81d654562f4420c0ec04390a168ac",
+    "en": "The Black Tri-Stars used this model early in the war.\nIt has a black paint scheme."
+  },
+  {
+    "id": "boot:125530",
+    "hash": "fadf31b65d1a0ae219d775dd4609039f19aa8bbd",
+    "en": "Tuned for extra mobility for the Black Tri-Stars.\nFurther tuning can raise its mobility even more."
+  },
+  {
+    "id": "boot:1255a0",
+    "hash": "1e94679d9362dc33ca8ae2906329d4ac255c3297",
+    "en": "Gouf"
+  },
+  {
+    "id": "boot:1255c0",
+    "hash": "4302513551adbd7f630971e060a5358a9a811304",
+    "en": "A mass-produced Zeon unit with fixed weapons\nfor ground combat against mobile suits."
+  },
+  {
+    "id": "boot:125608",
+    "hash": "8c8b4536ba3f383f4305e36195b057395343dad9",
+    "en": "A Zaku upgraded for close combat at the cost of versatility.\nPress the sub-weapon button again to stop the heat rod attack."
+  },
+  {
+    "id": "boot:12569c",
+    "hash": "42494675a3a2e484b67bf59cee61de264ed581cf",
+    "en": "Gouf Custom"
+  },
+  {
+    "id": "boot:1256cc",
+    "hash": "758aae24d4b7a7984e146bf160f197be446e73c0",
+    "en": "Replaces the standard Gouf's fixed weapons\nfor better midrange combat."
+  },
+  {
+    "id": "boot:125710",
+    "hash": "d4013d7eb23d4f7ae79608ea57e5d0d59467f134",
+    "en": "A Gatling shield replaces the finger Vulcans and holds more ammo.\nIts heat saber also hits slightly harder."
+  },
+  {
+    "id": "boot:125794",
+    "hash": "39fcb4a9d73926f59b1f31c9b0c6217f2aec755c",
+    "en": "Dom"
+  },
+  {
+    "id": "boot:1257b0",
+    "hash": "b1c2201ce30d43a1e70437e10c18e492b0d72990",
+    "en": "A heavy Zeon mobile suit for local combat.\nFast despite its thick armor."
+  },
+  {
+    "id": "boot:1257f4",
+    "hash": "2e55acfd3c72d569985933939fe08cb3fe1f07ff",
+    "en": "A rare hover unit with excellent mobility.\nCombine the giant bazooka with its Jet Stream Attack for devastating firepower."
+  },
+  {
+    "id": "boot:125894",
+    "hash": "3cc43a697cc0b89c36da754e0191dfbdd71c91f6",
+    "en": "Z'Gok"
+  },
+  {
+    "id": "boot:1258b8",
+    "hash": "e7b45608090c3d24a66d46a2eaecdb0128715b94",
+    "en": "An amphibious Zeon mobile suit.\nAlso excels in melee on land."
+  },
+  {
+    "id": "boot:1258f8",
+    "hash": "74087778a4ca1310966bf1f8c248e33a08491386",
+    "en": "Highly mobile underwater and surprisingly agile on land.\nIts main beam weapon is rare for Zeon and easy to use."
+  },
+  {
+    "id": "boot:125990",
+    "hash": "61bb51aea47f89e6503ca371b41630a264460eb6",
+    "en": "Char's Z'Gok S"
+  },
+  {
+    "id": "boot:1259c8",
+    "hash": "038770bbda9d6be6e05f778bcff44680f59906db",
+    "en": "Painted red for Char.\nImproved mobility and communications."
+  },
+  {
+    "id": "boot:125a0c",
+    "hash": "a188a3446f12a43b62f00a2f9aeb02f940bcf0bc",
+    "en": "A major upgrade to the Z'Gok for Char, even easier to handle.\nIts special attack is unique to this model."
+  },
+  {
+    "id": "boot:125aa0",
+    "hash": "06997bd0ba1622fc64bb9b4c3290de0abb8797ae",
+    "en": "Acguy"
+  },
+  {
+    "id": "boot:125ac4",
+    "hash": "50561f6147c81552af0580539e8013cd69359cc1",
+    "en": "A stealthy amphibious mobile suit.\nUsed for scouting and surprise attacks."
+  }
+]

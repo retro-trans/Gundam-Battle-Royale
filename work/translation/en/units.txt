@@ -1,0 +1,75 @@
+124330 Better overall performance than the Ground Gundam, but fewer weapons.|The only Gundam that can use hand grenades.
+1243b4 GM Sniper II
+1243e8 A high-performance custom GM.|Equipped with a long-range sniper rifle.
+124430 Built for long-range support. Its radar covers almost the entire map.|Its long-range beam rifle is its only main weapon, but packs a punch.
+1244d0 GM Sniper II (White Dingo)
+124504 Used by the White Dingo Team.|Its weapons are also customized.
+124550 A slight upgrade to the GM Sniper II.|Its sniper weapon lets you aim anywhere.
+1245c8 Alex
+1245f0 Designed for Newtypes|at the Augusta Research Institute.
+124638 Its only main weapon is a beam rifle, but it's among the best Gundams.|Its mobility makes it formidable at any range.
+1246c0 Blue Destiny Unit 1
+124700 A test unit for the EXAM system.|Its appearance earned it the name Blue Death.
+124740 Average base stats, but its EXAM special unlocks its true potential.|Newtypes cannot pilot it.
+1247c4 Blue Destiny Unit 3
+124804 The third unit in the Blue series.|Equipped with the EXAM system.
+124840 Its only main weapon is a beam rifle. It outperforms Unit 1, especially|with EXAM active. Like Unit 1, it cannot be piloted by Newtypes.
+1248cc Mudrock
+12491c Gundam Unit 6, equipped with|long-range cannons.
+124958 The Federation's only hover unit. Excellent all-around performance.|Powerful secondary cannons and high mobility, but ground only.
+1249d8 Full Armor Gundam
+124a0c A Gundam fitted with removable armor,|extra weapons and auxiliary thrusters.
+124a50 Added beams, missiles and cannons give this Gundam immense firepower.|The extra weapons prevent it from using beam sabers.
+124ae0 GM Command
+124b0c A production variant of the GM|deployed late in the One Year War.
+124b50 An upgraded GM with only a machine gun as its main weapon.|One of the few GMs with a rapid-fire special attack.
+124bcc GM Command (Space)
+124c0c Its backpack was replaced|to improve mobility in space.
+124c50 Like the GM Command, but with a beam gun.|Its special also fires a burst.
+124cb4 Gundam Unit 4
+124ce0 Its high-output generator powers|large-caliber beam weapons.
+124d24 A Gundam with a powerful mega beam launcher.|Its performance is close to Unit 5's.
+124d88 Gundam Unit 5
+124db4 Improved agility and mobility|to handle a heavy Gatling gun.
+124df4 A Gundam equipped with a giant Gatling gun.|Its special and charged shots bring out its full potential.
+124e64 Sam
+124e80 A GM simplified for mass production.|Cheaper to build than a Ball.
+124ec8 Terrible stats, unlimited potential. Its beam gun might just do the trick.|Its cartwheels, throws and guard poses are adorable.
+124f48 Zaku II
+124f6c Zeon's mass-produced mobile suit.|A refined design with many variants.
+124fb4 Modest stats, but enough weapons for any situation.|Press Up to fire the powerful Magella Top cannon over cover.
+125044 Zaku II S
+12506c A command unit with a blade antenna|for improved communications.
+1250b0 A slightly stronger Zaku with the same weapons.|Its charged machine gun burst locks onto multiple targets.
+12512c Char's Zaku II S
+125158 Char's skill and the S model's mobility|made it infamous for being three times as fast as a Zaku.
+1251a4 Heavily tuned for much better performance than a regular Zaku.|Excels at kicks, including its special and charged melee attacks.
+12521c Zaku II Kai
+125244 The final production model of the One Year War.|Revised using combat data.
+125288 Outperforms even the command model.|Its smaller arsenal makes it harder to use.
+1252f8 Zaku I
+125318 Zeon's first mass-produced mobile suit.|It remained in service until the war's end.
+12535c An older Zaku with lower base stats.|Its special is the classic shoulder tackle.
+1253c0 Ramba Ral's Zaku I
+1253f0 Captain Ramba Ral piloted this unit early in the war.|It has a blue paint scheme.
+125440 Tuned for close combat to match Ramba Ral's style.|Further tuning can make it a melee specialist.
+1254b8 Black Tri-Stars' Zaku I
+1254e8 The Black Tri-Stars used this model early in the war.|It has a black paint scheme.
+125530 Tuned for extra mobility for the Black Tri-Stars.|Further tuning can raise its mobility even more.
+1255a0 Gouf
+1255c0 A mass-produced Zeon unit with fixed weapons|for ground combat against mobile suits.
+125608 A Zaku upgraded for close combat at the cost of versatility.|Press the sub-weapon button again to stop the heat rod attack.
+12569c Gouf Custom
+1256cc Replaces the standard Gouf's fixed weapons|for better midrange combat.
+125710 A Gatling shield replaces the finger Vulcans and holds more ammo.|Its heat saber also hits slightly harder.
+125794 Dom
+1257b0 A heavy Zeon mobile suit for local combat.|Fast despite its thick armor.
+1257f4 A rare hover unit with excellent mobility.|Combine the giant bazooka with its Jet Stream Attack for devastating firepower.
+125894 Z'Gok
+1258b8 An amphibious Zeon mobile suit.|Also excels in melee on land.
+1258f8 Highly mobile underwater and surprisingly agile on land.|Its main beam weapon is rare for Zeon and easy to use.
+125990 Char's Z'Gok S
+1259c8 Painted red for Char.|Improved mobility and communications.
+125a0c A major upgrade to the Z'Gok for Char, even easier to handle.|Its special attack is unique to this model.
+125aa0 Acguy
+125ac4 A stealthy amphibious mobile suit.|Used for scouting and surprise attacks.

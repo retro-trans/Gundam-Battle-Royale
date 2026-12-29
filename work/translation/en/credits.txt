@@ -1,0 +1,25 @@
+[2]
+11 15 Voice Cast|Amuro Ray - Toru Furuya|Kai Shiden - Toshio Furukawa|Hayato Kobayashi - Kiyonobu Suzuki
+15 19 Matt Healy - Kenji Tsuji|Shiro Amada - Nobuyuki Hiyama|Christina Mackenzie - Megumi Hayashibara|Agar - Kazuya Nakai
+19 23 Luce Kassel - Yasunori Masutani|Ford Romfellow - Yuji Ueda|Char Aznable - Shuichi Ikeda|Ramba Ral - Masashi Hirose
+23 27 Gaia - Kan Tokumaru|Lalah Sune - Keiko Han|Dozle Zabi - Tessho Genda|Aina Sahalin - Kikuko Inoue
+27 31 Norris Packard - Osamu Ichikawa|Bernard Wiseman - Kenji Tsuji|Ken Bederstadt - Akira Ishida|Nimbus Schterzen - Sho Hayami
+31 35 Shin Matsunaga - Hidetoshi Nakamura|Johnny Ridden - Kazuhiko Inoue|Kamille Bidan - Nobuo Tobita|Quattro Bajeena - Shuichi Ikeda
+35 39 Emma Sheen - Maya Okamoto|Jerid Messa - Kazuhiko Inoue|Four Murasame - Yukana|Paptimus Scirocco - Bin Shimada
+39 42 Buran Blutarch - Hidetoshi Nakamura|Noel Anderson - Megumi Nasu|Yuki Nakasato - Masumi Asano
+42 46 Audio Planning U - Sound Production|Sound Director - Izawa|Sound Production Coordinator - Sasaki
+46 50 Recording - APU Meguro Studio|Mixers - Uchiyama and Taguchi|Assistant Mixer - Kori
+50 55 Bandai Namco Games|Executive Producer - Unozawa|Chief Producers - Sawada and Horiuchi
+55 59 Producers - Goto and Yokoyama|Bec Producers - Isogai and Kayumi|Promotion - Watanabe, Seki and Kurosawa
+59 63 Sales|Nishizawa, Furuta, Kumada and Nakajima
+63 67 Special Thanks|Sotsu Agency - Tamura and Muto|Sunrise - Morita and Nakajima|Hirono and Kanayama
+67 72 Game Development - Artdink|Project Lead - Yagi|Director - Uruma
+72 77 Lead Programmer - Senoo|Programmers - Mukoda, Tanaka, Hashimoto,|Egami and Ikegami
+77 83 Graphics Lead - Iwasaki|Graphic Designers - Abe, Honda, Sugano, Ogawa,|Nakayama, Hata, Yasui and Ahagon
+83 87 Game Design|Yoneyama, Osada and Ogura
+87 91 Scripting - Kitazume, Nagai and Kurosawa|Sound - Nishida, Yoshida and Sato
+91 96 Playtest Supervisor - Harada|Lead Tester - Irie
+96 100 Playtesting|Ono, Ikeda, Inaba, Takahashi,|Tajima, Maekawa and Yamamoto
+100 105 Production Assistance|Yajima, Onishi and Yoshizaki|Studio Artdink - Yajima
+105 110 Production|Bec, Artdink and Studio Artdink
+110 116 Produced by Bandai Namco Games

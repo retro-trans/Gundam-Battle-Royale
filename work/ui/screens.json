@@ -1,0 +1,275 @@
+{
+  "build": "0.8.0",
+  "resolution": [
+    480,
+    272
+  ],
+  "format": "x,y,width,height",
+  "screens": {
+    "p17map": {"build": "0.1.17", "id": "boot:12a9bc", "rect": [51, 202, 421, 30]},
+    "p17pata": {"build": "0.1.17", "id": "boot:12aac8", "rect": [51, 202, 421, 30]},
+    "v012_headless": {
+      "id": "boot:142bec",
+      "rect": [
+        13,
+        235,
+        386,
+        14
+      ],
+      "build": "0.1.2"
+    },
+    "v012_vs": {
+      "id": "boot:142c10",
+      "rect": [
+        13,
+        235,
+        386,
+        14
+      ],
+      "build": "0.1.2"
+    },
+    "v012_option": {
+      "id": "boot:142c2c",
+      "rect": [
+        13,
+        235,
+        386,
+        14
+      ],
+      "build": "0.1.2"
+    },
+    "v012_gallery": {
+      "id": "boot:142c48",
+      "rect": [
+        13,
+        235,
+        386,
+        14
+      ],
+      "build": "0.1.2"
+    },
+    "v012_types2": {
+      "id": "boot:14b35c",
+      "rect": [
+        150,
+        173,
+        296,
+        30
+      ],
+      "build": "0.1.2"
+    },
+    "v012_open": {
+      "id": "boot:14b41c",
+      "rect": [
+        38,
+        42,
+        404,
+        196
+      ],
+      "build": "0.1.2"
+    },
+    "v012_mission": {
+      "id": "boot:130204",
+      "rect": [
+        14,
+        188,
+        452,
+        30
+      ],
+      "build": "0.1.2"
+    },
+    "v0110_menu": {
+      "id": "boot:142bec",
+      "rect": [
+        13,
+        235,
+        386,
+        14
+      ],
+      "build": "0.1.10"
+    },
+    "v0110_brief1": {
+      "id": "briefing.objective",
+      "rect": [
+        234,
+        185,
+        242,
+        39
+      ],
+      "build": "0.1.10"
+    },
+    "v0110_rank3": {
+      "id": "results.skill",
+      "rect": [
+        0,
+        201,
+        480,
+        71
+      ],
+      "build": "0.1.10"
+    },
+    "v0110_next": {
+      "id": "mission.card",
+      "rect": [
+        2,
+        184,
+        476,
+        49
+      ],
+      "build": "0.1.10"
+    },
+    "v012_odessa": {
+      "id": "movie.odessa",
+      "rect": [
+        0,
+        16,
+        480,
+        240
+      ]
+    },
+    "v012_odessa2": {
+      "id": "movie.odessa2",
+      "rect": [
+        0,
+        16,
+        480,
+        240
+      ]
+    },
+    "v012_op2": {
+      "id": "movie.op2",
+      "rect": [
+        0,
+        188,
+        480,
+        80
+      ]
+    },
+    "v012_op2b": {
+      "id": "movie.op2b",
+      "rect": [
+        0,
+        188,
+        480,
+        80
+      ]
+    },
+    "title14": {
+      "id": "movie.title",
+      "rect": [
+        0,
+        236,
+        480,
+        16
+      ]
+    },
+    "intro14c": {
+      "id": "radio.operator.introduction",
+      "rect": [
+        16,
+        200,
+        448,
+        16
+      ]
+    },
+    "intro14d": {
+      "id": "radio.operator.briefing",
+      "rect": [
+        16,
+        200,
+        448,
+        16
+      ]
+    },
+    "hud14": {
+      "id": "radio.pilot.start",
+      "rect": [
+        16,
+        200,
+        448,
+        16
+      ]
+    },
+    "fire14": {
+      "id": "radio.operator.start",
+      "rect": [
+        16,
+        200,
+        448,
+        16
+      ]
+    },
+    "hit14": {
+      "id": "radio.pilot.damage",
+      "rect": [
+        16,
+        200,
+        448,
+        16
+      ]
+    },
+    "hit14b": {
+      "id": "radio.operator.damage",
+      "rect": [
+        16,
+        200,
+        448,
+        16
+      ]
+    },
+    "p15Sreload": {
+      "id": "save.english",
+      "rect": [
+        173,
+        107,
+        291,
+        129
+      ]
+    },
+    "p15Sradio": {
+      "id": "operator.brief",
+      "rect": [
+        128,
+        184,
+        224,
+        32
+      ]
+    },
+    "p15Spilot": {
+      "id": "pilot.start",
+      "rect": [
+        128,
+        192,
+        224,
+        16
+      ]
+    },
+    "p15Rresult": {
+      "id": "versus.draw",
+      "rect": [
+        76,
+        169,
+        248,
+        47
+      ]
+    },
+    "p15Sdamage": {
+      "id": "operator.damage",
+      "rect": [
+        128,
+        184,
+        224,
+        32
+      ]
+    },
+    "p15Shit": {
+      "id": "pilot.damage",
+      "rect": [
+        128,
+        192,
+        224,
+        16
+      ]
+    }
+  }
+}

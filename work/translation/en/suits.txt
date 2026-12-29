@@ -1,0 +1,69 @@
+125b08 Amphibious like the Z'Gok, but slightly weaker overall.|Its extending arms let it strike from farther away.
+125b9c Hygogg
+125bc0 An amphibious suit deployed late in the One Year War.|Its arms house high-output mega particle cannons.
+125c18 More agile than it looks.|Its missile barrage special is devastating.
+125c80 Gelgoog
+125ca4 Deployed late in the One Year War.|Equipped with a beam rifle as standard.
+125cf0 Zeon's best mass-production unit, with high stats and a beam rifle.|Its double-ended beam naginata is effective when surrounded.
+125d7c Gelgoog S
+125da4 A slight upgrade to the Gelgoog for commanders.|Nearly identical stats, but it adds a beam machine gun.
+125e18 Char's Gelgoog S
+125e4c One of the first production units.|Fine-tuned for Char.
+125e90 Char's custom Gelgoog has much higher base stats.|It has unique beam naginata moves and a unique special attack.
+125f24 Kampfer
+125f4c An assault suit deployed by special forces.|Highly mobile and powerful.
+125f98 A fast assault unit with a varied arsenal. A point-blank shotgun blast|is devastating. Its chain mine is powerful but tricky to use.
+126030 Blue Destiny Unit 2
+126070 An EXAM prototype stolen from the Federation|by a special forces unit.
+1260b4 Decent stats, but it shines once EXAM activates.|Its beam weapon and guided missiles make a balanced set.
+126130 Efreet Kai
+126168 Zeon's EXAM-equipped mobile suit.|Modified for greater mobility.
+1261a8 A powerful melee unit with EXAM.|Once active, it can close in at terrifying speed and unleash a combo.
+126228 Rick Dom
+126254 A Dom modified for space combat|with extra thrusters.
+126298 Much like the Dom, but space only.|The secondary spread beam can immobilize enemies, a potent advantage.
+12631c Char's Rick Dom
+126354 Its high-output generator|powers a beam bazooka.
+126394 Heavily upgraded for Char with improved base stats.|Its beam bazooka is even more powerful than the giant bazooka.
+126428 Gyan
+126448 Only a few of these prototypes were built.|Equipped for close combat.
+126490 A high-performance melee specialist.|Its needle missiles and hide bombs are unusual but powerful in skilled hands.
+126508 High Mobility Zaku R-1
+12653c A Zaku with improved mobility|for space operations only.
+12657c Much faster than a Zaku, with stats rivaling the Gelgoog.|This high-mobility model is tuned for melee.
+12660c High Mobility Zaku R-1A
+126640 An R-type with cartridge fuel tanks|for easier maintenance.
+126684 Similar to the R-1 and very powerful for a Zaku.|Tuned slightly toward ranged attacks.
+1266f4 High Mobility Zaku R-2
+126728 Only three of these advanced suits saw combat.|Equipped with large fuel tanks.
+12676c Similar to other High Mobility Zakus, but better at ranged combat.|Its giant bazooka delivers more damage.
+1267f4 Psycommu Test Zaku
+126830 A test unit used to gather Psycommu data|before the Zeong was completed.
+126880 A unique Newtype-only unit armed with hand beams.|Use the main weapon for direct fire and the sub-weapon for remote attacks.
+126900 Zeong
+126924 A Newtype-only mobile suit designed|to carry Psycommu weapons.
+12696c Both arms can attack from any angle.|Combine the sub-weapon with directional inputs to change formations.
+1269e4 Perfect Zeong
+126a14 A Zeong fitted with legs|for combat on the ground.
+126a58 The legs allow ground deployment and improve base stats.|Its larger size makes it an easier target.
+126ad0 Casval's Gundam
+126b0c Developed using data from the RX-78|and Zeon technology.
+126b54 Tuned for melee more than the standard Gundam.|Like Char's Zaku, it has a wide range of kicks.
+126bc8 Agg
+126be4 Mining drills on both arms.|Originally built to dig tunnels.
+126c28 A tunneling unit with poor stats and weak attacks.|Use its small size to dodge fire and close in for melee.
+126cac Zogok
+126cd0 A Z'Gok variant|with improved ground combat capabilities.
+126d14 A Z'Gok tuned for melee.|Its boomerang missiles and wide cutters are unusual weapons.
+126d80 Matsunaga's High Mobility Gelgoog
+126dc4 Painted white,|the White Wolf's personal color.
+126e04 A Gelgoog tuned for Shin Matsunaga.|Like his High Mobility Zaku, it's built for melee.
+126e70 Ridden's High Mobility Gelgoog
+126eac A large backpack improves|mobility and maneuverability.
+126ef0 A Gelgoog tuned for Johnny Ridden.|Like his High Mobility Zaku, it specializes in ranged attacks.
+126f64 Gelgoog Cannon
+126f98 A backpack cannon lets it fight|at close and medium range.
+126fe0 Its secondary beam cannon gives it long-range capability.|It also adds a missile launcher and retains the Gelgoog's base stats.
+12706c Apsaras II
+127098 A Minovsky craft test unit|armed with a mega particle cannon.
+1270dc Its giant mega particle cannon is devastating. Its special pierces walls.|It's a large target and cannot deploy in space.

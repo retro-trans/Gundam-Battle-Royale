@@ -1,0 +1,66 @@
+127188 A Newtype-only mobile armor equipped|with Psycommu weapons called bits.
+1271d4 Mastering its bits is the key to combat.|As with the Zeong, use directional inputs with the sub-weapon to change formations.
+127254 Big Zam
+127278 A giant Zeon prototype mobile armor|with mega particle cannons and an I-field.
+1272c0 Its I-field blocks all beam shots. Its huge cannon and omnidirectional|beams make it a fortress, but it is vulnerable to solid ammunition.
+127348 Saku
+127360 Zeon's mass-produced mobile suit.|Named Saku for how quickly it rolls off the line.
+1273b0 Probably the weakest suit of all. Its only main weapon is a machine gun.|The crackers are stronger. Aim for level 99 in every stat!
+12743c Char's Saku
+127460 A Saku modified for Char.|Three times the performance of a Saku.
+12749c Three times as powerful as a Saku. You know what that means.|At least it still kicks like a suit worthy of Char.
+127504 GM II (AEUG)
+127534 Taken from the Earth Federation by the AEUG.|Different colors, identical performance.
+127580 Slightly stronger than the GM, but it loses the bazooka.|One of the few suits with a sticky launcher as a sub-weapon.
+127608 Rick Dias
+127638 The mobile suit that started Project Z.|Built around a movable frame.
+12767c No standout stats, but excellent balance across the board.|Its dummy balloon can be very effective when used well.
+1276fc Rick Dias (Red)
+12772c A high-mobility upgrade of the early model.|Painted red.
+12776c Originally Quattro's personal unit, tuned beyond the standard Rick Dias.|It also has a different special attack.
+1277f8 Hyaku Shiki
+127820 A gold mobile suit with flexible binders|for high mobility.
+12786c Powerful and agile, with room for further tuning.|Its mega bazooka launcher special is devastating.
+1278ec Gundam Mk-II (AEUG)
+12792c One of three prototypes built.|Kamille stole it at Green Noa.
+127974 Slightly less mobile than the Hyaku Shiki, but just as powerful overall.|Its beam rifle and bazooka make a balanced arsenal.
+1279f0 Zeta Gundam
+127a54 A high-performance Project Z prototype.|It can transform for flight and atmospheric reentry.
+127aa4 High stats and a varied arsenal of beams, sniper weapons and guided rounds.|It can even fly as the Wave Rider. A true all-rounder.
+127b24 Zeta Plus A1
+127b58 A transformable suit based on the Zeta Gundam|for use in the atmosphere.
+127ba0 A ground-only unit with stats much like the Zeta Gundam.|All its weapons use beams. Its special is a beam rifle burst.
+127c20 Zeta Plus C1
+127c54 A transformable suit based on the A1|and redesigned for use in space.
+127c98 Similar to the Zeta Gundam, with a focus on shooting.|It has an easy-to-use beam smart gun and long-reaching melee weapons.
+127d04 GM II (Titans)
+127d30 The GM's successor has better mobility,|improved armor and beam weapons.
+127d74 Hizack (Titans)
+127db0 A Zaku-based suit combining|Zeon and Federation technology.
+127e04 A true successor to the Zaku, with good versatility and decent stats.|Improvements and a beam rifle make it a formidable suit.
+127e78 Hizack (Federation)
+127eac Painted blue, but identical in performance|to the Titans model.
+127ef4 Marasai
+127f18 A mass-produced Titans mobile suit|based on the Hizack.
+127f5c A much stronger Hizack that rivals the Rick Dias.|Timing its dummy balloon is essential.
+127fd0 Asshimar
+127ff8 A transformable mobile armor|designed for atmospheric combat.
+128038 Fast and able to transform into mobile armor. Few weapons, all powerful.|Close in quickly to exploit its strong melee attacks.
+1280bc Gundam Mk-II (Titans)
+1280f8 The RX-78 Gundam's successor,|built with the latest technology.
+12813c High stats and a well-balanced arsenal.|Unlike the AEUG version, its special attack fires a burst.
+1281bc Messala
+1281e0 A transformable mobile armor designed by Scirocco.|Highly mobile and powerful.
+128228 Strong overall, especially in ranged combat.|It carries mega particle cannons, missiles and grenades.
+1282a4 Psycho Gundam
+1282d4 A giant mobile armor for enhanced humans.|It can transform into a mobile suit.
+128320 A mobile beam battery with cannons all over its body.|Its I-field blocks beam damage. It can transform into mobile armor.
+1283b8 Zeta Plus (A1)
+1283d4 Zeta Plus (C1)
+128408 Bustliner
+128434 Skiure
+128454 Dodai
+128470 Dodai Kai
+128490 Geta
+1284ac Base Jabber
+1284d0 Shackles

@@ -1,0 +1,14 @@
+1415cc No Memory Stick inserted. To save, insert one with at least 
+141628 KB free.
+141664 Not enough free space on the Memory Stick. Free up another 
+1416d8 KB to save.
+1416f0 Save complete.
+141714 No Memory Stick inserted.
+14bed8 EFSF
+14bf18 %s/%s\n%s %s\nProgress %d%%/%d%%\nTime %02d:%02d:%02d
+14bf54 %s\n%s %s\nProgress %d%%\nTime %02d:%02d:%02d
+14c504 Gundam Battle Royale
+14c52c Pilot Data
+14c548 System Data
+14c560 Gundam Battle Royale system data
+14c5a4 New Save Data

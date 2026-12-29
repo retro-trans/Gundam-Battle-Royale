@@ -1,0 +1,61 @@
+12b638 A Warrior's Ideal
+12b660 Protect the idle Guntanks.|Destroy the enemy mobile suits.
+12b694 Protect the idle Guntanks.|Destroy the Gouf Custom.
+12b6c8 The enemy spotted Guntanks deployed in Lhasa for Operation Odessa.|They're offline. Protect them from enemy mobile suits.
+12b754 The Shaking Battlefield
+12b784 Protect allied mobile suits.|Destroy the enemy mobile suits.
+12b7ac An unidentified mobile armor appears to belong to Zeon.|Team up with your allies to destroy it.
+12b81c Assault on Solomon
+12b850 Destroy all enemy units and gun emplacements.|Secure the entrance to the fortress.
+12b890 Destroy all gun emplacements.|Destroy the enemy mobile suits.
+12b8b8 Destroy the fortress entrance.|Destroy the enemy mobile suits.
+12b8e8 We've begun the assault on Solomon to break Zeon's defenses.|Destroy all enemy gun emplacements to secure a way inside.
+12b970 Infiltrate Solomon
+12b9a0 Reach the heart of Solomon.
+12b9c0 Destroying Solomon's outer guns opened a way inside.|Wipe out the defenders and reach the fortress core.
+12ba34 Terror of the Big Zam
+12ba70 Destroy the Big Zam.
+12ba88 Our troops report a huge mobile armor that can deflect beams.|Wait outside Solomon and destroy it on sight.
+12bb14 The White Wolf
+12bb34 Defend the Magellan-class battleship.|Destroy the enemy mobile suits.
+12bb6c Enemy forces have surrounded a Magellan on patrol.|Intercept their mobile suits immediately and protect the ship.
+12bbf4 Conscon's Assault
+12bc28 Destroy all 12 Rick Doms.|Defend White Base from attack.
+12bc68 Destroy the Musai-class light cruiser.|Defend White Base from attack.
+12bca4 A Zeon warship full of Rick Doms is nearing the 13th Independent Unit.|Protect White Base and wipe out the enemy mobile suits.
+12bd2c When the Fog Lifts
+12bd60 Defend the medical center.|Destroy the enemy mobile suits.
+12bd9c Defend the new mobile suit.|Destroy the enemy mobile suits.
+12bdcc Enemies are near the medical center at Side 6's Libot Colony.|Repel them to protect the top-secret tests underway there.
+12be50 Battle for Texas
+12be80 Destroy Zeon's mobile suits.
+12be9c An unknown enemy mobile suit is hiding in Side 5's Texas Colony.|Enter the colony and destroy it on sight.
+12bf20 Stop the Jaburo Drop
+12bf58 Defend the entrance bulkhead.|Destroy the enemy drop force.
+12bf94 Zeon has found the entrance to Jaburo.|Intercept the enemy mobile suits approaching the base.
+12c008 Underground Defense
+12c044 Defend the base core.|Destroy the enemy mobile suits.
+12c078 Enemy mobile suits have broken through the entrance.|They seem to be targeting the base core. Destroy them all.
+12c0f4 A Tragedy in Jaburo
+12c128 Defend base headquarters.|Destroy the enemy mobile suits.
+12c15c Many of Zeon's drop troops are inside the underground base.|Defend the core and wipe out the intruding mobile suits.
+12c1d4 Over the Snowy Peaks
+12c200 Zeon is shipping supplies from western North America to Jaburo.|Attack the convoy with your ally to cut off the assault force.
+12c28c Search the Seabed
+12c2bc Defend the Big Tray.|Recover and deliver the sunken containers.
+12c300 Defend the Big Tray.|Escort it out of the combat zone.
+12c340 Enemy MS sank a sub carrying new weapons off Central America.|Destroy them and recover the scattered cargo for the Big Tray.
+12c3cc A Shower over Jaburo
+12c3f8 Destroy the mass-produced MS.
+12c410 Suspected Zeon units have appeared over Jaburo.|They look like mobile suits of unknown type. Proceed with caution.
+12c48c Twinkling Stars
+12c4b8 Destroy all gun emplacements.|Destroy the fortress entrance.
+12c4f4 Enter the fortress through the gate.
+12c510 Command has ordered Operation Star One against A Baoa Qu.|Destroy the fortress defenses to secure a way inside.
+12c598 Space Fortress A Baoa Qu
+12c5dc Destroy all enemy mobile suits.
+12c5f8 Escape the fortress.
+12c610 Our forces have finally breached A Baoa Qu.|Enter the fortress and destroy all remaining enemy mobile suits.
+12c68c The Final Battle
+12c6b4 Destroy the Zeong.
+12c6c8 We're overwhelming Zeon. Operation Star One is in its final phase.|Eliminate the remaining Zeon forces to secure A Baoa Qu.

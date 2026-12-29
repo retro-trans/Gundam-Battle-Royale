@@ -1,0 +1,692 @@
+[
+  {
+    "id": "boot:12dc84",
+    "hash": "c987b6e22166bbaa1d9f915ac067879ebffc50aa",
+    "en": "The Gates Open"
+  },
+  {
+    "id": "boot:12dcac",
+    "hash": "caca597eb3ffceaf68db33728c41139282bc85ae",
+    "en": "Find the switch and open the bulkhead."
+  },
+  {
+    "id": "boot:12dcd0",
+    "hash": "8c576ab294e16b3ad99028fd89a1da39d58f001c",
+    "en": "We've entered Jaburo and are preparing to attack Federation HQ.\nOpen the bulkhead around the base core to clear a path."
+  },
+  {
+    "id": "boot:12dd68",
+    "hash": "fb4a56c8e57ac653c782fc26e26f5dc75db945f8",
+    "en": "Destroy Federation headquarters."
+  },
+  {
+    "id": "boot:12dd88",
+    "hash": "f8816ff065d08bb23824cea2fdde96831f73092f",
+    "en": "We're launching a full assault on Federation HQ in Jaburo.\nFind and destroy the command center to cut off their command chain."
+  },
+  {
+    "id": "boot:12de04",
+    "hash": "60ced91037c4348352c3374c2a5cc67f580a56d4",
+    "en": "Central American Supply Line"
+  },
+  {
+    "id": "boot:12de34",
+    "hash": "e8bede0887e4df2f9723953b0a243c0ee888dc7c",
+    "en": "Protect the Gallop land ship.\nEscort it out of the combat zone."
+  },
+  {
+    "id": "boot:12de6c",
+    "hash": "0d528026cd2bc9b3f5e9782aa823803d1bd8fd7c",
+    "en": "We're dropping on Jaburo to regain ground lost at Odessa.\nEscort the drop force from California Base."
+  },
+  {
+    "id": "boot:12def0",
+    "hash": "d01a86a52c730ee643c6db23d292e0de4b187176",
+    "en": "Approaching Footsteps"
+  },
+  {
+    "id": "boot:12df24",
+    "hash": "9ff8f9a8f6f015e988a7de5f1800dded97362d94",
+    "en": "Defend the arsenal.\nDestroy all enemy mobile suits."
+  },
+  {
+    "id": "boot:12df58",
+    "hash": "a35116942bc25a61fa5b2334b76a5f454c177884",
+    "en": "The enemy infiltrated California Base during the drop.\nProtect the weapons for the Jaburo assault and wipe them out."
+  },
+  {
+    "id": "boot:12dfd4",
+    "hash": "0a078082ebd6f46240978c7c33b8e86ba66f13d8",
+    "en": "Well done, Woody!"
+  },
+  {
+    "id": "boot:12e010",
+    "hash": "f0c16f4ac8f3ee7d099c996132e4ce21d0077ca2",
+    "en": "Something feels different inside Federation HQ at Jaburo.\nIt's unsettling, but we still have a base to capture."
+  },
+  {
+    "id": "boot:12e090",
+    "hash": "f5b56bd3d495ede6b699df1e2e44ba7447c8f6f8",
+    "en": "Space on Fire"
+  },
+  {
+    "id": "boot:12e0c4",
+    "hash": "a2b3a49d16c91a7a071f67db2a75468cdd2d746f",
+    "en": "Defend the fortress entrance.\nDestroy all enemy mobile suits."
+  },
+  {
+    "id": "boot:12e0f8",
+    "hash": "52c6c62a50720ae2ef487df07d0937be7bdbd5f3",
+    "en": "Defend the fortress entrance.\nDestroy the Federation fleet."
+  },
+  {
+    "id": "boot:12e130",
+    "hash": "3b5c88dd72b126ac682e044c85c1634d7b2b39b0",
+    "en": "The Federation is attacking A Baoa Qu, our last line of defense.\nDestroy all enemy warships and mobile suits. Hold the line."
+  },
+  {
+    "id": "boot:12e1bc",
+    "hash": "89c5904f39b504d71aeec43f56af284f6e7d53df",
+    "en": "Defend fortress headquarters.\nDestroy all enemy mobile suits."
+  },
+  {
+    "id": "boot:12e1ec",
+    "hash": "7a2e8315bd798851914a3f3546455042f07c66e9",
+    "en": "Federation forces have breached A Baoa Qu.\nClear the fortress of enemy units and defend headquarters."
+  },
+  {
+    "id": "boot:12e278",
+    "hash": "43066fbdd51710c580daa9470f67b01eab131bb3",
+    "en": "Destroy all enemy mobile suits.\nDestroy all enemy ships."
+  },
+  {
+    "id": "boot:12e2a4",
+    "hash": "d23ccc2e77f8abb8e598feca16d19aa6aa7b4362",
+    "en": "Destroy the MC Gundam."
+  },
+  {
+    "id": "boot:12e2c0",
+    "hash": "ff4a3131f82ebc1b401f751a865d5846e81747bb",
+    "en": "Both sides have suffered heavy losses. Command orders us to fight on.\nDestroy the remaining Federation forces."
+  },
+  {
+    "id": "boot:12e344",
+    "hash": "91b8d3d1df4aebcda9f901034f321cb1fd1daad3",
+    "en": "After the Theft"
+  },
+  {
+    "id": "boot:12e36c",
+    "hash": "e45dae0f01d6d10b7dce9d4713760d9f12b2497b",
+    "en": "Protect Blue Destiny Unit 2.\nDestroy all enemy mobile suits."
+  },
+  {
+    "id": "boot:12e39c",
+    "hash": "dc457620b2add292749f1f9cc6895196cd8fdce0",
+    "en": "We've captured a valuable EXAM unit from the Federation.\nJoin it and wipe out the mobile suits in pursuit."
+  },
+  {
+    "id": "boot:12e424",
+    "hash": "773743f9e9bcb82130e238481d292a3c270ee178",
+    "en": "The Thoroughbred Duo"
+  },
+  {
+    "id": "boot:12e454",
+    "hash": "3524a3a2022ced99929b854a2adcf5347fe73b16",
+    "en": "A warship outside the main battle at A Baoa Qu may be a reinforcement.\nPursue it at once and eliminate the enemy."
+  },
+  {
+    "id": "boot:12e4cc",
+    "hash": "8891e7f1f38ec61344f02bb840d55062f313d346",
+    "en": "Overcoming Grief"
+  },
+  {
+    "id": "boot:12e500",
+    "hash": "8eb6df5ca1e67e702cfa8906dc1069946229d456",
+    "en": "Destroy the Federation fleet.\nDestroy all enemy mobile suits."
+  },
+  {
+    "id": "boot:12e534",
+    "hash": "063dc2b14e3203411f5950bfe70c430ab22706c3",
+    "en": "An enemy ship is closing on our warship bound for A Baoa Qu.\nDestroy it and its forces before our ship comes within range."
+  },
+  {
+    "id": "boot:12e5b8",
+    "hash": "8faba7c7eb0b15d5306a482d8d70646f13401f17",
+    "en": "Infiltrate Gryps"
+  },
+  {
+    "id": "boot:12e5e4",
+    "hash": "eafd46faf3091cb75febc092416e9a60576bfdcc",
+    "en": "Enter the Green Noa residential area.\nUse the switches to open the shutters."
+  },
+  {
+    "id": "boot:12e624",
+    "hash": "071d21f29f1be7a50644751ed8734f87555f7b0c",
+    "en": "The Titans are testing new mobile suits inside Gryps.\nInfiltrate Gryps and investigate the tests."
+  },
+  {
+    "id": "boot:12e6a8",
+    "hash": "23e1bbad6dba57ac868dbf293521060e2f6de38c",
+    "en": "The Black Gundam"
+  },
+  {
+    "id": "boot:12e6d4",
+    "hash": "20f7b3117d004055de67316019015cd07a48d45f",
+    "en": "Protect the stolen Gundam Mk-II.\nDestroy all pursuers."
+  },
+  {
+    "id": "boot:12e714",
+    "hash": "c61cd5bb941e76954dc53cc2a270d68f87c5d90b",
+    "en": "A boy who hates the Titans has taken the new Gundam.\nProtect him and escape Gryps together."
+  },
+  {
+    "id": "boot:12e788",
+    "hash": "3d282243fe2546222c290f19e47d5d1c174edb6e",
+    "en": "Far Side of the Moon"
+  },
+  {
+    "id": "boot:12e7b0",
+    "hash": "d45c58c27028d4b4a5031af867c16b905498340d",
+    "en": "Escort the Argama out of the combat zone."
+  },
+  {
+    "id": "boot:12e7d8",
+    "hash": "3d727858b672a8f5b27d32332c9450481d064ff9",
+    "en": "The AEUG warship Argama has left the lunar city of Amman.\nIntercept the Titans' mobile suits and protect the Argama."
+  },
+  {
+    "id": "boot:12e858",
+    "hash": "8291fddb36510ea1e15a6c9c63ad10556e091dfe",
+    "en": "Clashing Ambitions"
+  },
+  {
+    "id": "boot:12e884",
+    "hash": "b3ed2b484bc61c80c07336587be6674f605f959a",
+    "en": "Destroy the Alexandria-class warship."
+  },
+  {
+    "id": "boot:12e8a8",
+    "hash": "9fabcb67f3d7a04daba725b516d20bc27e88a674",
+    "en": "The Titans are massing to disrupt the Jaburo drop.\nRepel their mobile suits and the Alexandria to stop them."
+  },
+  {
+    "id": "boot:12e93c",
+    "hash": "4821a06ef1c974e427cc3f0cb93de61b7929c650",
+    "en": "Free from Gravity"
+  },
+  {
+    "id": "boot:12e970",
+    "hash": "15f12d4c4a7b8bde6eb2789d6f7dc1dae3b78aec",
+    "en": "As overcrowding drove humanity into space, pioneers gathered on the Moon.\nFight on to turn the eyes of those bound to Earth toward space."
+  },
+  {
+    "id": "boot:12ea08",
+    "hash": "dca671fb07b02f5603e22132af1d148ce292bbc1",
+    "en": "Winds of Jaburo"
+  },
+  {
+    "id": "boot:12ea34",
+    "hash": "66764eac6fa67802ff002044ebde4c332504f201",
+    "en": "Destroy base headquarters."
+  },
+  {
+    "id": "boot:12ea4c",
+    "hash": "5dae3eaa6d27f75c9ed6b1d43ac7d0af8aea1225",
+    "en": "Our drop succeeded and our troops have entered Federation HQ.\nDestroy the base facilities to finish the operation."
+  },
+  {
+    "id": "boot:12eac8",
+    "hash": "ca4e70c0e39d527d931da2fb93135004128e7a94",
+    "en": "How to Fly"
+  },
+  {
+    "id": "boot:12eaf0",
+    "hash": "402591bb3e5e7ab23c776a485c1633d782673809",
+    "en": "Federation mobile suits are over the Bahamas.\nLaunch from the air on a Dodai Kai and wipe them out."
+  },
+  {
+    "id": "boot:12eb6c",
+    "hash": "94537e9132eebd2d184b7dbf9c00eabf08269bf7",
+    "en": "Audhumla's Escape"
+  },
+  {
+    "id": "boot:12eba0",
+    "hash": "8b9608d912fac84be7d03f4de391f6bf69a4e76e",
+    "en": "Escort the Audhumla out of the combat zone."
+  },
+  {
+    "id": "boot:12ebc0",
+    "hash": "4ccfe4d7b815707d3ff5dbc8a086b5213dcf25db",
+    "en": "Amuro Ray, hero of the One Year War, has left Federation custody for Karaba.\nEscort the Audhumla and Amuro to safety."
+  },
+  {
+    "id": "boot:12ec48",
+    "hash": "bf373ec648f75ddeef3b0586460e87c2151693a4",
+    "en": "Hong Kong City"
+  },
+  {
+    "id": "boot:12ec78",
+    "hash": "d3d2c4e3ceb199107b7add2772bf3d132c30f61a",
+    "en": "Destroy the Psycho Gundam."
+  },
+  {
+    "id": "boot:12ec94",
+    "hash": "1fa799735a47e49b98bd726a75d9acc7039973d9",
+    "en": "An unidentified giant mobile armor has appeared in Hong Kong.\nDrive it off before it destroys the city."
+  },
+  {
+    "id": "boot:12ed0c",
+    "hash": "b2c3cc5aa87d3dc5644f26b101a2fe565d786063",
+    "en": "Before the Storm"
+  },
+  {
+    "id": "boot:12ed3c",
+    "hash": "323d48920eec3e9a47df0f131c41f0f3a8a307f3",
+    "en": "Protect the Audhumla.\nDestroy the enemy mobile suits."
+  },
+  {
+    "id": "boot:12ed68",
+    "hash": "84c5ac8ba7f754b398bcc9633ea1a590657eb845",
+    "en": "A Federation patrol spotted the Audhumla and attacked.\nLaunch on a Dodai Kai and defend the ship."
+  },
+  {
+    "id": "boot:12ede0",
+    "hash": "f66786f69f405d168e1002cd1d2b9e9360c4d617",
+    "en": "Storm over Kilimanjaro"
+  },
+  {
+    "id": "boot:12ee18",
+    "hash": "cc4135dc1acfd4c381ebe45f9f4cd811db4845ba",
+    "en": "Destroy the Marasai."
+  },
+  {
+    "id": "boot:12ee2c",
+    "hash": "28db529baa0ac1423c4639c822f9d2f6c5e57cc9",
+    "en": "Kilimanjaro is the Titans' largest stronghold on Earth.\nSupport Karaba's assault on the base and strike the Titans."
+  },
+  {
+    "id": "boot:12eec0",
+    "hash": "fb083bf37a5b710286407f094afac146b83966d7",
+    "en": "Stop the stolen\nGundam Mk-II."
+  },
+  {
+    "id": "boot:12eee8",
+    "hash": "dfab13cbf285550d2706d67f7163d9e6b9f90573",
+    "en": "Wipe out the enemy mobile suits."
+  },
+  {
+    "id": "boot:12ef00",
+    "hash": "cfb85a0ca50e37ebdc9273377f50bf59d140d493",
+    "en": "The stolen Gundam Mk-II is escaping with AEUG mobile suits.\nClear the colony of AEUG forces and recover the Gundam Mk-II."
+  },
+  {
+    "id": "boot:12efa4",
+    "hash": "8335f257fb907e7bb87995534813d350849ad176",
+    "en": "Destroy the Argama before it escapes."
+  },
+  {
+    "id": "boot:12efc0",
+    "hash": "37d7e5c5c9c088c0cbc2ae2c56a1401b3da7343d",
+    "en": "We spotted the AEUG flagship Argama leaving Amman.\nAttack and sink it before it leaves lunar space."
+  },
+  {
+    "id": "boot:12f040",
+    "hash": "9427b577b1779196e67ba492acfefbe7f9b884b3",
+    "en": "Rebels in the Shadows"
+  },
+  {
+    "id": "boot:12f070",
+    "hash": "29a884476ae0ccdf9b29a6d05dd7f73eec05218a",
+    "en": "Find and protect allied mobile suits.\nDestroy enemy mobile suits."
+  },
+  {
+    "id": "boot:12f0a0",
+    "hash": "c82c5c73eebe0c9e935c057d0d3d59a2dacf4ddc",
+    "en": "AEUG rebels are gathering in an abandoned port at Side 1.\nEnter the port and suppress them on sight."
+  },
+  {
+    "id": "boot:12f118",
+    "hash": "d6df09c222d76b41a9b31f0ebed3ef4731c16a68",
+    "en": "Breakthrough in Space"
+  },
+  {
+    "id": "boot:12f14c",
+    "hash": "148806e5c6eb349ae900694eeb66b793da4cb1c9",
+    "en": "Protect the Alexandria-class warship.\nDestroy enemy mobile suits."
+  },
+  {
+    "id": "boot:12f184",
+    "hash": "8bcf35efa600fa70a7a0f3e1c2abab7dd79453a7",
+    "en": "The AEUG plans a drop on Federation HQ in Jaburo.\nCover the Alexandria as it moves to block the drop and wipe out the AEUG."
+  },
+  {
+    "id": "boot:12f224",
+    "hash": "d3646ea7759a93194ce524e3e2220f29027e3e56",
+    "en": "AEUG drop troops are already inside Jaburo.\nHold positions around headquarters and intercept their suits."
+  },
+  {
+    "id": "boot:12f298",
+    "hash": "e3fce753aedd3a83929e7cbb193d0c9b3aff6ad7",
+    "en": "The Price of Carelessness"
+  },
+  {
+    "id": "boot:12f2cc",
+    "hash": "a7cbe3fa8415b026a8d7bd567f5199e563e2f288",
+    "en": "Deliver supplies to the target area.\nDestroy all enemy mobile suits."
+  },
+  {
+    "id": "boot:12f304",
+    "hash": "0f4cf4392e382aaf390930b773a5852bd570e154",
+    "en": "A transport ran aground off the US West Coast, scattering supplies.\nRecover them and watch for AEUG raiders."
+  },
+  {
+    "id": "boot:12f38c",
+    "hash": "7b1201d40a954cedfc6a40531eb0f295ca053921",
+    "en": "Cut Off the Escape"
+  },
+  {
+    "id": "boot:12f3bc",
+    "hash": "b5323579a63822df70c6ec1309a5270db93dfb5f",
+    "en": "Destroy the Audhumla.\nDestroy the enemy mobile suits."
+  },
+  {
+    "id": "boot:12f3e8",
+    "hash": "2de3f57d638c9097a193668befe059993363f994",
+    "en": "Captain Amuro escaped Federation custody and joined Karaba.\nShoot down the Garuda-class Audhumla to capture him."
+  },
+  {
+    "id": "boot:12f47c",
+    "hash": "caa99596ab0f5af27e2419e137536b02c890cb76",
+    "en": "Protect the Psycho Gundam.\nDestroy enemy mobile suits."
+  },
+  {
+    "id": "boot:12f4ac",
+    "hash": "3f4f199d2c16395b63c35144745d9ba8fd7fcce7",
+    "en": "AEUG and Karaba members are hiding in Hong Kong.\nSupport the Psycho Gundam and eliminate the enemy."
+  },
+  {
+    "id": "boot:12f544",
+    "hash": "2701cb6124b88733ff95342ed40e0cf6e982d30d",
+    "en": "Destroy the Audhumla."
+  },
+  {
+    "id": "boot:12f55c",
+    "hash": "f5a242010bf1d095b7de41c9eef62954821aca6f",
+    "en": "The Audhumla is over the Red Sea and still appears to aid the AEUG.\nHurry there and destroy the ship and its mobile suits."
+  },
+  {
+    "id": "boot:12f5f8",
+    "hash": "c238ff60f6f67b76e351a33f3469b66f869ed13e",
+    "en": "AEUG mobile suits have dropped near Kilimanjaro Base.\nSupport the Psycho Gundam and wipe out the AEUG and Karaba forces."
+  },
+  {
+    "id": "boot:12f680",
+    "hash": "d73744dd0f83d7a4072bd67bd2db2a5591175643",
+    "en": "Earth in Our Hands"
+  },
+  {
+    "id": "boot:12f6b0",
+    "hash": "e915e4792956565fa55214ae15e753e0fd17aa2a",
+    "en": "Steel giants sense the human lust for battle and storm the jungle.\nFight to reclaim Earth from those who made the colonies their home."
+  },
+  {
+    "id": "boot:12f74c",
+    "hash": "aa8485af7bda3f3b4e3e3900b6fdecb8e58d4102",
+    "en": "Duel in the Ruins"
+  },
+  {
+    "id": "boot:12f770",
+    "hash": "acb918d3022937969b7e33384e309a290b2f2fd8",
+    "en": "Free-for-All"
+  },
+  {
+    "id": "boot:12f77c",
+    "hash": "6ead6b6acd0959e4288aa036fb82b28501d89ce8",
+    "en": "Four players compete\non separate teams."
+  },
+  {
+    "id": "boot:12f7a4",
+    "hash": "3a3a1199ec1a8ac1a21565a782913896688bd702",
+    "en": "Master of the Cliffs"
+  },
+  {
+    "id": "boot:12f7cc",
+    "hash": "8d8ea91e425dec71b5a1e2ddc46e102ba9ee88f6",
+    "en": "Desert Duel"
+  },
+  {
+    "id": "boot:12f7f4",
+    "hash": "749111c9a1b6435bd94e926538e6735757c2538d",
+    "en": "Warriors of Odessa"
+  },
+  {
+    "id": "boot:12f820",
+    "hash": "5c886881247debdfee061a92daf39323f94b2761",
+    "en": "Ruler of the Seas"
+  },
+  {
+    "id": "boot:12f848",
+    "hash": "439225b7fd338303359ac790352dab42aaae9ae1",
+    "en": "War-Torn Beach"
+  },
+  {
+    "id": "boot:12f870",
+    "hash": "62878ddbcf6acca56bb21b990564efd03d172af7",
+    "en": "Jungle Survival"
+  },
+  {
+    "id": "boot:12f8b0",
+    "hash": "b9e02e051b3ac87cc1f9698343d2ec2ad8022f24",
+    "en": "Battle in the Abyss"
+  },
+  {
+    "id": "boot:12f8f4",
+    "hash": "de192f636617e95a0e9087ff5f24beda6ed34187",
+    "en": "Frozen Battlefield"
+  },
+  {
+    "id": "boot:12f920",
+    "hash": "59c1db92c8d10acf94b22c3da35f551710390016",
+    "en": "City at War"
+  },
+  {
+    "id": "boot:12f950",
+    "hash": "a9baa50be013b58176f716b15c74121a6254a382",
+    "en": "Lost in the Void"
+  },
+  {
+    "id": "boot:12f980",
+    "hash": "ff0d428bb2d17477a4cf5c8db2a50a40b114fa1c",
+    "en": "Battle in a Vacuum"
+  },
+  {
+    "id": "boot:12f9b8",
+    "hash": "450bebcd523265e68057022267ccd1c1944d0042",
+    "en": "Sealed Battlefield"
+  },
+  {
+    "id": "boot:12f9ec",
+    "hash": "ff4afd5143b825864b87c604743474168694a81f",
+    "en": "Showdown in the Depths"
+  },
+  {
+    "id": "boot:12fa14",
+    "hash": "4d79aa3a1d949be6933a1b06e5276e9288687ff3",
+    "en": "Wasteland Duel"
+  },
+  {
+    "id": "boot:12fa48",
+    "hash": "83dd5d3f9c1d762d965af90bcc6b8d2a604878c6",
+    "en": "War in the Wasteland"
+  },
+  {
+    "id": "boot:12fa70",
+    "hash": "97200cfebcd857d9e07dae7c9275fda000bb6c5d",
+    "en": "Blockade - Desert"
+  },
+  {
+    "id": "boot:12fab0",
+    "hash": "2a75697f0f9be02d2eb2b47fd4e4476d83714036",
+    "en": "Hunting"
+  },
+  {
+    "id": "boot:12fac0",
+    "hash": "4fb5a4fa8953c7d4c585558a7e43a7e413690954",
+    "en": "Destroy enemies fleeing the battlefield.\nThe player with the most kills wins."
+  },
+  {
+    "id": "boot:12fb04",
+    "hash": "a2958a141ef803203da49d49f6633ea6ac0b4b63",
+    "en": "Blockade - Mountain Base"
+  },
+  {
+    "id": "boot:12fb2c",
+    "hash": "eacda7cd38eb94b95505c60a61622956e4ee0ef3",
+    "en": "Blockade - Islands"
+  },
+  {
+    "id": "boot:12fb50",
+    "hash": "3daaffb7f0be160041de55a7d718be0ddc3656c6",
+    "en": "Blockade - Jungle"
+  },
+  {
+    "id": "boot:12fb74",
+    "hash": "bc11146f2cfae68f3d26b4de0b21545edcb1c7b7",
+    "en": "Blockade - Moon"
+  },
+  {
+    "id": "boot:12fb98",
+    "hash": "269d34865a96e19731f0927f74e2b7a180d14202",
+    "en": "Blockade - Snowy Peaks"
+  },
+  {
+    "id": "boot:12fbbc",
+    "hash": "e9ecfb8aa8ae665597aa99d39dee800601cf3d87",
+    "en": "Blockade - Colony Wall"
+  },
+  {
+    "id": "boot:12fbe8",
+    "hash": "2c52790a45730047d879ce8bc7bce60d56c3a67f",
+    "en": "Dead Men's Cargo - City"
+  },
+  {
+    "id": "boot:12fc20",
+    "hash": "ad1102ab860c4111eee2be77f3f79a4e60abb7f9",
+    "en": "Container Run"
+  },
+  {
+    "id": "boot:12fc30",
+    "hash": "26d582a7a8f1ab3c363ec4296aa94bfb85591576",
+    "en": "Take containers to your base.\nThe team with the most wins."
+  },
+  {
+    "id": "boot:12fc6c",
+    "hash": "92be45329f6930698dee627e5dffea3101352532",
+    "en": "Dead Men's Cargo - Fortress"
+  },
+  {
+    "id": "boot:12fc90",
+    "hash": "887efc5dcd554ef9e2351949f81ed0013e5c964d",
+    "en": "Giant in the Sands"
+  },
+  {
+    "id": "boot:12fcd0",
+    "hash": "457e1aa0442bdd837d3668c6b5656c08e705f507",
+    "en": "Big Target - Earth"
+  },
+  {
+    "id": "boot:12fcec",
+    "hash": "0aeb3ee79599d6ca7e61132135c98391fcc7ab64",
+    "en": "Team up to destroy\nlarge weapons and warships."
+  },
+  {
+    "id": "boot:12fd18",
+    "hash": "663d35b21bef79488352e4930a303024bece0328",
+    "en": "Warship Corridor"
+  },
+  {
+    "id": "boot:12fd40",
+    "hash": "2c0326cbcfa5e18dfa4f94a9abd662e9c7463a14",
+    "en": "A Ship on the Moon"
+  },
+  {
+    "id": "boot:12fd7c",
+    "hash": "dcd0e39b6a372dc0c13da7c74d58d7464a9d2697",
+    "en": "Big Target - Space"
+  },
+  {
+    "id": "boot:12fd98",
+    "hash": "d4db2f9e175cab81cb20ddbcbddd30a98975a6fb",
+    "en": "Terror of Solomon"
+  },
+  {
+    "id": "boot:12fdd0",
+    "hash": "05eb5ec6e98c78e9a372b9aff3a03f4e59754fde",
+    "en": "Score for kills within the time limit\nand for defeating every scheduled MS."
+  },
+  {
+    "id": "boot:12fe84",
+    "hash": "425a759a76ee1668513ae7cb38a01115c05bc7db",
+    "en": "MS Parade"
+  },
+  {
+    "id": "boot:12fe98",
+    "hash": "d57375ab7dfaf29d0c5d89800e55f63bbc3b71e6",
+    "en": "Team up to destroy\nwaves of enemy mobile suits."
+  },
+  {
+    "id": "boot:12fee0",
+    "hash": "ebdc3c364eedec2b91516393a456ce5c2111e011",
+    "en": "Cover the Guntanks in the city.\nWipe out the advancing enemy force."
+  },
+  {
+    "id": "boot:12ff38",
+    "hash": "6797b1b4cdec0c9acd5057b607f6fa5e148f68bf",
+    "en": "Deliver containers to the pickup point."
+  },
+  {
+    "id": "boot:12ff58",
+    "hash": "48b2bc76954a4d40ffd3ec9f1388468f7b7914df",
+    "en": "Take containers to the pickup point.\nGuard the Gaw during recovery."
+  },
+  {
+    "id": "boot:12ff90",
+    "hash": "59bcb242a59515e19b2906b4586f60b9480635af",
+    "en": "Recover and deliver the parts left behind\nwhen we evacuated the outpost."
+  },
+  {
+    "id": "boot:12ffec",
+    "hash": "661e329df58e748ebc2508d14720385e47b7b0ba",
+    "en": "Defend the Magellan-class battleship.\nProtect it until launch."
+  },
+  {
+    "id": "boot:130030",
+    "hash": "4a30ca4fa0308d19f5a6f68ea4675112ab34b389",
+    "en": "Hold off the enemy until the Magellan\nis ready to launch and see it safely off."
+  },
+  {
+    "id": "boot:130090",
+    "hash": "f1a8d93b692e788d5efbf43ef7dceaecfa53c656",
+    "en": "Rebels have breached Federation HQ.\nStand by near HQ and intercept them."
+  },
+  {
+    "id": "boot:1300ec",
+    "hash": "a3cd3498f589e079abeda6fcb588fb4d163cf1d5",
+    "en": "Destroy Zeon's mobile suits.\nUse the switches to open shutters."
+  },
+  {
+    "id": "boot:130128",
+    "hash": "8c703229fa35473faf2d8d9713b311f6c7fa61aa",
+    "en": "Cover the allied breach of the fortress."
+  },
+  {
+    "id": "boot:130144",
+    "hash": "3a94ccf3dc0772d1a62ae9c3652642d87e0626b5",
+    "en": "The gates of A Baoa Qu are open.\nWipe out all mobile suits inside."
+  },
+  {
+    "id": "boot:13019c",
+    "hash": "91a8b0fead4a57dc08d5acb4e0646f20b1ea2e24",
+    "en": "A patrol spotted the Audhumla.\nLaunch from the air and prepare to intercept."
+  }
+]

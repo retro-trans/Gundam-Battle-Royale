@@ -1,0 +1,206 @@
+127164 Elmeth
+136430 Type 61 Tank
+136450 Big Tray Land Ship
+13647c Gun Emplacement
+136494 Missile Battery
+1364bc Fly Manta
+1364e0 Core Fighter
+13650c Medea
+136524 White Base
+136548 Big Tray Forward Cannon
+13657c Big Tray Side Turret
+1365a8 Big Tray Rear Turret
+1365d4 White Base Main Gun
+1365fc White Base Mega Particle Cannon
+136630 White Base AA Gun
+13665c Land Mine
+136674 Naval Mine
+136684 Time Bomb
+1366a4 Container
+1366c4 Jaburo Entrance
+1366f0 Jaburo Entrance (Destroyed)
+136714 Secret Passage Switch
+136748 Underground Blast Door
+136778 Base Facility
+13679c Base Facility (Destroyed)
+1367bc Hangar
+1367e0 Hangar (Destroyed)
+136800 Guntank Decoy
+136828 Bustliner
+13684c Public
+136868 Core Booster
+136890 Ball
+1368a8 Space Launch
+1368d0 Salamis
+1368ec Salamis Main Gun
+136904 Salamis Secondary Gun
+136928 Salamis Missiles
+13694c Salamis AA Gun
+136968 Magellan
+136988 Magellan Main Gun
+1369a0 Magellan Missiles
+1369bc Magellan AA Gun
+1369d8 Sam
+1369ec Magella Attack
+136a18 Gallop
+136a44 Magella Top
+136a68 Dopp
+136a80 Garma's Dopp
+136aa4 Gaw Attack Carrier
+136acc Apsaras II
+136af0 Gallop Machine Gun
+136b08 Gallop Turret
+136b48 Base Building
+136b60 Base Building (Destroyed)
+136b7c Agg
+136b90 Skiure
+136bac Gattle
+136bc4 Jicco
+136bdc Komusai
+136bf8 Musai
+136c10 Musai Main Gun
+136c24 Musai Missiles
+136c3c Zanzibar
+136c5c Zanzibar Main Gun
+136c74 Zanzibar Forward AA Gun
+136c94 Zanzibar AA Gun
+136cb0 Dodai YS
+136cd0 Zeong Head
+136cf4 Zeong Arm
+136d18 Bit
+136d2c Psycommu Zaku Arm
+136d54 Saku
+136d6c Argama
+136d88 Argama Mega Particle Cannon
+136da4 Argama Main Gun
+136dbc Argama Secondary Gun
+136dd4 Argama Rear Main Gun
+136df0 Audhumla
+136e10 Beam Battery
+136e30 Dodai Kai
+136e4c Shackles
+136e68 Dummy Balloon
+136e84 Alexandria
+136eac Alexandria Main Gun
+136ecc Alexandria Secondary Gun
+136eec Alexandria Mega Particle Cannon
+136f10 Alexandria AA Gun
+136f34 Garuda
+136f54 Base Jabber
+136f78 Geta
+136f90 Research Facility
+136fb0 m13 Fortress Door A
+136fd4 m14 Fortress Door B
+136ff0 m12 Outer Wall Large Door
+137010 m12 Outer Wall Door
+137028 m12 Outer Wall Door (Invulnerable)
+137048 m12 Large Door (Invulnerable)
+13706c m09 Snow Base Large Door
+13708c m09 Snow Base Door
+1370a8 ENTDIS Dummy
+1370d0 Area Marker (Circle)
+1370fc Area Marker (Rectangle)
+137cb8 Sync error
+137ce0 Waiting for link.
+139974 Background Off
+139980 SP Off
+13998c Transparent Backfaces Off
+13999c Battle Gauge Off
+1399ac Draw Arms Collision
+1399c8 Draw Hit Collision
+1399e0 Draw Field Collision
+1399fc Hide Clock
+139a78 09
+139a80 10
+139a88 11
+139a90 12
+139a98 13
+139aa0 14
+139aa8 15
+139ab0 Off
+139ab4 Light
+139abc Fog
+139ac4 Filter 0
+139ad0 Filter 1
+139adc Clear
+139ae0 Dusk
+139ae4 Night
+139ae8 Rain
+139aec Heat Wave
+139af4 Cloudy
+139af8 Underground
+139b00 Dusk (Desert)
+139b0c Pink
+139b14 TEST RAT
+139b24 Title RAT
+139b34 NORMAL
+139b44 COCKPIT
+139b54 ROT
+139b5c FIX
+139b64 SIDE
+139b70 DUEL
+139b7c FREE
+139b88 SIDE LEFT
+139b9c TARGET
+139bac 1st PERSON
+139bc0 FIELD
+139bcc LOW
+139bd4 1
+139bd8 2
+139bdc 3
+139be0 4
+139be4 100%+200%
+139bf8 50%+150%
+139c0c Effect Test 0
+139c20 Effect Test 1
+139c34 Effect Test 2
+139c48 Effect Test 3
+139c5c Billboard Test 0
+139c70 Billboard Test 1
+139c84 Billboard Test 2
+139c98 Billboard Test 3
+139cac GBT
+139cb4 Fed vs Zeon
+139cbc OFF
+139cc4 Toggle
+139ccc Next Target
+139cd4 ID Order
+139cdc R + Direction
+139ce8 Analog
+139cf4 First Target
+139d00 Field Select
+139d14 Weather Select
+139d24 Edit Parameters
+139d3c Debug Bar
+139d4c Invincible
+139d54 Player Invincible
+139d64 Team Invincible
+139d7c Change Camera
+139d8c Tune Attack Modifier
+139da0 Display On/Off
+139db0 Field Viewer
+139dc4 Switch Lock-On
+139dd8 Graphics Test
+139dec Script Test
+139e00 Run Script ID
+139e18 Camera Speed
+139e28 Force Clear
+139e38 Replay
+139e44 Continuous Screenshots
+139e5c AI Debug
+139e6c Unlimited SP
+139e80 Unlimited Thrusters
+139e94 Adjust Melee Hitbox
+139ea8 Reload
+13a6f0 Connection timed out.
+13a730 Connection lost.
+142980 Dummy
+140eb8 N/A
+142d30 Mobile Suit Gundam (TV)
+142d4c The 08th MS Team (OVA)
+142d68 War in the Pocket (OVA)
+142d88 Mobile Suit Zeta Gundam (TV)
+142da4 Game Original
+142db8 Zeonic Front (Game)
+142dd0 Encounters in Space (Game)
+142dec The Ace Pilot (Game)

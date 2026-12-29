@@ -1,0 +1,77 @@
+12c758 End of the Chase
+12c780 The stolen EXAM unit has been spotted in Side 5's debris field.|It could be a serious threat if it rejoins Zeon. Destroy it now.
+12c80c Crimson Lightning
+12c838 Defend the Salamis.|Destroy the enemy mobile suits.
+12c868 Defend the Salamis.|Destroy the Musai-class light cruiser.
+12c8a0 Johnny Ridden's aces have surrounded a Salamis-class cruiser.|Rush to the combat zone and support the Salamis.
+12c920 Western Patrol
+12c94c Destroy the Big Tray land ship.|Destroy the enemy mobile suits.
+12c980 Federation troops slipped past our patrols in the Mojave Desert.|Deploy and repel them on sight to hold the front.
+12ca00 Secrets in the Wasteland
+12ca38 Deliver as many containers as possible.|Guard the Gaw during recovery.
+12ca78 Escort the Gaw out of the combat zone.
+12ca98 We lost classified files and supplies while leaving the Quito outpost.|Watch for Federation attacks and recover them for the Gaw.
+12cb30 Destroy all gun emplacements.
+12cb50 Advance to the underground base entrance.
+12cb6c The entrance to Federation HQ may lie in the Amazon rainforest.|Search the area patrolled by enemy MS and find the entrance.
+12cbf0 Cover the Landing
+12cc1c Provide cover until three allied MS land.
+12cc40 Our landing in Europe has begun near the English Channel.|Cover the descent of our mobile suits and protect the force.
+12ccb8 Deserted City
+12cce4 Destroy the Big Tray land ship.
+12cd04 An enemy land ship is passing through a ruined city en route to the Black Sea.|Infiltrate its route and destroy the Big Tray.
+12cd9c Destroy the White Base unit.|Protect the allied Gouf.
+12cdd0 The Federation's new ship, the Trojan Horse, is near the Baku desert.|Join Captain Ramba Ral's special unit and destroy it.
+12ce50 White Dingoes
+12ce78 Destroy the Medea transport.
+12ce90 Destroy the enemy mobile suits|before the Gaw arrives.
+12cec4 Escort the Gaw attack carrier.
+12cedc Destroy enemy transports to cut off supplies and secure our routes.|Then secure the skies for the Gaw attack carrier.
+12cf64 Where Nightmares Lurk
+12cfa0 Destroy all enemy mobile suits.|Protect allied mobile suits.
+12cfcc The Federation is developing new mobile suits at Torrington Base.|Cover your allies and eliminate the enemy to seize the base.
+12d054 Hope in Space
+12d088 Protect the HLV.
+12d09c Leave the combat zone.
+12d0b4 The HLV is preparing to launch from Australia.|Repel Federation forces trying to stop it and withdraw immediately.
+12d13c Odessa Front
+12d16c Destroy all enemy units.
+12d184 Destroy the Medea transport.|Destroy all enemy units.
+12d1b0 The Federation plans a major assault on our base at Odessa.|Weaken its forces by picking them off before they assemble.
+12d244 We have orders to abandon Odessa.|Guard the commander's HLV until launch, then leave the combat zone.
+12d2d4 Destroy the Magellan-class battleship.
+12d2f0 The Federation has taken Odessa and is moving troops into space.|Destroy the battleship before launch to stop the reinforcements.
+12d36c Indigo Blue
+12d398 Stop the enemy from leaving the combat zone.
+12d3b8 Federation forces in Asia are advancing on Odessa.|Repel them and prevent their entry into Europe to defend Odessa.
+12d448 Destroy all Guntanks.|Protect allied mobile suits.
+12d474 Leave the combat zone.|Protect allied mobile suits.
+12d49c The Federation is deploying Guntanks in Lhasa.|Destroy them before deployment to keep our transports safe.
+12d528 Protect the Apsaras II.|Destroy all enemy mobile suits.
+12d558 Our secret prototype mobile armor is ready for combat.|Join the Apsaras II and wipe out Federation ground forces.
+12d5d8 Defense of Solomon
+12d5f4 Destroy all enemy mobile suits|before they enter the fortress.
+12d62c Wipe out the Federation fleet.
+12d648 The Federation has begun its assault on our fortress at Solomon.|Intercept the fleet and wipe out troops trying to breach the fortress.
+12d6dc No Entry
+12d708 Destroy all enemy mobile suits.|Protect the Big Zam.
+12d738 An unknown number of Federation suits have breached Solomon.|Find and destroy them before they reach the fortress core.
+12d7b0 Retreat from Solomon
+12d7e4 Destroy all enemy mobile suits.
+12d7fc Protect the Big Zam.|Destroy all enemy mobile suits.
+12d82c Our losses are so heavy that we must abandon Solomon.|Protect Vice Admiral Dozle in the Big Zam and complete the withdrawal.
+12d8bc Operation Christmas
+12d8ec Destroy the Federation's new MS.
+12d908 Wipe out the guarding mobile suits.
+12d920 Destroy the Alex.
+12d938 The Federation is developing a new mobile suit in Side 6's Libot Colony.|It's said to be for Newtypes. Destroy it before deployment.
+12d9d4 Destroy all enemy mobile suits.|Destroy White Base.
+12da04 Destroy White Base.
+12da20 Destroy all enemy mobile suits.
+12da38 The Trojan Horse has been spotted near Side 6.|Conscon's unit must launch immediately and destroy it and its MS.
+12dacc Destroy the Gundam.
+12dae0 A white Federation mobile suit was spotted in Texas Colony.|Use the colony's minefield to destroy it.
+12db64 Jaburo Drop Operation
+12db98 Destroy the Jaburo bulkhead|before our troops land.
+12dbc8 Escort the Gaw attack carrier.|Destroy the Jaburo bulkhead.
+12dbf8 Colonel Char found the entrance to Federation HQ while tracking the Trojan Horse.|Pick off enemy mobile suits and enter Jaburo.

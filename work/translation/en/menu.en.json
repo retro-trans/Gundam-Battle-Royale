@@ -1,0 +1,267 @@
+[
+  {
+    "id": "boot:14274c",
+    "hash": "36e00f00964c47a986f30ea0b4b0fffe7b69cb97",
+    "en": "Start a new campaign."
+  },
+  {
+    "id": "boot:142778",
+    "hash": "dc20d0a6b50d8a17903b9133819d220c01fd387f",
+    "en": "Resume your campaign."
+  },
+  {
+    "id": "boot:1427a8",
+    "hash": "2495ab0fd041871ed0be51d38ddbbdce809a36c8",
+    "en": "Fight the CPU."
+  },
+  {
+    "id": "boot:1427c0",
+    "hash": "1ba5952c1fec05c0fcc3963d86381b9488e6c5a4",
+    "en": "Battle over a network."
+  },
+  {
+    "id": "boot:1427dc",
+    "hash": "9315c36759c4792c6d3a6c338f603bedc0c8a891",
+    "en": "View unlocked units."
+  },
+  {
+    "id": "boot:142804",
+    "hash": "4512541e69150605c3c3079adf56220aec6438f4",
+    "en": "View guest pilot profiles."
+  },
+  {
+    "id": "boot:142834",
+    "hash": "d032fcfac2f08d3e07ecfee8daf83a9a5627670c",
+    "en": "View loading screens."
+  },
+  {
+    "id": "boot:142854",
+    "hash": "638742d616352989ce49574cea1e10792a70e8c8",
+    "en": "View your record."
+  },
+  {
+    "id": "boot:142868",
+    "hash": "359efbee5ec14a6006fba21f96e2af0848a0aeb9",
+    "en": "Play music and movies."
+  },
+  {
+    "id": "boot:142898",
+    "hash": "f9159bae7c8a1fc6ddfcd820f0924c30f46e4bd0",
+    "en": "Set music volume."
+  },
+  {
+    "id": "boot:1428b0",
+    "hash": "b3e39d0b84fdb3e457d006c8904f6897ace2c0e5",
+    "en": "Set voice volume."
+  },
+  {
+    "id": "boot:1428cc",
+    "hash": "65f2240f81748ce0dd7a1776623715cc093a328e",
+    "en": "Set sound effects volume."
+  },
+  {
+    "id": "boot:1428e4",
+    "hash": "207c949466a7decd8cd7e0c8a1c0972e89dff7b0",
+    "en": "Change battle controls."
+  },
+  {
+    "id": "boot:142904",
+    "hash": "2946858881e5c44b53de9dd40f3c36b28a3ff7a6",
+    "en": "System data failed to load.\nTry again?"
+  },
+  {
+    "id": "boot:142988",
+    "hash": "287a2915da8a7f2450cb9e30caa8b90df7f43548",
+    "en": "Set as wallpaper?"
+  },
+  {
+    "id": "boot:1429a0",
+    "hash": "9e322eea2074e7d045ff1bb87bf1716b7d8d38c1",
+    "en": "Remove wallpaper?"
+  },
+  {
+    "id": "boot:142bc8",
+    "hash": "60f2a1d3c5581f2c165ba97add5545e2ad7c3c45",
+    "en": "Load your\npilot data?"
+  },
+  {
+    "id": "boot:142bec",
+    "hash": "0083ef25a94148f73cfa8494a0f3948bcc279ab3",
+    "en": "Play through the campaign."
+  },
+  {
+    "id": "boot:142c10",
+    "hash": "106fe5c6f0714552c041f7065e34b8417316153d",
+    "en": "Play a versus match."
+  },
+  {
+    "id": "boot:142c2c",
+    "hash": "e7e5ee175274758e9ede49e16572c7b20d4674c2",
+    "en": "Change game settings."
+  },
+  {
+    "id": "boot:142c48",
+    "hash": "1d37f337cb8ab32bd0f12372064a127e820e36bb",
+    "en": "Browse the gallery."
+  },
+  {
+    "id": "boot:14b35c",
+    "hash": "32342f0c69b8c9fa8f5ed5f393a368b2918e655b",
+    "en": "Low starting stats, but you improve quickly.\nYou can pilot Newtype-only mobile suits."
+  },
+  {
+    "id": "boot:14b3bc",
+    "hash": "0c7a5fb4007d52a9d7a7402b8b6970c1519f9765",
+    "en": "High starting stats, but you improve slowly.\nIt's hard to match a seasoned Newtype."
+  },
+  {
+    "id": "boot:14b41c",
+    "hash": "04b1ca4d7397d3f3cab9070ddddcd593523f62d1",
+    "en": "UC 0079. Zeon fought the Earth Federation for independence."
+  },
+  {
+    "id": "boot:14b460",
+    "hash": "b872b2c9f1a370af17e5d263a8959caaec168bfa",
+    "en": "Challenging the vast Federation forces seemed reckless, but"
+  },
+  {
+    "id": "boot:14b4a0",
+    "hash": "70e1c5250b37b7c5829cba78d9c07db6c7a3cf7c",
+    "en": "Minovsky particles rendered electronic warfare useless."
+  },
+  {
+    "id": "boot:14b4dc",
+    "hash": "a1fcd27642c4a47781580d21aae75278e64c6db3",
+    "en": "Zeon fielded humanoid weapons built for this war: mobile suits."
+  },
+  {
+    "id": "boot:14b520",
+    "hash": "5161ff1e784801d729014450b0b3192009777d89",
+    "en": "Federation warships sank, helpless."
+  },
+  {
+    "id": "boot:14b554",
+    "hash": "2f02405b139a4444d9ee9ed053d37ba7962e8a0a",
+    "en": "Zeon hoped its mobile suits would win a quick victory, but"
+  },
+  {
+    "id": "boot:14b59c",
+    "hash": "e752ff94efdd704fc02b5b7cb2bce70185e3ab91",
+    "en": "its colony drop failed to destroy Jaburo, the Federation's HQ."
+  },
+  {
+    "id": "boot:14b5e4",
+    "hash": "37aae47b6c0ffe8ed44da2d9699982b874e43b5c",
+    "en": "The war dragged on. The Federation launched Project V to counter Zeon's MS."
+  },
+  {
+    "id": "boot:14b630",
+    "hash": "6bf0fdf2013a0af704abd02603f749065a29968e",
+    "en": "After the RX prototypes, it finally mass-produced MS."
+  },
+  {
+    "id": "boot:14b66c",
+    "hash": "c51e5631a77b3011fe397873b1d7c811156fa745",
+    "en": "Now you're a rookie pilot in a combat-ready MS."
+  },
+  {
+    "id": "boot:14b6a8",
+    "hash": "fc1c1b449a2050c642b166cb8063fe8f74e6e0dd",
+    "en": "Will you survive...?"
+  },
+  {
+    "id": "boot:14b6d0",
+    "hash": "4129b553a57f0bcf023f0faf5256a7d0fec94d59",
+    "en": "Zeon's victories took the Federation by surprise."
+  },
+  {
+    "id": "boot:14b70c",
+    "hash": "b26067c7dfd65661c21360ccaa6a069696731ccb",
+    "en": "But the colony drop failed to destroy Jaburo, the Federation's HQ."
+  },
+  {
+    "id": "boot:14b754",
+    "hash": "dde835c0230d0fc96d7e60688f3ba0c923a0f94e",
+    "en": "Zeon's hopes for a quick victory faded. The war dragged on."
+  },
+  {
+    "id": "boot:14b7a0",
+    "hash": "18160aa69e70ebdf1a91e4c18dbdf0f73ece30b2",
+    "en": "Battered early on, the Federation still lagged far behind Zeon,"
+  },
+  {
+    "id": "boot:14b7ec",
+    "hash": "665fa1cb163826d1ffd70c93c2eacf88cd2b97fc",
+    "en": "but it rebuilt its forces and developed advanced MS."
+  },
+  {
+    "id": "boot:14b82c",
+    "hash": "d1290123f239c6ca6a1a97d19f556dda9fe98e3c",
+    "en": "The stalemate is about to break. As the tide turns,"
+  },
+  {
+    "id": "boot:14b86c",
+    "hash": "dccb3b528780f61f50ff18f7a03de15d60a3d317",
+    "en": "you land on Earth as a Zeon pilot."
+  },
+  {
+    "id": "boot:14b89c",
+    "hash": "6c471f5492242492038f75958e9ce1df04b88aa8",
+    "en": "Skip"
+  },
+  {
+    "id": "boot:14b8ac",
+    "hash": "a437386b6b6fbae37cb2969600f7f872a142f3b4",
+    "en": "Enter your name."
+  },
+  {
+    "id": "boot:14b8c8",
+    "hash": "00be5780120281ee46c29ae3f9da77fc4efb88b2",
+    "en": "Delete"
+  },
+  {
+    "id": "boot:14b8d4",
+    "hash": "30d0b418ca5b18a6b2579c23d177dd7ddf823315",
+    "en": "Move"
+  },
+  {
+    "id": "boot:14b920",
+    "hash": "bd1c35561c39cdef6e2e1217044cafb37c13a834",
+    "en": "Choose your pilot's faction."
+  },
+  {
+    "id": "boot:14b944",
+    "hash": "9a9fbc3bb80a643e705dc37c0eac45f779d5ddff",
+    "en": "Choose your pilot type."
+  },
+  {
+    "id": "boot:14b968",
+    "hash": "9a3f31ea00d00871babbb616dd1bb5384a1c6c81",
+    "en": "Choose your pilot."
+  },
+  {
+    "id": "boot:14b984",
+    "hash": "dcaf54150b7f7286ce1b8e15a18bad5dcf3a5894",
+    "en": "Enter your pilot's name."
+  },
+  {
+    "id": "boot:14b9a4",
+    "hash": "f22791b66ba8db46ff801db04936d439d51368b1",
+    "en": "Start the game."
+  },
+  {
+    "id": "boot:14b9bc",
+    "hash": "3fa23668e6e56f1aa526c7c4eb26c8c6e046cb21",
+    "en": "Return to the title."
+  },
+  {
+    "id": "boot:14b9f0",
+    "hash": "454ddf985b96c2e80e57c1918b4448f4a3cb2252",
+    "en": "Return to the title?\nAre you sure?"
+  },
+  {
+    "id": "boot:14ba1c",
+    "hash": "b085a794c0846e3b3a9e1c2facc1522e0428f4be",
+    "en": "Start the game?\nAre you sure?"
+  }
+]

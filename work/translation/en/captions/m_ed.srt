@@ -1,0 +1,144 @@
+1
+00:00:11,000 --> 00:00:15,000
+Voice Cast
+Amuro Ray - Toru Furuya
+Kai Shiden - Toshio Furukawa
+Hayato Kobayashi - Kiyonobu Suzuki
+
+2
+00:00:15,000 --> 00:00:19,000
+Matt Healy - Kenji Tsuji
+Shiro Amada - Nobuyuki Hiyama
+Christina Mackenzie - Megumi Hayashibara
+Agar - Kazuya Nakai
+
+3
+00:00:19,000 --> 00:00:23,000
+Luce Kassel - Yasunori Masutani
+Ford Romfellow - Yuji Ueda
+Char Aznable - Shuichi Ikeda
+Ramba Ral - Masashi Hirose
+
+4
+00:00:23,000 --> 00:00:27,000
+Gaia - Kan Tokumaru
+Lalah Sune - Keiko Han
+Dozle Zabi - Tessho Genda
+Aina Sahalin - Kikuko Inoue
+
+5
+00:00:27,000 --> 00:00:31,000
+Norris Packard - Osamu Ichikawa
+Bernard Wiseman - Kenji Tsuji
+Ken Bederstadt - Akira Ishida
+Nimbus Schterzen - Sho Hayami
+
+6
+00:00:31,000 --> 00:00:35,000
+Shin Matsunaga - Hidetoshi Nakamura
+Johnny Ridden - Kazuhiko Inoue
+Kamille Bidan - Nobuo Tobita
+Quattro Bajeena - Shuichi Ikeda
+
+7
+00:00:35,000 --> 00:00:39,000
+Emma Sheen - Maya Okamoto
+Jerid Messa - Kazuhiko Inoue
+Four Murasame - Yukana
+Paptimus Scirocco - Bin Shimada
+
+8
+00:00:39,000 --> 00:00:42,000
+Buran Blutarch - Hidetoshi Nakamura
+Noel Anderson - Megumi Nasu
+Yuki Nakasato - Masumi Asano
+
+9
+00:00:42,000 --> 00:00:46,000
+Audio Planning U - Sound Production
+Sound Director - Izawa
+Sound Production Coordinator - Sasaki
+
+10
+00:00:46,000 --> 00:00:50,000
+Recording - APU Meguro Studio
+Mixers - Uchiyama and Taguchi
+Assistant Mixer - Kori
+
+11
+00:00:50,000 --> 00:00:55,000
+Bandai Namco Games
+Executive Producer - Unozawa
+Chief Producers - Sawada and Horiuchi
+
+12
+00:00:55,000 --> 00:00:59,000
+Producers - Goto and Yokoyama
+Bec Producers - Isogai and Kayumi
+Promotion - Watanabe, Seki and Kurosawa
+
+13
+00:00:59,000 --> 00:01:03,000
+Sales
+Nishizawa, Furuta, Kumada and Nakajima
+
+14
+00:01:03,000 --> 00:01:07,000
+Special Thanks
+Sotsu Agency - Tamura and Muto
+Sunrise - Morita and Nakajima
+Hirono and Kanayama
+
+15
+00:01:07,000 --> 00:01:12,000
+Game Development - Artdink
+Project Lead - Yagi
+Director - Uruma
+
+16
+00:01:12,000 --> 00:01:17,000
+Lead Programmer - Senoo
+Programmers - Mukoda, Tanaka, Hashimoto,
+Egami and Ikegami
+
+17
+00:01:17,000 --> 00:01:23,000
+Graphics Lead - Iwasaki
+Graphic Designers - Abe, Honda, Sugano, Ogawa,
+Nakayama, Hata, Yasui and Ahagon
+
+18
+00:01:23,000 --> 00:01:27,000
+Game Design
+Yoneyama, Osada and Ogura
+
+19
+00:01:27,000 --> 00:01:31,000
+Scripting - Kitazume, Nagai and Kurosawa
+Sound - Nishida, Yoshida and Sato
+
+20
+00:01:31,000 --> 00:01:36,000
+Playtest Supervisor - Harada
+Lead Tester - Irie
+
+21
+00:01:36,000 --> 00:01:40,000
+Playtesting
+Ono, Ikeda, Inaba, Takahashi,
+Tajima, Maekawa and Yamamoto
+
+22
+00:01:40,000 --> 00:01:45,000
+Production Assistance
+Yajima, Onishi and Yoshizaki
+Studio Artdink - Yajima
+
+23
+00:01:45,000 --> 00:01:50,000
+Production
+Bec, Artdink and Studio Artdink
+
+24
+00:01:50,000 --> 00:01:56,000
+Produced by Bandai Namco Games

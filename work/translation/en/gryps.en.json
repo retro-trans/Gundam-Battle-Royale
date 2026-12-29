@@ -1,0 +1,332 @@
+[
+  {
+    "id": "boot:127188",
+    "hash": "ba86e53aa227b4f1dbffdec967f91e817dd7f3bd",
+    "en": "A Newtype-only mobile armor equipped\nwith Psycommu weapons called bits."
+  },
+  {
+    "id": "boot:1271d4",
+    "hash": "8064e9f7ccc45371dbc1bb4f391ff6cd034af45a",
+    "en": "Mastering its bits is the key to combat.\nAs with the Zeong, use directional inputs with the sub-weapon to change formations."
+  },
+  {
+    "id": "boot:127254",
+    "hash": "209f645bd7d779cd36e6db2363fed7c5b26171e7",
+    "en": "Big Zam"
+  },
+  {
+    "id": "boot:127278",
+    "hash": "9b3757f5d88f484d67c535a51511e475d769d1d6",
+    "en": "A giant Zeon prototype mobile armor\nwith mega particle cannons and an I-field."
+  },
+  {
+    "id": "boot:1272c0",
+    "hash": "cfeb206c24e28b4f037ef0a9e8981babfbf16d82",
+    "en": "Its I-field blocks all beam shots. Its huge cannon and omnidirectional\nbeams make it a fortress, but it is vulnerable to solid ammunition."
+  },
+  {
+    "id": "boot:127348",
+    "hash": "4cfdcf77370bbae439cd37e1213a4e94256f16fa",
+    "en": "Saku"
+  },
+  {
+    "id": "boot:127360",
+    "hash": "87eb5538226a8ccaa10651fc3134a8a0b68bfdc6",
+    "en": "Zeon's mass-produced mobile suit.\nNamed Saku for how quickly it rolls off the line."
+  },
+  {
+    "id": "boot:1273b0",
+    "hash": "a68dd70080e3221593a9f0fb698a7e1dc5a8819d",
+    "en": "Probably the weakest suit of all. Its only main weapon is a machine gun.\nThe crackers are stronger. Aim for level 99 in every stat!"
+  },
+  {
+    "id": "boot:12743c",
+    "hash": "f6040ad15450e46cd0e64cb35bfcbc486c2c6a34",
+    "en": "Char's Saku"
+  },
+  {
+    "id": "boot:127460",
+    "hash": "40937e32720d19e5b3254649c129195646e49cff",
+    "en": "A Saku modified for Char.\nThree times the performance of a Saku."
+  },
+  {
+    "id": "boot:12749c",
+    "hash": "1453950845297cddd778e736dec723011d38e809",
+    "en": "Three times as powerful as a Saku. You know what that means.\nAt least it still kicks like a suit worthy of Char."
+  },
+  {
+    "id": "boot:127504",
+    "hash": "cb96fe065bdfd5fe94a888ff6cb7bbc496200c2f",
+    "en": "GM II (AEUG)"
+  },
+  {
+    "id": "boot:127534",
+    "hash": "b4b972f04c05d09ac5249e5a6f8116177c3deaa4",
+    "en": "Taken from the Earth Federation by the AEUG.\nDifferent colors, identical performance."
+  },
+  {
+    "id": "boot:127580",
+    "hash": "b6f5f271722f5cfa55daf0fea00a742e82610f95",
+    "en": "Slightly stronger than the GM, but it loses the bazooka.\nOne of the few suits with a sticky launcher as a sub-weapon."
+  },
+  {
+    "id": "boot:127608",
+    "hash": "5d13d82c56836735a56a9eefc1ce54757414ff43",
+    "en": "Rick Dias"
+  },
+  {
+    "id": "boot:127638",
+    "hash": "d0a5fe65ca2ddd5196a5fcde13ac3707bbdfcc44",
+    "en": "The mobile suit that started Project Z.\nBuilt around a movable frame."
+  },
+  {
+    "id": "boot:12767c",
+    "hash": "cbade8be2981ee0c180f09e8b7839a21736fefe7",
+    "en": "No standout stats, but excellent balance across the board.\nIts dummy balloon can be very effective when used well."
+  },
+  {
+    "id": "boot:1276fc",
+    "hash": "0dbe819ca09f7399f256b3080fcb892dc9b26828",
+    "en": "Rick Dias (Red)"
+  },
+  {
+    "id": "boot:12772c",
+    "hash": "f8fcf7d1dc026dc3c580999ca7668621c95bcfa0",
+    "en": "A high-mobility upgrade of the early model.\nPainted red."
+  },
+  {
+    "id": "boot:12776c",
+    "hash": "020aa4f936a9d25ad6aba989bed9fd134108a953",
+    "en": "Originally Quattro's personal unit, tuned beyond the standard Rick Dias.\nIt also has a different special attack."
+  },
+  {
+    "id": "boot:1277f8",
+    "hash": "b0129b7cdfd8a214250a553c627698e52aef021f",
+    "en": "Hyaku Shiki"
+  },
+  {
+    "id": "boot:127820",
+    "hash": "31480cda46c51bbb94938b34c6be2d8ac7202791",
+    "en": "A gold mobile suit with flexible binders\nfor high mobility."
+  },
+  {
+    "id": "boot:12786c",
+    "hash": "49281fcb2ca779be694a8100d8b8b29c3203a8d1",
+    "en": "Powerful and agile, with room for further tuning.\nIts mega bazooka launcher special is devastating."
+  },
+  {
+    "id": "boot:1278ec",
+    "hash": "d11fa055da985cbd90b5ea64f1086776c3b61c65",
+    "en": "Gundam Mk-II (AEUG)"
+  },
+  {
+    "id": "boot:12792c",
+    "hash": "13d2dd92836a5b729bfc2d629c1f4339fb8f5747",
+    "en": "One of three prototypes built.\nKamille stole it at Green Noa."
+  },
+  {
+    "id": "boot:127974",
+    "hash": "389c0af2a081553cb3bdf81cd3873087ef62084c",
+    "en": "Slightly less mobile than the Hyaku Shiki, but just as powerful overall.\nIts beam rifle and bazooka make a balanced arsenal."
+  },
+  {
+    "id": "boot:1279f0",
+    "hash": "ecb627c3dc3991f1d131901da776169b7a30028a",
+    "en": "Zeta Gundam"
+  },
+  {
+    "id": "boot:127a54",
+    "hash": "d958cfec769a7b239480e53a2d37b69a4c61f151",
+    "en": "A high-performance Project Z prototype.\nIt can transform for flight and atmospheric reentry."
+  },
+  {
+    "id": "boot:127aa4",
+    "hash": "acda031d13c89716d7cf8a6857c99fad229a410c",
+    "en": "High stats and a varied arsenal of beams, sniper weapons and guided rounds.\nIt can even fly as the Wave Rider. A true all-rounder."
+  },
+  {
+    "id": "boot:127b24",
+    "hash": "2daee6d15a85ea9a9c82e6d83edc9c663e056201",
+    "en": "Zeta Plus A1"
+  },
+  {
+    "id": "boot:127b58",
+    "hash": "87cdb5692d2ef2be07ba937ca4f839d1fffa13e7",
+    "en": "A transformable suit based on the Zeta Gundam\nfor use in the atmosphere."
+  },
+  {
+    "id": "boot:127ba0",
+    "hash": "767b88cb92ee9df75efe62279da644abdc13ba9d",
+    "en": "A ground-only unit with stats much like the Zeta Gundam.\nAll its weapons use beams. Its special is a beam rifle burst."
+  },
+  {
+    "id": "boot:127c20",
+    "hash": "b9ad08f1be092b36e781c82e12165598714950e6",
+    "en": "Zeta Plus C1"
+  },
+  {
+    "id": "boot:127c54",
+    "hash": "e14c2ad371f980d0c77cee083f7408e7d5318fe8",
+    "en": "A transformable suit based on the A1\nand redesigned for use in space."
+  },
+  {
+    "id": "boot:127c98",
+    "hash": "fd30a7044ffdc55df6dfafb01c90fad7ae0f375b",
+    "en": "Similar to the Zeta Gundam, with a focus on shooting.\nIt has an easy-to-use beam smart gun and long-reaching melee weapons."
+  },
+  {
+    "id": "boot:127d04",
+    "hash": "05ffe44d7175eb30ef5c366168bd084d62a54c80",
+    "en": "GM II (Titans)"
+  },
+  {
+    "id": "boot:127d30",
+    "hash": "0aa83ee35e7c5d109a1a7410ad28988ef7d56e0f",
+    "en": "The GM's successor has better mobility,\nimproved armor and beam weapons."
+  },
+  {
+    "id": "boot:127d74",
+    "hash": "c69cad80205e0397317de6a6225df2daec15f85c",
+    "en": "Hizack (Titans)"
+  },
+  {
+    "id": "boot:127db0",
+    "hash": "90d214f044974cbc53da75ad87f773b422f3c13f",
+    "en": "A Zaku-based suit combining\nZeon and Federation technology."
+  },
+  {
+    "id": "boot:127e04",
+    "hash": "bfc58c21a64b8c0c60d1bb5162313aeb55eeb8a2",
+    "en": "A true successor to the Zaku, with good versatility and decent stats.\nImprovements and a beam rifle make it a formidable suit."
+  },
+  {
+    "id": "boot:127e78",
+    "hash": "f22a4310f5489c202fd55425f364e0df972d5a1e",
+    "en": "Hizack (Federation)"
+  },
+  {
+    "id": "boot:127eac",
+    "hash": "40cfe595a9783c219da4f05e1c679684ee5d0c58",
+    "en": "Painted blue, but identical in performance\nto the Titans model."
+  },
+  {
+    "id": "boot:127ef4",
+    "hash": "891ae39dbc9aef82980794e12f4e107dc141c06c",
+    "en": "Marasai"
+  },
+  {
+    "id": "boot:127f18",
+    "hash": "017b87323e2d2eac7e53c6b2494820b0c84c3cad",
+    "en": "A mass-produced Titans mobile suit\nbased on the Hizack."
+  },
+  {
+    "id": "boot:127f5c",
+    "hash": "2b71c5d768ea8c6d1550641a1621d05307e5cdd8",
+    "en": "A much stronger Hizack that rivals the Rick Dias.\nTiming its dummy balloon is essential."
+  },
+  {
+    "id": "boot:127fd0",
+    "hash": "1d7ee25bd4211809a7866827f26c4e0072829322",
+    "en": "Asshimar"
+  },
+  {
+    "id": "boot:127ff8",
+    "hash": "0ec99314b781d1b237165a65a5c0ef678c063ffb",
+    "en": "A transformable mobile armor\ndesigned for atmospheric combat."
+  },
+  {
+    "id": "boot:128038",
+    "hash": "faf61a540366b27798893e328257ba9ce5f6bf0f",
+    "en": "Fast and able to transform into mobile armor. Few weapons, all powerful.\nClose in quickly to exploit its strong melee attacks."
+  },
+  {
+    "id": "boot:1280bc",
+    "hash": "2e6f3fc09a5e71ad5363c554783bb0c4812f1288",
+    "en": "Gundam Mk-II (Titans)"
+  },
+  {
+    "id": "boot:1280f8",
+    "hash": "86337dc523f56c5f86ab8edf62c1b8b2f76acbbe",
+    "en": "The RX-78 Gundam's successor,\nbuilt with the latest technology."
+  },
+  {
+    "id": "boot:12813c",
+    "hash": "00f65f36676ad515c347b3c60e17e4af954fc5da",
+    "en": "High stats and a well-balanced arsenal.\nUnlike the AEUG version, its special attack fires a burst."
+  },
+  {
+    "id": "boot:1281bc",
+    "hash": "5cc5983d33c9d759c3a257ed0b03ca21126d2aa4",
+    "en": "Messala"
+  },
+  {
+    "id": "boot:1281e0",
+    "hash": "5cf60de6c9e5bc51bf62a3593723fcbaef963617",
+    "en": "A transformable mobile armor designed by Scirocco.\nHighly mobile and powerful."
+  },
+  {
+    "id": "boot:128228",
+    "hash": "eea3bdfc4bfa863e0bc0fb5b43a6bb79511d0afd",
+    "en": "Strong overall, especially in ranged combat.\nIt carries mega particle cannons, missiles and grenades."
+  },
+  {
+    "id": "boot:1282a4",
+    "hash": "a705a0f85fca51a098ed9a75a57a1e105db5986f",
+    "en": "Psycho Gundam"
+  },
+  {
+    "id": "boot:1282d4",
+    "hash": "d3c2660ff4746a8f721e443772e1dbf7344b3d3a",
+    "en": "A giant mobile armor for enhanced humans.\nIt can transform into a mobile suit."
+  },
+  {
+    "id": "boot:128320",
+    "hash": "d9246589e9ac514ac021146a2d8bbe2086333dd8",
+    "en": "A mobile beam battery with cannons all over its body.\nIts I-field blocks beam damage. It can transform into mobile armor."
+  },
+  {
+    "id": "boot:1283b8",
+    "hash": "ef727d75544d49de51920789ba316853dfc19c12",
+    "en": "Zeta Plus (A1)"
+  },
+  {
+    "id": "boot:1283d4",
+    "hash": "35e143b18b6687d87a266f10b5557306b3ded5e9",
+    "en": "Zeta Plus (C1)"
+  },
+  {
+    "id": "boot:128408",
+    "hash": "af1f6b9bc7ff50ff38a1967ad5851f479608d07a",
+    "en": "Bustliner"
+  },
+  {
+    "id": "boot:128434",
+    "hash": "cd553d9d5788cde7b4e7706abd64273ff80ac13c",
+    "en": "Skiure"
+  },
+  {
+    "id": "boot:128454",
+    "hash": "f93d45502ff2cacf3fee62bd7720d3f59c31e9d8",
+    "en": "Dodai"
+  },
+  {
+    "id": "boot:128470",
+    "hash": "c7028399ec591a07020f59b94f774a0588d0a966",
+    "en": "Dodai Kai"
+  },
+  {
+    "id": "boot:128490",
+    "hash": "58050a982134637ad78ecfbb8af010d5990ee0b0",
+    "en": "Geta"
+  },
+  {
+    "id": "boot:1284ac",
+    "hash": "1301983ebb14ae584b7bda3b1e1a5dd02ca6da25",
+    "en": "Base Jabber"
+  },
+  {
+    "id": "boot:1284d0",
+    "hash": "b2f307ea74c3202cad1aab5253f21d5b6dffc69e",
+    "en": "Shackles"
+  }
+]

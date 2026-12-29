@@ -1,0 +1,432 @@
+[
+  {
+    "id": "boot:1448d8",
+    "hash": "f27f92e74809f12cf937bb74259f53543f604b07",
+    "en": "Fight in teams or go head-to-head.\nTry a duel, a two-team match,\na 1-on-3 handicap match or a battle royale\nwhere everyone is your enemy."
+  },
+  {
+    "id": "boot:144990",
+    "hash": "6c4e2b158655c0bfaed31b3c2aa561eda5a780e3",
+    "en": "Play missions with two or more players.\nDestroy warships and large MS in Big Target,\nfight waves of enemies in MS Parade,\nor take on campaign missions with a partner\nin Co-op Missions."
+  },
+  {
+    "id": "boot:144a70",
+    "hash": "993dc4865276caf1566d22b21e895f3fcde6a935",
+    "en": "Set the time limit."
+  },
+  {
+    "id": "boot:144a88",
+    "hash": "fbe062298d7a43672a758fd2721d46319879b4f9",
+    "en": "On lets you use tuned units.\nOff uses their base stats."
+  },
+  {
+    "id": "boot:144ae8",
+    "hash": "7ef3f61e6a267304de53ba36901909db5fd99ce0",
+    "en": "You can respawn as often as you like.\nYour score depends on damage dealt and other factors."
+  },
+  {
+    "id": "boot:144b40",
+    "hash": "5ae5735c3617ea5984f8cd18f6ac01d6022f741c",
+    "en": "Survive without respawning.\nYour score depends on HP left when time runs out."
+  },
+  {
+    "id": "boot:144ba4",
+    "hash": "5cfc174c9d3c8409a89ff1c30b2becadaa42c1ef",
+    "en": "Some units can't deploy on certain terrain.\nOn limits deployment to suitable battlefields.\nOff allows every unit on every battlefield."
+  },
+  {
+    "id": "boot:144c38",
+    "hash": "090355333b37948c83f94dfa9e40c83f5311af05",
+    "en": "Finish setting rules and select an operation."
+  },
+  {
+    "id": "boot:144c64",
+    "hash": "653cfe4bc017c20564ae3e147d472b8c630a9749",
+    "en": "1-4 players\nEvery player fights alone."
+  },
+  {
+    "id": "boot:144c90",
+    "hash": "3332302a3885fd1268bcd8b2f1607fdb73148714",
+    "en": "1-2 players\nPlayers 1 and 2 face off\non opposing teams."
+  },
+  {
+    "id": "boot:144cd4",
+    "hash": "c138d6d8b5b0dedef2e51fbeb014551b9b5c833a",
+    "en": "1-4 players\nPlayers 1 and 2 form Team A. Players 3 and 4 form Team B.\nThe two teams fight each other."
+  },
+  {
+    "id": "boot:144d30",
+    "hash": "ffeb5744c187783380614160ec67e80559ef7a71",
+    "en": "1-4 players\nSet up uneven teams\nfor matches such as 1 vs. 3."
+  },
+  {
+    "id": "boot:144d74",
+    "hash": "55d8d30b67bbb160c7fb344fa75374e64b00febf",
+    "en": "1-3 players\nCompete to destroy the most escaping enemies."
+  },
+  {
+    "id": "boot:144db0",
+    "hash": "1148686212de6b07135e0170a32f1f5bc2f43b17",
+    "en": "1-4 players\nCollect scattered containers and deliver them\nto your team's area.\nThe radar marks your area\nin your team's color."
+  },
+  {
+    "id": "boot:144e3c",
+    "hash": "bc7649e1aac88ee67dadaf9482e6a3e146edb481",
+    "en": "1-4 players\nTime limit 5 min\nDestroy successive waves of warships\nand mobile suits on the ground."
+  },
+  {
+    "id": "boot:144ea0",
+    "hash": "dc6fa9602a6d9d7be595ae285060aac8375872f4",
+    "en": "1-4 players\nTime limit 5 min\nDestroy successive waves of warships\nand mobile suits in space."
+  },
+  {
+    "id": "boot:144f04",
+    "hash": "1519e3b5e65f4f0faabbb36c90f2837bad307fc3",
+    "en": "1-3 players\nTime limit 5 min\nTeam up to destroy escaping enemies."
+  },
+  {
+    "id": "boot:144f48",
+    "hash": "fc3f76d1f99b438209ed950ef0177aec489a35a7",
+    "en": "1-2 players\nTime limit 5 min\nWork together to carry scattered containers.\nDodge enemy fire and take all ten\nto the central pickup point."
+  },
+  {
+    "id": "boot:144fd8",
+    "hash": "e75993b5ad76c78b531d443e0c96babff78f4a45",
+    "en": "1-2 players\nTime limit 30 min\nWork together to destroy\nwaves of mobile suits."
+  },
+  {
+    "id": "boot:14502c",
+    "hash": "909b6aad579d05d236c78a840023fa224e1f140d",
+    "en": "1-2 players\nTime limit 10 min\nDefend the Guntanks in the ruins."
+  },
+  {
+    "id": "boot:14507c",
+    "hash": "00c0c5f58ffa033ac4f30f85450d3ffc902e375a",
+    "en": "1-2 players\nTime limit 5 min\nCollect containers scattered across the canyon."
+  },
+  {
+    "id": "boot:1450c8",
+    "hash": "ce63dbc50970e1a45e46559187f1423afb52fd78",
+    "en": "1-2 players\nTime limit 3 min\nProtect the Magellan as it prepares\nto launch from the naval port."
+  },
+  {
+    "id": "boot:14511c",
+    "hash": "de482dac59fbb2acacd22243cf9f96acac6fe3b2",
+    "en": "1-2 players\nTime limit 5 min\nProtect the underground base\nfrom enemy intruders."
+  },
+  {
+    "id": "boot:145174",
+    "hash": "c88f2cda92342700ef93fa7a00fd3eb298c0c574",
+    "en": "1-2 players\nTime limit 10 min\nAdvance into the fortress\nand destroy the enemies waiting inside."
+  },
+  {
+    "id": "boot:1451d0",
+    "hash": "d7ab804a9e6c3701255129f43e4e3b9d3d9173b5",
+    "en": "1-2 players\nTime limit 5 min\nEscort the Audhumla\nthrough the gorge."
+  },
+  {
+    "id": "boot:145220",
+    "hash": "b0c5e4b40da1f8b3e5f7ccee49f4be2c584c13a3",
+    "en": "An abandoned city ravaged by war.\nBuildings and roads torn up by shelling\nmake for plenty of obstacles."
+  },
+  {
+    "id": "boot:145288",
+    "hash": "29878498bc098da3cfb2533a10030d9777441f38",
+    "en": "A canyon dotted with large flat-topped rocks.\nSteep elevation changes make travel difficult\nfor suits with weak thrusters."
+  },
+  {
+    "id": "boot:1452f4",
+    "hash": "e0e1a5cd516eefa9ed23dd983a0532369201d5df",
+    "en": "Rocky hills rise from this vast desert.\nThere are scattered dunes,\nbut gentle slopes make combat easy."
+  },
+  {
+    "id": "boot:145364",
+    "hash": "3001f03cec5ca53e8bf29dcb6128bccb9398e37b",
+    "en": "A military base in the mountains.\nWarehouses and other buildings\nrestrict movement."
+  },
+  {
+    "id": "boot:1453bc",
+    "hash": "9d095baf07a2cecc74e82fa55dcc691e528ed665",
+    "en": "A large naval port used by warships.\nThe launch facilities and high walls\nprovide cover during battle."
+  },
+  {
+    "id": "boot:145440",
+    "hash": "d563ebb0f9d523f9b4b4f40032e1060f7d1810ab",
+    "en": "A few small islands in open water.\nDeep areas slow down\nall but amphibious suits."
+  },
+  {
+    "id": "boot:1454c4",
+    "hash": "20cae2a427c1ec7466ba5b0b213cb7859ad6bd5f",
+    "en": "Dense jungle with tall trees.\nRough terrain and a river hinder movement.\nAmphibious suits have the advantage."
+  },
+  {
+    "id": "boot:145540",
+    "hash": "044155b4ed4a4b28892c18799e35dfb26fd4fa53",
+    "en": "An underground military base.\nPoor visibility and obstacles make\nearly detection essential."
+  },
+  {
+    "id": "boot:1455a0",
+    "hash": "5c3d5e90f1c1f43e43bf9d146eeb70fee40c4a80",
+    "en": "Lunar craters offer cover for mobile suits.\nThe open terrain has few obstacles\nand favors mobile units."
+  },
+  {
+    "id": "boot:145614",
+    "hash": "ef911513fcfbb27cfc519f3eaeb8a325ce9c7cec",
+    "en": "A snow-covered mountain.\nIt slopes down from east to west.\nA ledge as high as a mobile suit runs across the slope."
+  },
+  {
+    "id": "boot:145688",
+    "hash": "70d4ce5e37bc1ae2a2032b613932976ff64326e9",
+    "en": "A city still untouched by war.\nThe center is open, but high-rise buildings\nmake ranged attacks difficult."
+  },
+  {
+    "id": "boot:145708",
+    "hash": "4559daed461b72f24765568eb14cc1ae86509370",
+    "en": "The outer wall of a space colony.\nIts cylindrical shape hides enemies\non the far side."
+  },
+  {
+    "id": "boot:145770",
+    "hash": "346bc83e16158890edacb3efa96675b63eb9fe4c",
+    "en": "The outer wall of a space fortress.\nSteep cliffs limit visibility.\nEnemies can appear from any direction."
+  },
+  {
+    "id": "boot:1457d8",
+    "hash": "30f332d16073969b674de215e9f3cfcab12fde30",
+    "en": "Inside a space fortress.\nPassages run around the perimeter,\nbut several are sealed off."
+  },
+  {
+    "id": "boot:145844",
+    "hash": "64841c03f053b1a50c5df74fccf0c0f8a63744fe",
+    "en": "The core of a space fortress.\nFour large rooms are separated\nby sealed corridors."
+  },
+  {
+    "id": "boot:1458a4",
+    "hash": "18d0d4071a0223068c6a6729ac7e883ef27b3c23",
+    "en": "A broad gorge between rocky shelves.\nFlat terrain gives you a clear view,\nbut leaves you exposed to enemy fire."
+  },
+  {
+    "id": "boot:145910",
+    "hash": "baade628ad4bd402b1245a97b1b5a97b07c4c51b",
+    "en": "A wasteland with a deep north-south trench.\nFew obstacles make it ideal\nfor highly mobile units."
+  },
+  {
+    "id": "boot:145974",
+    "hash": "73963a288efc701cc8ed71a3be7cf4fdd81b0e80",
+    "en": "A battlefield is chosen at random."
+  },
+  {
+    "id": "boot:1459a0",
+    "hash": "e394e944bb7ebddd10388ea269e35867145d5765",
+    "en": "Battle Royale"
+  },
+  {
+    "id": "boot:1459b4",
+    "hash": "ef4d8700d457650e6d5931c7b3b34fb3ed99922c",
+    "en": "Tag Match"
+  },
+  {
+    "id": "boot:1459c4",
+    "hash": "995a3788e63f9b59e48c5e0c60867ab8f9d08d66",
+    "en": "Team Battle"
+  },
+  {
+    "id": "boot:1459d4",
+    "hash": "4b7ce6cc88ec3e6b3760032267c1c8a58cfb041e",
+    "en": "Free Battle"
+  },
+  {
+    "id": "boot:1459e4",
+    "hash": "2a75697f0f9be02d2eb2b47fd4e4476d83714036",
+    "en": "Hunting"
+  },
+  {
+    "id": "boot:1459f4",
+    "hash": "ad1102ab860c4111eee2be77f3f79a4e60abb7f9",
+    "en": "Container Run"
+  },
+  {
+    "id": "boot:145a04",
+    "hash": "457e1aa0442bdd837d3668c6b5656c08e705f507",
+    "en": "Big Target (Earth)"
+  },
+  {
+    "id": "boot:145a20",
+    "hash": "dcd0e39b6a372dc0c13da7c74d58d7464a9d2697",
+    "en": "Big Target (Space)"
+  },
+  {
+    "id": "boot:145a3c",
+    "hash": "dd30e4f00bcaaaff426b2bf651cd96b067b19f67",
+    "en": "MS Parade"
+  },
+  {
+    "id": "boot:145a4c",
+    "hash": "c0be7afdd4637e31481091973723edd1335ff14c",
+    "en": "Co-op Mission 1"
+  },
+  {
+    "id": "boot:145a5c",
+    "hash": "6fcd4ea06f5c0328d666c5cd33a4ebd24171f17a",
+    "en": "Co-op Mission 2"
+  },
+  {
+    "id": "boot:145a6c",
+    "hash": "7cf8a2f53d6be964707352acf6628c47704717c1",
+    "en": "Co-op Mission 3"
+  },
+  {
+    "id": "boot:145a7c",
+    "hash": "46ac13fdb12fa4269e64cf5b80663aa829044849",
+    "en": "Co-op Mission 4"
+  },
+  {
+    "id": "boot:145a8c",
+    "hash": "d1bc1f4038de03465a1e0ec3a33a9d07882c8ea8",
+    "en": "Co-op Mission 5"
+  },
+  {
+    "id": "boot:145a9c",
+    "hash": "74c149e66be0681f456cf50539b19c5337d9cd93",
+    "en": "Co-op Mission 6"
+  },
+  {
+    "id": "boot:145ab8",
+    "hash": "86c253906bdad7becff1fcf9022cea1dff48e18d",
+    "en": "Choose a mobile suit."
+  },
+  {
+    "id": "boot:145adc",
+    "hash": "79252b3a13d884959c73ddfeda60f254d567affd",
+    "en": "Choose a pilot."
+  },
+  {
+    "id": "boot:145afc",
+    "hash": "091d84182c157c04db59a294c5ab983d35995ac4",
+    "en": "Choose the mobile suit's strength."
+  },
+  {
+    "id": "boot:145b24",
+    "hash": "227a6e2a06787a6f321681fd8e54ce6465ac3f04",
+    "en": "Choose a team."
+  },
+  {
+    "id": "boot:145b40",
+    "hash": "2a4de0dcdbfa4803ca0b98455647f7e98f6e6c3e",
+    "en": "Deploy."
+  },
+  {
+    "id": "boot:145b50",
+    "hash": "40f825e55f67360610fce7862b2d725227871582",
+    "en": "Switch to CPU battle."
+  },
+  {
+    "id": "boot:145b6c",
+    "hash": "820ef4471fd9bcf9c7c2b752eac9b1df1aac6ad9",
+    "en": "Choose a player."
+  },
+  {
+    "id": "boot:145b8c",
+    "hash": "c4c47bce9ccd53e3c5612f5432c5d98216a4682e",
+    "en": "Set the rules."
+  },
+  {
+    "id": "boot:145ba8",
+    "hash": "6fa863af0bcc568e070b9553e62208f93acf8c3a",
+    "en": "Create a room and invite players."
+  },
+  {
+    "id": "boot:145bd4",
+    "hash": "3fa23668e6e56f1aa526c7c4eb26c8c6e046cb21",
+    "en": "Return to the title."
+  },
+  {
+    "id": "boot:145bf0",
+    "hash": "41b20385e0d74c43873016f82b7943c615eb2f79",
+    "en": "Setting rules."
+  },
+  {
+    "id": "boot:145c0c",
+    "hash": "d28cbb6ec9efe632a8e29afcd84f6b4b0222b074",
+    "en": "Choosing a map."
+  },
+  {
+    "id": "boot:145c28",
+    "hash": "7120024826eff0fef8d9dbfb9d4dbb2a9df07f7f",
+    "en": "Choosing a mission."
+  },
+  {
+    "id": "boot:145da8",
+    "hash": "251f38e299087e0fb7192b5d8f2433770c69ef24",
+    "en": "Choose a map."
+  },
+  {
+    "id": "boot:145dc4",
+    "hash": "68a7685d9c00252a2ee8e4996219d7fb6ff529a8",
+    "en": "Choose an operation."
+  },
+  {
+    "id": "boot:145de0",
+    "hash": "498a86d8587e4db5e94e05d36629baf4d8c6a933",
+    "en": "MS battles require two teams."
+  },
+  {
+    "id": "boot:145e04",
+    "hash": "5dc083212a7421c5c0c4f582216ddeef36ebf6d0",
+    "en": "Not enough players for MS battle."
+  },
+  {
+    "id": "boot:145e84",
+    "hash": "8072eabda1d568a0aac68af97ec2f386c07992c7",
+    "en": "Looking for opponents."
+  },
+  {
+    "id": "boot:145ea0",
+    "hash": "f1dda926b3441e95d7b0910f57bb8f4ee496e651",
+    "en": "Start with these players?\nAre you sure?"
+  },
+  {
+    "id": "boot:145ed0",
+    "hash": "2a1cbaf2345050033fc567318a599323967c8a2d",
+    "en": "Stop looking for opponents?\nAre you sure?"
+  },
+  {
+    "id": "boot:145f00",
+    "hash": "454ddf985b96c2e80e57c1918b4448f4a3cb2252",
+    "en": "Return to the title?\nAre you sure?"
+  },
+  {
+    "id": "boot:145f2c",
+    "hash": "a3a656bc9de275dcd2074e32f94635cf84e4f799",
+    "en": "Connection refused."
+  },
+  {
+    "id": "boot:145f44",
+    "hash": "4008777630033f25a26a25eda089c97687e1d56a",
+    "en": "Host disconnected."
+  },
+  {
+    "id": "boot:145f60",
+    "hash": "ec643d458eacc1d592b349eb90cedd23a2a153c4",
+    "en": "Waiting.\nPlease wait.\n\u00d7: Cancel"
+  },
+  {
+    "id": "boot:145f94",
+    "hash": "07c3b420d6fb7de7906916cee0c29f58d4c91fb2",
+    "en": "Waiting.\nPlease wait.\n"
+  },
+  {
+    "id": "boot:145fbc",
+    "hash": "0e7a471f8958f2c8cc49c85a2fbbd3a52a8cd289",
+    "en": "\u00d7: Cancel"
+  },
+  {
+    "id": "boot:145fcc",
+    "hash": "f40dc314a99e9fa944c89aa055f0d4065aa28429",
+    "en": "Players (%d/%d)\n"
+  },
+  {
+    "id": "boot:145fe4",
+    "hash": "4ec169fef4fbcb938dcdb5a6641801fd7fda3474",
+    "en": "Start the battle?\nAre you sure?"
+  }
+]

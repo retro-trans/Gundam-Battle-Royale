@@ -1,0 +1,921 @@
+[
+  {
+    "en": "Earth Federation",
+    "context": "Faction"
+  },
+  {
+    "en": "Principality of Zeon",
+    "context": "Faction"
+  },
+  {
+    "en": "Zeon",
+    "context": "Short form"
+  },
+  {
+    "en": "Jaburo",
+    "context": "Federation headquarters"
+  },
+  {
+    "en": "Newtype",
+    "context": "Pilot type"
+  },
+  {
+    "en": "mobile suit",
+    "context": "MS in compact text"
+  },
+  {
+    "en": "Minovsky particles",
+    "context": "Electronic warfare"
+  },
+  {
+    "en": "Project V",
+    "context": "Federation development program"
+  },
+  {
+    "en": "Universal Century",
+    "context": "UC in dates"
+  },
+  {
+    "en": "Campaign",
+    "context": "Main menu"
+  },
+  {
+    "en": "pilot",
+    "context": "Character creation"
+  },
+  {
+    "en": "Amuro Ray",
+    "context": "Pilot",
+    "id": "boot:150e8c"
+  },
+  {
+    "en": "Kai Shiden",
+    "context": "Pilot",
+    "id": "boot:150f10"
+  },
+  {
+    "en": "Hayato Kobayashi",
+    "context": "Pilot",
+    "id": "boot:150f94"
+  },
+  {
+    "en": "Shiro Amada",
+    "context": "Pilot",
+    "id": "boot:151018"
+  },
+  {
+    "en": "Christina Mackenzie",
+    "context": "Pilot",
+    "id": "boot:15109c"
+  },
+  {
+    "en": "Matt Healy",
+    "context": "Pilot",
+    "id": "boot:151120"
+  },
+  {
+    "en": "Agar",
+    "context": "Pilot",
+    "id": "boot:1511a4"
+  },
+  {
+    "en": "Yuu Kajima",
+    "context": "Pilot",
+    "id": "boot:151228"
+  },
+  {
+    "en": "Luce Kassel",
+    "context": "Pilot",
+    "id": "boot:1512ac"
+  },
+  {
+    "en": "Ford Romfellow",
+    "context": "Pilot",
+    "id": "boot:151330"
+  },
+  {
+    "en": "Char Aznable",
+    "context": "Pilot",
+    "id": "boot:1513b4"
+  },
+  {
+    "en": "Ramba Ral",
+    "context": "Pilot",
+    "id": "boot:151438"
+  },
+  {
+    "en": "Gaia",
+    "context": "Pilot",
+    "id": "boot:1514bc"
+  },
+  {
+    "en": "Aina Sahalin",
+    "context": "Pilot",
+    "id": "boot:151540"
+  },
+  {
+    "en": "Bernard Wiseman",
+    "context": "Pilot",
+    "id": "boot:1515c4"
+  },
+  {
+    "en": "Norris Packard",
+    "context": "Pilot",
+    "id": "boot:151648"
+  },
+  {
+    "en": "Ken Bederstadt",
+    "context": "Pilot",
+    "id": "boot:1516cc"
+  },
+  {
+    "en": "Nimbus Schterzen",
+    "context": "Pilot",
+    "id": "boot:151750"
+  },
+  {
+    "en": "Shin Matsunaga",
+    "context": "Pilot",
+    "id": "boot:1517d4"
+  },
+  {
+    "en": "Johnny Ridden",
+    "context": "Pilot",
+    "id": "boot:151858"
+  },
+  {
+    "en": "Lalah Sune",
+    "context": "Pilot",
+    "id": "boot:1518dc"
+  },
+  {
+    "en": "Dozle Zabi",
+    "context": "Pilot",
+    "id": "boot:151960"
+  },
+  {
+    "en": "Kamille Bidan",
+    "context": "Pilot",
+    "id": "boot:1519e4"
+  },
+  {
+    "en": "Quattro Bajeena",
+    "context": "Pilot",
+    "id": "boot:151a68"
+  },
+  {
+    "en": "Emma Sheen",
+    "context": "Pilot",
+    "id": "boot:151b70"
+  },
+  {
+    "en": "Jerid Messa",
+    "context": "Pilot",
+    "id": "boot:151bf4"
+  },
+  {
+    "en": "Four Murasame",
+    "context": "Pilot",
+    "id": "boot:151c78"
+  },
+  {
+    "en": "Paptimus Scirocco",
+    "context": "Pilot",
+    "id": "boot:151cfc"
+  },
+  {
+    "en": "Buran Blutarch",
+    "context": "Pilot",
+    "id": "boot:151d80"
+  },
+  {
+    "en": "Alice Springs",
+    "context": "Location",
+    "id": "boot:123730"
+  },
+  {
+    "en": "Odessa",
+    "context": "Location",
+    "id": "boot:123744"
+  },
+  {
+    "en": "Karakum Desert",
+    "context": "Location",
+    "id": "boot:123750"
+  },
+  {
+    "en": "California",
+    "context": "Location",
+    "id": "boot:123760"
+  },
+  {
+    "en": "Kyrgyzstan",
+    "context": "Location",
+    "id": "boot:123774"
+  },
+  {
+    "en": "Grand Canyon",
+    "context": "Location",
+    "id": "boot:123784"
+  },
+  {
+    "en": "Gobi Desert",
+    "context": "Location",
+    "id": "boot:123798"
+  },
+  {
+    "en": "San Jose",
+    "context": "Location",
+    "id": "boot:1237a4"
+  },
+  {
+    "en": "Jaburo Underground Base",
+    "context": "Location",
+    "id": "boot:1237b0"
+  },
+  {
+    "en": "Singapore",
+    "context": "Location",
+    "id": "boot:1237c4"
+  },
+  {
+    "en": "Cebu Island",
+    "context": "Location",
+    "id": "boot:1237d4"
+  },
+  {
+    "en": "Taklamakan Desert",
+    "context": "Location",
+    "id": "boot:1237dc"
+  },
+  {
+    "en": "Texas",
+    "context": "Location",
+    "id": "boot:1237f0"
+  },
+  {
+    "en": "New York",
+    "context": "Location",
+    "id": "boot:1237fc"
+  },
+  {
+    "en": "Havana",
+    "context": "Location",
+    "id": "boot:12380c"
+  },
+  {
+    "en": "Bangkok",
+    "context": "Location",
+    "id": "boot:123814"
+  },
+  {
+    "en": "Florida",
+    "context": "Location",
+    "id": "boot:123820"
+  },
+  {
+    "en": "Belfast",
+    "context": "Location",
+    "id": "boot:12382c"
+  },
+  {
+    "en": "Lhasa",
+    "context": "Location",
+    "id": "boot:12383c"
+  },
+  {
+    "en": "Lisbon",
+    "context": "Location",
+    "id": "boot:123844"
+  },
+  {
+    "en": "Lithuania",
+    "context": "Location",
+    "id": "boot:123850"
+  },
+  {
+    "en": "Libyan Desert",
+    "context": "Location",
+    "id": "boot:12385c"
+  },
+  {
+    "en": "Hong Kong",
+    "context": "Location",
+    "id": "boot:123868"
+  },
+  {
+    "en": "Chongqing",
+    "context": "Location",
+    "id": "boot:123870"
+  },
+  {
+    "en": "Shanghai",
+    "context": "Location",
+    "id": "boot:123878"
+  },
+  {
+    "en": "Southeast Asian Jungle",
+    "context": "Location",
+    "id": "boot:123880"
+  },
+  {
+    "en": "South American Jungle",
+    "context": "Location",
+    "id": "boot:123894"
+  },
+  {
+    "en": "Earth Counteroffensive",
+    "context": "Campaign",
+    "id": "boot:1301ec"
+  },
+  {
+    "en": "European Front",
+    "context": "Campaign",
+    "id": "boot:130258"
+  },
+  {
+    "en": "Australian Front",
+    "context": "Campaign",
+    "id": "boot:1302ac"
+  },
+  {
+    "en": "Operation Odessa",
+    "context": "Campaign",
+    "id": "boot:13030c"
+  },
+  {
+    "en": "Defense of Jaburo",
+    "context": "Campaign",
+    "id": "boot:1303b0"
+  },
+  {
+    "en": "Assault on A Baoa Qu",
+    "context": "Campaign",
+    "id": "boot:130434"
+  },
+  {
+    "en": "North American Front",
+    "context": "Campaign",
+    "id": "boot:1304a8"
+  },
+  {
+    "en": "Defense of Odessa",
+    "context": "Campaign",
+    "id": "boot:1305ac"
+  },
+  {
+    "en": "Assault on Jaburo",
+    "context": "Campaign",
+    "id": "boot:130660"
+  },
+  {
+    "en": "Defense of A Baoa Qu",
+    "context": "Campaign",
+    "id": "boot:1306d0"
+  },
+  {
+    "en": "Gryps War - Space",
+    "context": "Campaign",
+    "id": "boot:130754"
+  },
+  {
+    "en": "Gryps War - Earth",
+    "context": "Campaign",
+    "id": "boot:1307c8"
+  },
+  {
+    "en": "Scouts in the Sand",
+    "context": "Mission",
+    "id": "boot:12a93c"
+  },
+  {
+    "en": "The Price of Victory",
+    "context": "Mission",
+    "id": "boot:12aa3c"
+  },
+  {
+    "en": "Hidden by the River",
+    "context": "Mission",
+    "id": "boot:12ab44"
+  },
+  {
+    "en": "Stop the Landing",
+    "context": "Mission",
+    "id": "boot:12ac38"
+  },
+  {
+    "en": "Stranded in the Snow",
+    "context": "Mission",
+    "id": "boot:12ad14"
+  },
+  {
+    "en": "Ramba Ral's Attack!",
+    "context": "Mission",
+    "id": "boot:12ae24"
+  },
+  {
+    "en": "Encircling the Resistance",
+    "context": "Mission",
+    "id": "boot:12af28"
+  },
+  {
+    "en": "The Devil's Coffin",
+    "context": "Mission",
+    "id": "boot:12aff8"
+  },
+  {
+    "en": "Treaty Violation",
+    "context": "Mission",
+    "id": "boot:12b0e4"
+  },
+  {
+    "en": "Sky Sniper",
+    "context": "Mission",
+    "id": "boot:12b1c0"
+  },
+  {
+    "en": "Attack of the Three Doms",
+    "context": "Mission",
+    "id": "boot:12b2b0"
+  },
+  {
+    "en": "The Battle of Odessa",
+    "context": "Mission",
+    "id": "boot:12b3a0"
+  },
+  {
+    "en": "The War Moves to Space",
+    "context": "Mission",
+    "id": "boot:12b478"
+  },
+  {
+    "en": "A Knight's Wish",
+    "context": "Mission",
+    "id": "boot:12b574"
+  },
+  {
+    "en": "A Warrior's Ideal",
+    "context": "Mission",
+    "id": "boot:12b638"
+  },
+  {
+    "en": "The Shaking Battlefield",
+    "context": "Mission",
+    "id": "boot:12b754"
+  },
+  {
+    "en": "Assault on Solomon",
+    "context": "Mission",
+    "id": "boot:12b81c"
+  },
+  {
+    "en": "Infiltrate Solomon",
+    "context": "Mission",
+    "id": "boot:12b970"
+  },
+  {
+    "en": "Terror of the Big Zam",
+    "context": "Mission",
+    "id": "boot:12ba34"
+  },
+  {
+    "en": "The White Wolf",
+    "context": "Mission",
+    "id": "boot:12bb14"
+  },
+  {
+    "en": "Conscon's Assault",
+    "context": "Mission",
+    "id": "boot:12bbf4"
+  },
+  {
+    "en": "When the Fog Lifts",
+    "context": "Mission",
+    "id": "boot:12bd2c"
+  },
+  {
+    "en": "Battle for Texas",
+    "context": "Mission",
+    "id": "boot:12be50"
+  },
+  {
+    "en": "Stop the Jaburo Drop",
+    "context": "Mission",
+    "id": "boot:12bf20"
+  },
+  {
+    "en": "Underground Defense",
+    "context": "Mission",
+    "id": "boot:12c008"
+  },
+  {
+    "en": "A Tragedy in Jaburo",
+    "context": "Mission",
+    "id": "boot:12c0f4"
+  },
+  {
+    "en": "Over the Snowy Peaks",
+    "context": "Mission",
+    "id": "boot:12c1d4"
+  },
+  {
+    "en": "Search the Seabed",
+    "context": "Mission",
+    "id": "boot:12c28c"
+  },
+  {
+    "en": "A Shower over Jaburo",
+    "context": "Mission",
+    "id": "boot:12c3cc"
+  },
+  {
+    "en": "Twinkling Stars",
+    "context": "Mission",
+    "id": "boot:12c48c"
+  },
+  {
+    "en": "Space Fortress A Baoa Qu",
+    "context": "Mission",
+    "id": "boot:12c598"
+  },
+  {
+    "en": "The Final Battle",
+    "context": "Mission",
+    "id": "boot:12c68c"
+  },
+  {
+    "en": "End of the Chase",
+    "context": "Mission",
+    "id": "boot:12c758"
+  },
+  {
+    "en": "Crimson Lightning",
+    "context": "Mission",
+    "id": "boot:12c80c"
+  },
+  {
+    "en": "Western Patrol",
+    "context": "Mission",
+    "id": "boot:12c920"
+  },
+  {
+    "en": "Secrets in the Wasteland",
+    "context": "Mission",
+    "id": "boot:12ca00"
+  },
+  {
+    "en": "Cover the Landing",
+    "context": "Mission",
+    "id": "boot:12cbf0"
+  },
+  {
+    "en": "Deserted City",
+    "context": "Mission",
+    "id": "boot:12ccb8"
+  },
+  {
+    "en": "White Dingoes",
+    "context": "Mission",
+    "id": "boot:12ce50"
+  },
+  {
+    "en": "Where Nightmares Lurk",
+    "context": "Mission",
+    "id": "boot:12cf64"
+  },
+  {
+    "en": "Hope in Space",
+    "context": "Mission",
+    "id": "boot:12d054"
+  },
+  {
+    "en": "Odessa Front",
+    "context": "Mission",
+    "id": "boot:12d13c"
+  },
+  {
+    "en": "Indigo Blue",
+    "context": "Mission",
+    "id": "boot:12d36c"
+  },
+  {
+    "en": "Defense of Solomon",
+    "context": "Mission",
+    "id": "boot:12d5d8"
+  },
+  {
+    "en": "No Entry",
+    "context": "Mission",
+    "id": "boot:12d6dc"
+  },
+  {
+    "en": "Retreat from Solomon",
+    "context": "Mission",
+    "id": "boot:12d7b0"
+  },
+  {
+    "en": "Operation Christmas",
+    "context": "Mission",
+    "id": "boot:12d8bc"
+  },
+  {
+    "en": "Jaburo Drop Operation",
+    "context": "Mission",
+    "id": "boot:12db64"
+  },
+  {
+    "en": "The Gates Open",
+    "context": "Mission",
+    "id": "boot:12dc84"
+  },
+  {
+    "en": "Central American Supply Line",
+    "context": "Mission",
+    "id": "boot:12de04"
+  },
+  {
+    "en": "Approaching Footsteps",
+    "context": "Mission",
+    "id": "boot:12def0"
+  },
+  {
+    "en": "Well done, Woody!",
+    "context": "Mission",
+    "id": "boot:12dfd4"
+  },
+  {
+    "en": "Space on Fire",
+    "context": "Mission",
+    "id": "boot:12e090"
+  },
+  {
+    "en": "After the Theft",
+    "context": "Mission",
+    "id": "boot:12e344"
+  },
+  {
+    "en": "The Thoroughbred Duo",
+    "context": "Mission",
+    "id": "boot:12e424"
+  },
+  {
+    "en": "Overcoming Grief",
+    "context": "Mission",
+    "id": "boot:12e4cc"
+  },
+  {
+    "en": "Infiltrate Gryps",
+    "context": "Mission",
+    "id": "boot:12e5b8"
+  },
+  {
+    "en": "The Black Gundam",
+    "context": "Mission",
+    "id": "boot:12e6a8"
+  },
+  {
+    "en": "Far Side of the Moon",
+    "context": "Mission",
+    "id": "boot:12e788"
+  },
+  {
+    "en": "Clashing Ambitions",
+    "context": "Mission",
+    "id": "boot:12e858"
+  },
+  {
+    "en": "Free from Gravity",
+    "context": "Mission",
+    "id": "boot:12e93c"
+  },
+  {
+    "en": "Winds of Jaburo",
+    "context": "Mission",
+    "id": "boot:12ea08"
+  },
+  {
+    "en": "How to Fly",
+    "context": "Mission",
+    "id": "boot:12eac8"
+  },
+  {
+    "en": "Audhumla's Escape",
+    "context": "Mission",
+    "id": "boot:12eb6c"
+  },
+  {
+    "en": "Hong Kong City",
+    "context": "Mission",
+    "id": "boot:12ec48"
+  },
+  {
+    "en": "Before the Storm",
+    "context": "Mission",
+    "id": "boot:12ed0c"
+  },
+  {
+    "en": "Storm over Kilimanjaro",
+    "context": "Mission",
+    "id": "boot:12ede0"
+  },
+  {
+    "en": "Rebels in the Shadows",
+    "context": "Mission",
+    "id": "boot:12f040"
+  },
+  {
+    "en": "Breakthrough in Space",
+    "context": "Mission",
+    "id": "boot:12f118"
+  },
+  {
+    "en": "The Price of Carelessness",
+    "context": "Mission",
+    "id": "boot:12f298"
+  },
+  {
+    "en": "Cut Off the Escape",
+    "context": "Mission",
+    "id": "boot:12f38c"
+  },
+  {
+    "en": "Earth in Our Hands",
+    "context": "Mission",
+    "id": "boot:12f680"
+  },
+  {
+    "en": "Duel in the Ruins",
+    "context": "Versus",
+    "id": "boot:12f74c"
+  },
+  {
+    "en": "Free-for-All",
+    "context": "Versus",
+    "id": "boot:12f770"
+  },
+  {
+    "en": "Master of the Cliffs",
+    "context": "Versus",
+    "id": "boot:12f7a4"
+  },
+  {
+    "en": "Desert Duel",
+    "context": "Versus",
+    "id": "boot:12f7cc"
+  },
+  {
+    "en": "Warriors of Odessa",
+    "context": "Versus",
+    "id": "boot:12f7f4"
+  },
+  {
+    "en": "Ruler of the Seas",
+    "context": "Versus",
+    "id": "boot:12f820"
+  },
+  {
+    "en": "War-Torn Beach",
+    "context": "Versus",
+    "id": "boot:12f848"
+  },
+  {
+    "en": "Jungle Survival",
+    "context": "Versus",
+    "id": "boot:12f870"
+  },
+  {
+    "en": "Battle in the Abyss",
+    "context": "Versus",
+    "id": "boot:12f8b0"
+  },
+  {
+    "en": "Frozen Battlefield",
+    "context": "Versus",
+    "id": "boot:12f8f4"
+  },
+  {
+    "en": "City at War",
+    "context": "Versus",
+    "id": "boot:12f920"
+  },
+  {
+    "en": "Lost in the Void",
+    "context": "Versus",
+    "id": "boot:12f950"
+  },
+  {
+    "en": "Battle in a Vacuum",
+    "context": "Versus",
+    "id": "boot:12f980"
+  },
+  {
+    "en": "Sealed Battlefield",
+    "context": "Versus",
+    "id": "boot:12f9b8"
+  },
+  {
+    "en": "Showdown in the Depths",
+    "context": "Versus",
+    "id": "boot:12f9ec"
+  },
+  {
+    "en": "Wasteland Duel",
+    "context": "Versus",
+    "id": "boot:12fa14"
+  },
+  {
+    "en": "War in the Wasteland",
+    "context": "Versus",
+    "id": "boot:12fa48"
+  },
+  {
+    "en": "Blockade - Desert",
+    "context": "Versus",
+    "id": "boot:12fa70"
+  },
+  {
+    "en": "Hunting",
+    "context": "Versus",
+    "id": "boot:12fab0"
+  },
+  {
+    "en": "Blockade - Mountain Base",
+    "context": "Versus",
+    "id": "boot:12fb04"
+  },
+  {
+    "en": "Blockade - Islands",
+    "context": "Versus",
+    "id": "boot:12fb2c"
+  },
+  {
+    "en": "Blockade - Jungle",
+    "context": "Versus",
+    "id": "boot:12fb50"
+  },
+  {
+    "en": "Blockade - Moon",
+    "context": "Versus",
+    "id": "boot:12fb74"
+  },
+  {
+    "en": "Blockade - Snowy Peaks",
+    "context": "Versus",
+    "id": "boot:12fb98"
+  },
+  {
+    "en": "Blockade - Colony Wall",
+    "context": "Versus",
+    "id": "boot:12fbbc"
+  },
+  {
+    "en": "Dead Men's Cargo - City",
+    "context": "Versus",
+    "id": "boot:12fbe8"
+  },
+  {
+    "en": "Container Run",
+    "context": "Versus",
+    "id": "boot:12fc20"
+  },
+  {
+    "en": "Dead Men's Cargo - Fortress",
+    "context": "Versus",
+    "id": "boot:12fc6c"
+  },
+  {
+    "en": "Giant in the Sands",
+    "context": "Versus",
+    "id": "boot:12fc90"
+  },
+  {
+    "en": "Big Target - Earth",
+    "context": "Versus",
+    "id": "boot:12fcd0"
+  },
+  {
+    "en": "Warship Corridor",
+    "context": "Versus",
+    "id": "boot:12fd18"
+  },
+  {
+    "en": "A Ship on the Moon",
+    "context": "Versus",
+    "id": "boot:12fd40"
+  },
+  {
+    "en": "Big Target - Space",
+    "context": "Versus",
+    "id": "boot:12fd7c"
+  },
+  {
+    "en": "Terror of Solomon",
+    "context": "Versus",
+    "id": "boot:12fd98"
+  },
+  {
+    "en": "MS Parade",
+    "context": "Versus",
+    "id": "boot:12fe84"
+  }
+]

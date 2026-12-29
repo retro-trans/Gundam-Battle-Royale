@@ -1,0 +1,86 @@
+1448d8 Fight in teams or go head-to-head.|Try a duel, a two-team match,|a 1-on-3 handicap match or a battle royale|where everyone is your enemy.
+144990 Play missions with two or more players.|Destroy warships and large MS in Big Target,|fight waves of enemies in MS Parade,|or take on campaign missions with a partner|in Co-op Missions.
+144a70 Set the time limit.
+144a88 On lets you use tuned units.|Off uses their base stats.
+144ae8 You can respawn as often as you like.|Your score depends on damage dealt and other factors.
+144b40 Survive without respawning.|Your score depends on HP left when time runs out.
+144ba4 Some units can't deploy on certain terrain.|On limits deployment to suitable battlefields.|Off allows every unit on every battlefield.
+144c38 Finish setting rules and select an operation.
+144c64 1-4 players|Every player fights alone.
+144c90 1-2 players|Players 1 and 2 face off|on opposing teams.
+144cd4 1-4 players|Players 1 and 2 form Team A. Players 3 and 4 form Team B.|The two teams fight each other.
+144d30 1-4 players|Set up uneven teams|for matches such as 1 vs. 3.
+144d74 1-3 players|Compete to destroy the most escaping enemies.
+144db0 1-4 players|Collect scattered containers and deliver them|to your team's area.|The radar marks your area|in your team's color.
+144e3c 1-4 players|Time limit 5 min|Destroy successive waves of warships|and mobile suits on the ground.
+144ea0 1-4 players|Time limit 5 min|Destroy successive waves of warships|and mobile suits in space.
+144f04 1-3 players|Time limit 5 min|Team up to destroy escaping enemies.
+144f48 1-2 players|Time limit 5 min|Work together to carry scattered containers.|Dodge enemy fire and take all ten|to the central pickup point.
+144fd8 1-2 players|Time limit 30 min|Work together to destroy|waves of mobile suits.
+14502c 1-2 players|Time limit 10 min|Defend the Guntanks in the ruins.
+14507c 1-2 players|Time limit 5 min|Collect containers scattered across the canyon.
+1450c8 1-2 players|Time limit 3 min|Protect the Magellan as it prepares|to launch from the naval port.
+14511c 1-2 players|Time limit 5 min|Protect the underground base|from enemy intruders.
+145174 1-2 players|Time limit 10 min|Advance into the fortress|and destroy the enemies waiting inside.
+1451d0 1-2 players|Time limit 5 min|Escort the Audhumla|through the gorge.
+145220 An abandoned city ravaged by war.|Buildings and roads torn up by shelling|make for plenty of obstacles.
+145288 A canyon dotted with large flat-topped rocks.|Steep elevation changes make travel difficult|for suits with weak thrusters.
+1452f4 Rocky hills rise from this vast desert.|There are scattered dunes,|but gentle slopes make combat easy.
+145364 A military base in the mountains.|Warehouses and other buildings|restrict movement.
+1453bc A large naval port used by warships.|The launch facilities and high walls|provide cover during battle.
+145440 A few small islands in open water.|Deep areas slow down|all but amphibious suits.
+1454c4 Dense jungle with tall trees.|Rough terrain and a river hinder movement.|Amphibious suits have the advantage.
+145540 An underground military base.|Poor visibility and obstacles make|early detection essential.
+1455a0 Lunar craters offer cover for mobile suits.|The open terrain has few obstacles|and favors mobile units.
+145614 A snow-covered mountain.|It slopes down from east to west.|A ledge as high as a mobile suit runs across the slope.
+145688 A city still untouched by war.|The center is open, but high-rise buildings|make ranged attacks difficult.
+145708 The outer wall of a space colony.|Its cylindrical shape hides enemies|on the far side.
+145770 The outer wall of a space fortress.|Steep cliffs limit visibility.|Enemies can appear from any direction.
+1457d8 Inside a space fortress.|Passages run around the perimeter,|but several are sealed off.
+145844 The core of a space fortress.|Four large rooms are separated|by sealed corridors.
+1458a4 A broad gorge between rocky shelves.|Flat terrain gives you a clear view,|but leaves you exposed to enemy fire.
+145910 A wasteland with a deep north-south trench.|Few obstacles make it ideal|for highly mobile units.
+145974 A battlefield is chosen at random.
+1459a0 Battle Royale
+1459b4 Tag Match
+1459c4 Team Battle
+1459d4 Free Battle
+1459e4 Hunting
+1459f4 Container Run
+145a04 Big Target (Earth)
+145a20 Big Target (Space)
+145a3c MS Parade
+145a4c Co-op Mission 1
+145a5c Co-op Mission 2
+145a6c Co-op Mission 3
+145a7c Co-op Mission 4
+145a8c Co-op Mission 5
+145a9c Co-op Mission 6
+145ab8 Choose a mobile suit.
+145adc Choose a pilot.
+145afc Choose the mobile suit's strength.
+145b24 Choose a team.
+145b40 Deploy.
+145b50 Switch to CPU battle.
+145b6c Choose a player.
+145b8c Set the rules.
+145ba8 Create a room and invite players.
+145bd4 Return to the title.
+145bf0 Setting rules.
+145c0c Choosing a map.
+145c28 Choosing a mission.
+145da8 Choose a map.
+145dc4 Choose an operation.
+145de0 MS battles require two teams.
+145e04 Not enough players for MS battle.
+145e84 Looking for opponents.
+145ea0 Start with these players?|Are you sure?
+145ed0 Stop looking for opponents?|Are you sure?
+145f00 Return to the title?|Are you sure?
+145f2c Connection refused.
+145f44 Host disconnected.
+145f60 Waiting.|Please wait.|×: Cancel
+145f94 Waiting.|Please wait.|
+145fbc ×: Cancel
+145fcc Players (%d/%d)|
+145fe4 Start the battle?|Are you sure?

@@ -1,0 +1,76 @@
+150e08 Custom Pilot
+150e8c Amuro Ray
+150f10 Kai Shiden
+150f94 Hayato Kobayashi
+151018 Shiro Amada
+15109c Christina Mackenzie
+151120 Matt Healy
+1511a4 Agar
+151228 Yuu Kajima
+1512ac Luce Kassel
+151330 Ford Romfellow
+1513b4 Char Aznable
+151438 Ramba Ral
+1514bc Gaia
+151540 Aina Sahalin
+1515c4 Bernard Wiseman
+151648 Norris Packard
+1516cc Ken Bederstadt
+151750 Nimbus Schterzen
+1517d4 Shin Matsunaga
+151858 Johnny Ridden
+1518dc Lalah Sune
+151960 Dozle Zabi
+1519e4 Kamille Bidan
+151a68 Quattro Bajeena
+151aec Amuro Ray
+151b70 Emma Sheen
+151bf4 Jerid Messa
+151c78 Four Murasame
+151cfc Paptimus Scirocco
+151d80 Buran Blutarch
+151e04 Federation Male A Newtype
+151e88 Federation Female A Newtype
+151f0c Federation Male B Newtype
+151f90 Federation Female B Newtype
+152014 Zeon Male A Newtype
+152098 Zeon Female A Newtype
+15211c Zeon Male B Newtype
+1521a0 Zeon Female B Newtype
+152224 AEUG Male A Newtype
+1522a8 AEUG Female A Newtype
+15232c AEUG Male B Newtype
+1523b0 AEUG Female B Newtype
+152434 Titans Male A Newtype
+1524b8 Titans Female A Newtype
+15253c Titans Male B Newtype
+1525c0 Titans Female B Newtype
+152644 Federation Male A Normal
+1526c8 Federation Female A Normal
+15274c Federation Male B Normal
+1527d0 Federation Female B Normal
+152854 Zeon Male A Normal
+1528d8 Zeon Female A Normal
+15295c Zeon Male B Normal
+1529e0 Zeon Female B Normal
+152a64 AEUG Male A Normal
+152ae8 AEUG Female A Normal
+152b6c AEUG Male B Normal
+152bf0 AEUG Female B Normal
+152c74 Titans Male A Normal
+152cf8 Titans Female A Normal
+152d7c Titans Male B Normal
+152e00 Titans Female B Normal
+152e84 Rookie
+152f08 Veteran
+152f8c Ace
+153010 Karen
+153094 Sanders
+153118 Anish
+15319c Larry
+153220 Ortega
+1532a4 Mash
+153328 Nikki
+1533ac Charlotte
+153430 Jake
+1534b4 Garski

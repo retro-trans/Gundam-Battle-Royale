@@ -1,0 +1,21 @@
+14d80c The One Year War ended, but the divide between Spacenoids and Earthnoids
+14d858 only grew deeper. To the remnants of Zeon's forces, the armistice
+14d8a0 meant nothing. They kept fighting the Federation after the war.
+14d8e4 Their resistance gave the Earth Federation a perfect excuse.
+14d920 It expanded its military and oppressed Spacenoids under cover of hunting
+14d970 Zeon remnants. It finally formed an elite force for the hunt, the Titans.
+14d9bc As the Titans rose through the Federation ranks, officers who opposed
+14da04 them secretly banded together. They formed the Anti-Earth Union Group,
+14da4c known as the AEUG. One veteran who shared their ideals and joined them was
+14daa4 Universal Century 0087. A new battle was about to begin...
+14dae8 only grew deeper. To the remnants of Zeon's forces, the armistice meant
+14db34 nothing. They kept fighting the Federation after the war.
+14db6c After the One Year War, one veteran pilot stood out.
+14dba4 When the Titans formed to hunt down Zeon's remnants,
+14dbe4 the pilot's wartime record earned a place in the elite unit.
+14dc24 Meanwhile, those who saw this as oppression of Spacenoids joined forces
+14dc70 and began working in secret as the Anti-Earth Union Group, the AEUG.
+14dcbc Now the AEUG was ready to openly challenge the Federation.
+14dd14 Choose a faction.
+14dd38 Join this faction as a pilot?|Are you sure?
+14dd70 Skip

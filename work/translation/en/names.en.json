@@ -1,0 +1,382 @@
+[
+  {
+    "id": "boot:150e08",
+    "hash": "fdb06b20d4b62da04953ba745150d28a69b4198a",
+    "en": "Custom Pilot"
+  },
+  {
+    "id": "boot:150e8c",
+    "hash": "cd76771b310ba2532ad80b4aad6d5d1b05f3f10d",
+    "en": "Amuro Ray"
+  },
+  {
+    "id": "boot:150f10",
+    "hash": "dd059fd4f99653977221f81e49b94f9c752c544c",
+    "en": "Kai Shiden"
+  },
+  {
+    "id": "boot:150f94",
+    "hash": "8db5f2b7632600e9931e4335c17ee0ba610282d1",
+    "en": "Hayato Kobayashi"
+  },
+  {
+    "id": "boot:151018",
+    "hash": "9b1a4ea9fd8083ce0c528e9249d8be4c1879a6ff",
+    "en": "Shiro Amada"
+  },
+  {
+    "id": "boot:15109c",
+    "hash": "2f7b232f330f52c9c8bbff38928f5128df345e16",
+    "en": "Christina Mackenzie"
+  },
+  {
+    "id": "boot:151120",
+    "hash": "3ff843029e3cb39d8872de4be9a7b83bd1be4b60",
+    "en": "Matt Healy"
+  },
+  {
+    "id": "boot:1511a4",
+    "hash": "2dbf6ca51d3d080ccf85107cb96b77fc427c9621",
+    "en": "Agar"
+  },
+  {
+    "id": "boot:151228",
+    "hash": "8738a3de1716f603ef9a7790d85ccbd21835166a",
+    "en": "Yuu Kajima"
+  },
+  {
+    "id": "boot:1512ac",
+    "hash": "22c727bc8afb008d018b5f1114538f98f9ac9c31",
+    "en": "Luce Kassel"
+  },
+  {
+    "id": "boot:151330",
+    "hash": "638e21ee40aa840b5b1294cf55d95f2f7463fda7",
+    "en": "Ford Romfellow"
+  },
+  {
+    "id": "boot:1513b4",
+    "hash": "946f21db06de4915d6945bca5243768edd1f1cd5",
+    "en": "Char Aznable"
+  },
+  {
+    "id": "boot:151438",
+    "hash": "3e9fd0556d51b3a2bd0bcb99c1b099d4ab571921",
+    "en": "Ramba Ral"
+  },
+  {
+    "id": "boot:1514bc",
+    "hash": "8b7bb2e2781c7abd5e2c25ef1cecf440ff5f0c7c",
+    "en": "Gaia"
+  },
+  {
+    "id": "boot:151540",
+    "hash": "280188c148ed2c55a4c7ee2961f4893c92f236c4",
+    "en": "Aina Sahalin"
+  },
+  {
+    "id": "boot:1515c4",
+    "hash": "e5b38a27184e8966d473486f502469dda32db59f",
+    "en": "Bernard Wiseman"
+  },
+  {
+    "id": "boot:151648",
+    "hash": "9d5fdbc947cb0ca5df8fe6d58ffb1edbbdd9e324",
+    "en": "Norris Packard"
+  },
+  {
+    "id": "boot:1516cc",
+    "hash": "c8ac72f42f12fca00386bf8c9db3270a01cf83ba",
+    "en": "Ken Bederstadt"
+  },
+  {
+    "id": "boot:151750",
+    "hash": "3d5097b49485aba3f082bdb4742ce5681392a041",
+    "en": "Nimbus Schterzen"
+  },
+  {
+    "id": "boot:1517d4",
+    "hash": "95508280ef8abbb606937c58395001c86275768a",
+    "en": "Shin Matsunaga"
+  },
+  {
+    "id": "boot:151858",
+    "hash": "1a99db3a63ac52d312fa648370c45cefb304a56c",
+    "en": "Johnny Ridden"
+  },
+  {
+    "id": "boot:1518dc",
+    "hash": "bc3c8e5454e6cc0e0e71195ece75f3c5f63ee475",
+    "en": "Lalah Sune"
+  },
+  {
+    "id": "boot:151960",
+    "hash": "83d412ecd0d09313d9faa7692def2f6e8d0a01a1",
+    "en": "Dozle Zabi"
+  },
+  {
+    "id": "boot:1519e4",
+    "hash": "3fd1a38096d3ab663a515bbbda8ba116ec617df3",
+    "en": "Kamille Bidan"
+  },
+  {
+    "id": "boot:151a68",
+    "hash": "303b5c15aac6fdee377dde77ec065f0f71f65d1a",
+    "en": "Quattro Bajeena"
+  },
+  {
+    "id": "boot:151aec",
+    "hash": "cd76771b310ba2532ad80b4aad6d5d1b05f3f10d",
+    "en": "Amuro Ray"
+  },
+  {
+    "id": "boot:151b70",
+    "hash": "b68ae4b1dfd2687959009c7912eeb5c909eba22a",
+    "en": "Emma Sheen"
+  },
+  {
+    "id": "boot:151bf4",
+    "hash": "b1655e13fc3df95c573bf18933eaa03e237fb589",
+    "en": "Jerid Messa"
+  },
+  {
+    "id": "boot:151c78",
+    "hash": "4d7a8696910fa295e20117dc36c79c327daedfdc",
+    "en": "Four Murasame"
+  },
+  {
+    "id": "boot:151cfc",
+    "hash": "f75da14914f509ac606d7d669a7f554082c2f91a",
+    "en": "Paptimus Scirocco"
+  },
+  {
+    "id": "boot:151d80",
+    "hash": "dae8d597e9316fd601f24fbf6938cd35d6eba58b",
+    "en": "Buran Blutarch"
+  },
+  {
+    "id": "boot:151e04",
+    "hash": "79096c705bab950fc5a93dd5ef9abd4e638f9a11",
+    "en": "Federation Male A Newtype"
+  },
+  {
+    "id": "boot:151e88",
+    "hash": "a22c083b483a615b1842e53fca733bcd99a1531c",
+    "en": "Federation Female A Newtype"
+  },
+  {
+    "id": "boot:151f0c",
+    "hash": "484f8479e936af16f2a921db6e8a323f6d9b313d",
+    "en": "Federation Male B Newtype"
+  },
+  {
+    "id": "boot:151f90",
+    "hash": "d4dac1cb9840beb2b29f8287c1a5ce1a674b716b",
+    "en": "Federation Female B Newtype"
+  },
+  {
+    "id": "boot:152014",
+    "hash": "41ad28f829a789eda6e5d2fcd740c55964688f58",
+    "en": "Zeon Male A Newtype"
+  },
+  {
+    "id": "boot:152098",
+    "hash": "3b6290f456ad19de8b39b8978baba81614ee9ba9",
+    "en": "Zeon Female A Newtype"
+  },
+  {
+    "id": "boot:15211c",
+    "hash": "e8866a9f7adf26943b916a7d5b0593d59ba4ec73",
+    "en": "Zeon Male B Newtype"
+  },
+  {
+    "id": "boot:1521a0",
+    "hash": "129e34601bb80320002ac9c548e2bbe57e4a51ab",
+    "en": "Zeon Female B Newtype"
+  },
+  {
+    "id": "boot:152224",
+    "hash": "d43a6dde1a1f55ac1cb6042dc7204fdc6ec8dd7f",
+    "en": "AEUG Male A Newtype"
+  },
+  {
+    "id": "boot:1522a8",
+    "hash": "0410e4024163bec60aebe870896e07cd37aabeba",
+    "en": "AEUG Female A Newtype"
+  },
+  {
+    "id": "boot:15232c",
+    "hash": "5d8760d5f45ad914856fbcdd0b37c9b084e34de1",
+    "en": "AEUG Male B Newtype"
+  },
+  {
+    "id": "boot:1523b0",
+    "hash": "21ac98b28a06f48cafe0e840ee9f819d035bbc37",
+    "en": "AEUG Female B Newtype"
+  },
+  {
+    "id": "boot:152434",
+    "hash": "4627eec6c0bf91ca9605a37a8de29488e36074fd",
+    "en": "Titans Male A Newtype"
+  },
+  {
+    "id": "boot:1524b8",
+    "hash": "57f414367f202327f54f5bfc2e574c30b3e1a854",
+    "en": "Titans Female A Newtype"
+  },
+  {
+    "id": "boot:15253c",
+    "hash": "25504dde09ef945dbe3d6ef4cf92ca00f43465b8",
+    "en": "Titans Male B Newtype"
+  },
+  {
+    "id": "boot:1525c0",
+    "hash": "1bfd365635fc20ad6ca1080a0961bcdb758345a3",
+    "en": "Titans Female B Newtype"
+  },
+  {
+    "id": "boot:152644",
+    "hash": "6cd9668d1a104ca64766a473cdedd793c0abf0ec",
+    "en": "Federation Male A Normal"
+  },
+  {
+    "id": "boot:1526c8",
+    "hash": "225cd8a7a92f2c5c1d39959da50f5d38a925873a",
+    "en": "Federation Female A Normal"
+  },
+  {
+    "id": "boot:15274c",
+    "hash": "8f155d293213f3f7843aefab03f34210935b4218",
+    "en": "Federation Male B Normal"
+  },
+  {
+    "id": "boot:1527d0",
+    "hash": "c1e11e36ce09d40b723e3d912c6338f5941b89e4",
+    "en": "Federation Female B Normal"
+  },
+  {
+    "id": "boot:152854",
+    "hash": "715a0280a5536224ec1f98e365c50965192911aa",
+    "en": "Zeon Male A Normal"
+  },
+  {
+    "id": "boot:1528d8",
+    "hash": "6e72df432237fba9055d442135d74e683e69dce4",
+    "en": "Zeon Female A Normal"
+  },
+  {
+    "id": "boot:15295c",
+    "hash": "df9a92cb78c727f546e4d0b744602a7442ff78b1",
+    "en": "Zeon Male B Normal"
+  },
+  {
+    "id": "boot:1529e0",
+    "hash": "645d718820dc0374be18b36184daf88c4243f3c0",
+    "en": "Zeon Female B Normal"
+  },
+  {
+    "id": "boot:152a64",
+    "hash": "4ac3b2fac22962a3cf67e3aad5d169498682ddd0",
+    "en": "AEUG Male A Normal"
+  },
+  {
+    "id": "boot:152ae8",
+    "hash": "b24c5a9505c197e43f0295813c3e3e8369a91005",
+    "en": "AEUG Female A Normal"
+  },
+  {
+    "id": "boot:152b6c",
+    "hash": "e89806992979ae40d0bbc710077e9a56a10d4db5",
+    "en": "AEUG Male B Normal"
+  },
+  {
+    "id": "boot:152bf0",
+    "hash": "0d5e753a10ab6ad988c586e7da843487faf01774",
+    "en": "AEUG Female B Normal"
+  },
+  {
+    "id": "boot:152c74",
+    "hash": "0df9e678feb7eeab3a99c2e59296ecdc6065d6a8",
+    "en": "Titans Male A Normal"
+  },
+  {
+    "id": "boot:152cf8",
+    "hash": "cd87b5420eacad593efda007d6082a0cc731a8bb",
+    "en": "Titans Female A Normal"
+  },
+  {
+    "id": "boot:152d7c",
+    "hash": "205b57c867b9d7ed7eac48a64e4f16661a485ab9",
+    "en": "Titans Male B Normal"
+  },
+  {
+    "id": "boot:152e00",
+    "hash": "da0fa50fd083ffeba0852ad6a543f917b4c4d46a",
+    "en": "Titans Female B Normal"
+  },
+  {
+    "id": "boot:152e84",
+    "hash": "b5084a10693e9e7ed7da7761da2cca98cc9de42a",
+    "en": "Rookie"
+  },
+  {
+    "id": "boot:152f08",
+    "hash": "91f7505a1717e62889d49b007317f7a6b3c19967",
+    "en": "Veteran"
+  },
+  {
+    "id": "boot:152f8c",
+    "hash": "2b31b59508a1194912dea7df6ce1870460abb272",
+    "en": "Ace"
+  },
+  {
+    "id": "boot:153010",
+    "hash": "4c1810169b2277fb89a6b671cae19e781da7327f",
+    "en": "Karen"
+  },
+  {
+    "id": "boot:153094",
+    "hash": "48181eabae1bb581c341ec2b0cf99f2a9c40988a",
+    "en": "Sanders"
+  },
+  {
+    "id": "boot:153118",
+    "hash": "20b29d861f2ab9bf752ebb0782b8998f7fe4eee5",
+    "en": "Anish"
+  },
+  {
+    "id": "boot:15319c",
+    "hash": "a28dc89f11342fdca9ac3d8aa7c64b01fa4651ca",
+    "en": "Larry"
+  },
+  {
+    "id": "boot:153220",
+    "hash": "b34dbb3a0dec4c6335e5b749dfe1007e0433c38c",
+    "en": "Ortega"
+  },
+  {
+    "id": "boot:1532a4",
+    "hash": "10738e65979ae25047eb02286162fee57e09019a",
+    "en": "Mash"
+  },
+  {
+    "id": "boot:153328",
+    "hash": "d2d8c99172949c2aac6f5c82dd24a54cde920ef3",
+    "en": "Nikki"
+  },
+  {
+    "id": "boot:1533ac",
+    "hash": "ef85972cb06b1916ca7a80dd9fdb0f03fd1ebd88",
+    "en": "Charlotte"
+  },
+  {
+    "id": "boot:153430",
+    "hash": "35549bb90a9ec2d4429bbdb152a945ed4468ba6d",
+    "en": "Jake"
+  },
+  {
+    "id": "boot:1534b4",
+    "hash": "780a531abe2f27e40f744ab5b66809788a521287",
+    "en": "Garski"
+  }
+]

@@ -1,0 +1,87 @@
+1301ec Earth Counteroffensive
+130204 Intercept Zeon's Earth Attack Force and drive|the enemy out of the area around Jaburo.
+130258 European Front
+130270 Stop the invasion by striking Zeon's forces in Europe.
+1302ac Australian Front
+1302c8 Eliminate Zeon's forces in Australia,|where the colony fell.
+13030c Operation Odessa
+130324 Capture Odessa, a key Zeon mining base.
+130368 Capture the space fortress Solomon,|HQ of Zeon's Earth Attack Force.
+1303b0 Defense of Jaburo
+1303cc Fight Zeon's Earth Attack Force in and around Jaburo,|the headquarters of the Earth Federation Forces.
+130434 Assault on A Baoa Qu
+130454 Launch an all-out assault on the space fortress|A Baoa Qu, Zeon's last line of defense.
+1304a8 North American Front
+1304bc Fight in North America to secure a foothold for an|attack on Jaburo, the Earth Federation's headquarters.
+130524 Intercept Federation forces advancing to retake Europe.
+130560 Defend Australia from the Federation.|It's our route back to space.
+1305ac Defense of Odessa
+1305c4 Hold Odessa, our key mining base,|against the Federation at all costs.
+130610 Defend the space fortress Solomon, HQ of the|Earth Attack Force, from the Federation.
+130660 Assault on Jaburo
+13067c Storm Jaburo, the Earth Federation's headquarters,|and cripple its chain of command.
+1306d0 Defense of A Baoa Qu
+1306f0 Defend the space fortress A Baoa Qu, Zeon's last|line of defense, against the Federation's full assault.
+130754 Gryps War - Space
+130770 Gather and strengthen our forces for an assault|on Jaburo, the Titans' stronghold.
+1307c8 Gryps War - Earth
+1307e4 Work with Karaba, a resistance group in the Earth|Sphere, to halt the Titans' expansion.
+130848 Eliminate rebels in the Earth Sphere, including|Zeon remnants and the anti-Federation AEUG.
+1308a0 Fight the rebels still active in the Earth Sphere.
+14c9d8 Load data.
+14c9e8 Change battle controls.
+14ca08 Return to the title.
+14ca3c Menu
+14ca48 Pick
+14ca50 OK
+14ca58 Choose a campaign.
+14caa4 Returning to the title without saving|will erase your progress.|Return to the title?
+14cb08 Join this campaign?
+130c1c Save pilot data?
+12a93c Scouts in the Sand
+12a96c Destroy the enemy mobile suits.
+12a984 Destroy all enemy Gallops.
+12a9a4 Escape the combat zone.
+12a9bc Zeon scouts have entered the Antofagasta patrol zone.|Repel them before they can gather intelligence.
+12aa3c The Price of Victory
+12aa6c Take the containers to the pickup point.|Protect the Medea during recovery.
+12aaa8 Destroy all enemy MS before time runs out.
+12aac8 Minerals are stockpiled near an old mine in Pata, Peru.|Watch for enemies and load all supplies onto the Medea.
+12ab44 Hidden by the River
+12ab70 Protect the base entrance bulkhead.|Locate and destroy each enemy unit.
+12abb0 A Zeon company is approaching the entrance to Jaburo.|Wipe out the enemy MS with your allies to keep them out.
+12ac38 Stop the Landing
+12ac68 Destroy all enemy landing forces.
+12ac84 Zeon has begun landing forces near the English Channel.|Hold the coast and keep them off the European mainland.
+12ad14 Stranded in the Snow
+12ad3c Destroy the pursuing forces.|Defend the downed Medea.
+12ad6c Rescue the VIP from the Medea.
+12ad88 Leave the combat zone.
+12ad9c A Zeon ambush forced a VIP's transport down in the Alps.|Defeat the enemy MS, rescue the official and withdraw.
+12ae24 Ramba Ral's Attack!
+12ae58 Defend White Base from attack.|Destroy the enemy mobile suits.
+12ae90 A special unit has landed with orders to destroy White Base.|Repel the Blue Giant Ramba Ral and his troops to protect it.
+12af28 Encircling the Resistance
+12af58 Destroy the Zanzibar-class cruiser.
+12af7c Zeon's Australian forces have begun retreating to space.|Destroy the Zanzibar under repair to cut off their escape.
+12aff8 The Devil's Coffin
+12b024 Destroy only the Gallop's weapons.|Destroy the enemy mobile suits.
+12b058 Disarm and capture the Gallop carrying the Astaroth bio-weapon.|Do not destroy the hull or the weapon will be released.
+12b0e4 Treaty Violation
+12b114 Guard the nuclear stockpile.|Destroy the enemy mobile suits.
+12b13c A Zeon unit is closing on Torrington's nuclear facility.|Destroy its MS and protect the base's nuclear stockpile.
+12b1c0 Sky Sniper
+12b1f0 Escort the GM Sniper II.|Protect it until time runs out.
+12b230 Cut off enemy supplies to Odessa ahead of our operation.|Secure the skies over the Black Sea coast and cover your ally.
+12b2b0 Attack of the Three Doms
+12b2e4 Defend White Base from attack.|Destroy the Black Tri-Stars.
+12b31c The Black Tri-Stars have landed and are nearing White Base.|Repel them while White Base undergoes repairs.
+12b3a0 The Battle of Odessa
+12b3d4 Destroy the HLV.
+12b3e8 Zeon is losing at Odessa. Its main force is fleeing to space.|Storm the launch site, destroy the HLV in time and withdraw.
+12b478 The War Moves to Space
+12b4ac Defend the Magellan-class battleship.|Protect it until time runs out.
+12b4f0 A Magellan is under attack as it prepares to pursue stragglers.|Protect it from enemy mobile suits until launch.
+12b574 A Knight's Wish
+12b59c Pursue the Gallop-class land ship.
+12b5bc A Gallop fleeing Odessa was spotted in the Kishinev district.|Watch its escorts and destroy it before it reaches Zeon lines.

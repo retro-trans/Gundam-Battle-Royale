@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "boot:127164",
+    "hash": "6c70545b411d6518ba2b1cdd64fa6aad10185e5f",
+    "en": "Elmeth"
+  },
+  {
+    "id": "boot:136430",
+    "hash": "a6c3c92ac67351f89df82904c938f69d0fa3ffa0",
+    "en": "Type 61 Tank"
+  },
+  {
+    "id": "boot:136450",
+    "hash": "61438d61867456534bad5a3bf363eeda24b6cd89",
+    "en": "Big Tray Land Ship"
+  },
+  {
+    "id": "boot:13647c",
+    "hash": "18d230c444dae93742d345c0bd1461d5eb4d81c7",
+    "en": "Gun Emplacement"
+  },
+  {
+    "id": "boot:136494",
+    "hash": "c55e26f02e79defe58e196fb838f93a98bc66801",
+    "en": "Missile Battery"
+  },
+  {
+    "id": "boot:1364bc",
+    "hash": "9d30e5b45df1b867314b6980282ee147842fb4b5",
+    "en": "Fly Manta"
+  },
+  {
+    "id": "boot:1364e0",
+    "hash": "ef8027de1e402040ed494b8b91ce96bc52aab4d2",
+    "en": "Core Fighter"
+  },
+  {
+    "id": "boot:13650c",
+    "hash": "24048b23c76df8c05e64e7949589ebc2be188ea4",
+    "en": "Medea"
+  },
+  {
+    "id": "boot:136524",
+    "hash": "78c0dc62a902a53706f7dcf6b903c35d4238e274",
+    "en": "White Base"
+  },
+  {
+    "id": "boot:136548",
+    "hash": "2b4bf4ed5c509f49ec87152e848553210a12f937",
+    "en": "Big Tray Forward Cannon"
+  },
+  {
+    "id": "boot:13657c",
+    "hash": "755cd2941ca662a1cacd61737493d401ad44faf1",
+    "en": "Big Tray Side Turret"
+  },
+  {
+    "id": "boot:1365a8",
+    "hash": "91021b862abaf5746fec20d393d1930ed2f66a85",
+    "en": "Big Tray Rear Turret"
+  },
+  {
+    "id": "boot:1365d4",
+    "hash": "e676cfae1028503ccd0f2eafde03e99108481144",
+    "en": "White Base Main Gun"
+  },
+  {
+    "id": "boot:1365fc",
+    "hash": "54279d36aab11fdea3b272a08c894b8c94b9cc7e",
+    "en": "White Base Mega Particle Cannon"
+  },
+  {
+    "id": "boot:136630",
+    "hash": "dc88d4fd199294aa55914802c69456c5bcca0bc7",
+    "en": "White Base AA Gun"
+  },
+  {
+    "id": "boot:13665c",
+    "hash": "7273f0e19f89842aab545333e1b09ad91adc8a26",
+    "en": "Land Mine"
+  },
+  {
+    "id": "boot:136674",
+    "hash": "9967007260defeec3feb3b861a47af8f24b5f9f6",
+    "en": "Naval Mine"
+  },
+  {
+    "id": "boot:136684",
+    "hash": "0e1236727ff23af640900bc6b0c32f4dd0dc5a4a",
+    "en": "Time Bomb"
+  },
+  {
+    "id": "boot:1366a4",
+    "hash": "3e09879e4563ec2cd7a0de15b00858522d5e3733",
+    "en": "Container"
+  },
+  {
+    "id": "boot:1366c4",
+    "hash": "b429f50159d4613e83970ba2b08f61ed80123c92",
+    "en": "Jaburo Entrance"
+  },
+  {
+    "id": "boot:1366f0",
+    "hash": "a97be3517621630779ae696586b84e9a9eec57b0",
+    "en": "Jaburo Entrance (Destroyed)"
+  },
+  {
+    "id": "boot:136714",
+    "hash": "7893583cffd6c5e94f19e1c2348c3b7d3402a150",
+    "en": "Secret Passage Switch"
+  },
+  {
+    "id": "boot:136748",
+    "hash": "62c7c3f223dc946eb23c5465b45cb70505dcf685",
+    "en": "Underground Blast Door"
+  },
+  {
+    "id": "boot:136778",
+    "hash": "59dc6154647660d989fc3fc9eaf71a93203e0cfb",
+    "en": "Base Facility"
+  },
+  {
+    "id": "boot:13679c",
+    "hash": "39af1f2f450f63d250c934ceee142bf83ed92afd",
+    "en": "Base Facility (Destroyed)"
+  },
+  {
+    "id": "boot:1367bc",
+    "hash": "ffd8123204ad41c81d55ee0b0e68e56e4e7ec926",
+    "en": "Hangar"
+  },
+  {
+    "id": "boot:1367e0",
+    "hash": "183da70997a94165ac680f743fcd4bf6766b8897",
+    "en": "Hangar (Destroyed)"
+  },
+  {
+    "id": "boot:136800",
+    "hash": "6c2d3746a74da334c256f611fa9c76b9f9a0adcb",
+    "en": "Guntank Decoy"
+  },
+  {
+    "id": "boot:136828",
+    "hash": "af1f6b9bc7ff50ff38a1967ad5851f479608d07a",
+    "en": "Bustliner"
+  },
+  {
+    "id": "boot:13684c",
+    "hash": "bf257a5b5e0accec996128fa751cc62d087508bd",
+    "en": "Public"
+  },
+  {
+    "id": "boot:136868",
+    "hash": "d2b16fe3bbf047d115ddb584fee6a63ff45156b0",
+    "en": "Core Booster"
+  },
+  {
+    "id": "boot:136890",
+    "hash": "452da2f1c6b61cf4855427f5b81d1858d57ac873",
+    "en": "Ball"
+  },
+  {
+    "id": "boot:1368a8",
+    "hash": "09fee076a6ad9e9de66beff5e0f62ffaa40eb511",
+    "en": "Space Launch"
+  },
+  {
+    "id": "boot:1368d0",
+    "hash": "5ac528812dcc6e1ecd4eb4351931728b88840a7f",
+    "en": "Salamis"
+  },
+  {
+    "id": "boot:1368ec",
+    "hash": "9f2fab50dad3a91e238aefe939e2ad768d9ac49f",
+    "en": "Salamis Main Gun"
+  },
+  {
+    "id": "boot:136904",
+    "hash": "98fc8fde18c3229acf2a767a7674a599ab421b79",
+    "en": "Salamis Secondary Gun"
+  },
+  {
+    "id": "boot:136928",
+    "hash": "f189c15d7617aad6d3ea5338aeb76ffbc0087628",
+    "en": "Salamis Missiles"
+  },
+  {
+    "id": "boot:13694c",
+    "hash": "3201d1ab400aed96fefe94cf3aef5e21a506c86b",
+    "en": "Salamis AA Gun"
+  },
+  {
+    "id": "boot:136968",
+    "hash": "881398dff6933ff2785c0a9288fa032548ead7ec",
+    "en": "Magellan"
+  },
+  {
+    "id": "boot:136988",
+    "hash": "ee6cae4514d6799008190d68e3a508267424a781",
+    "en": "Magellan Main Gun"
+  },
+  {
+    "id": "boot:1369a0",
+    "hash": "29b814030556c5ad081e4fb9106ea882f33aacb7",
+    "en": "Magellan Missiles"
+  },
+  {
+    "id": "boot:1369bc",
+    "hash": "1edb592925c50617994a8dc3176fb3c2944e84ec",
+    "en": "Magellan AA Gun"
+  },
+  {
+    "id": "boot:1369d8",
+    "hash": "4167c4fc97dea37950e50fc18dcaa85f64ba9191",
+    "en": "Sam"
+  },
+  {
+    "id": "boot:1369ec",
+    "hash": "138f6ef83b4932c602b11afc47756b40fba2a03f",
+    "en": "Magella Attack"
+  },
+  {
+    "id": "boot:136a18",
+    "hash": "0615a8b1cdce9236e9e79740fdc223552323f8ff",
+    "en": "Gallop"
+  },
+  {
+    "id": "boot:136a44",
+    "hash": "31760328e4e6946e1896b9cf444baf0c3489b3b1",
+    "en": "Magella Top"
+  },
+  {
+    "id": "boot:136a68",
+    "hash": "7121fbcf76a01afbafef79df9fb4c865bba30978",
+    "en": "Dopp"
+  },
+  {
+    "id": "boot:136a80",
+    "hash": "0e95e9577896cd2aaee74ff96e974e6190e1a687",
+    "en": "Garma's Dopp"
+  },
+  {
+    "id": "boot:136aa4",
+    "hash": "e22465eda502c6fc6a93129f7f661f664af6390e",
+    "en": "Gaw Attack Carrier"
+  },
+  {
+    "id": "boot:136acc",
+    "hash": "6d1f8c43142dbc6812418af4a12f84256ad42477",
+    "en": "Apsaras II"
+  },
+  {
+    "id": "boot:136af0",
+    "hash": "d8a19963ac57b99b92faef1cee2fb3014cb2f7fe",
+    "en": "Gallop Machine Gun"
+  },
+  {
+    "id": "boot:136b08",
+    "hash": "832a54712e296256c97db5939fa8ef7a7d0ccab8",
+    "en": "Gallop Turret"
+  },
+  {
+    "id": "boot:136b48",
+    "hash": "1ca59e492b059125debe00e7f19ffcd3a6a23d26",
+    "en": "Base Building"
+  },
+  {
+    "id": "boot:136b60",
+    "hash": "021413a9aee0743d29d0675ee927f3b6d10e8cbe",
+    "en": "Base Building (Destroyed)"
+  },
+  {
+    "id": "boot:136b7c",
+    "hash": "0ed10a2e7ecbc6da30027d315da7066ed6437209",
+    "en": "Agg"
+  },
+  {
+    "id": "boot:136b90",
+    "hash": "cd553d9d5788cde7b4e7706abd64273ff80ac13c",
+    "en": "Skiure"
+  },
+  {
+    "id": "boot:136bac",
+    "hash": "8bcfd6092145f01900af1b0d0a2483b29532debb",
+    "en": "Gattle"
+  },
+  {
+    "id": "boot:136bc4",
+    "hash": "9c70c0c56ee80ed30d44675f907c6e9d32e780c2",
+    "en": "Jicco"
+  },
+  {
+    "id": "boot:136bdc",
+    "hash": "ba323df5d5402e755ab35b5b71d629a78cb34174",
+    "en": "Komusai"
+  },
+  {
+    "id": "boot:136bf8",
+    "hash": "ad0ed91eff8f86be14240c000831b24f4d046212",
+    "en": "Musai"
+  },
+  {
+    "id": "boot:136c10",
+    "hash": "f8a35bfa75ad67d71192d8e1c5fcb607af7acf31",
+    "en": "Musai Main Gun"
+  },
+  {
+    "id": "boot:136c24",
+    "hash": "be334c3db1a9eea9fe0aa3621f023615727f0bcc",
+    "en": "Musai Missiles"
+  },
+  {
+    "id": "boot:136c3c",
+    "hash": "867cbcface8049331ec9ac423c3e9336849ed7d8",
+    "en": "Zanzibar"
+  },
+  {
+    "id": "boot:136c5c",
+    "hash": "7bd6ccd59f5cda02f36379c44d4b68a17ca6b203",
+    "en": "Zanzibar Main Gun"
+  },
+  {
+    "id": "boot:136c74",
+    "hash": "b794257e229fe1f7d079aa817ccd756bf2b9aae1",
+    "en": "Zanzibar Forward AA Gun"
+  },
+  {
+    "id": "boot:136c94",
+    "hash": "481739fc86c94d8df164fe085f399ae65200ccb8",
+    "en": "Zanzibar AA Gun"
+  },
+  {
+    "id": "boot:136cb0",
+    "hash": "2cb3fd609915245708e476b2e8f3620939ca8ca0",
+    "en": "Dodai YS"
+  },
+  {
+    "id": "boot:136cd0",
+    "hash": "faa81015c2cdcbd1e04b7956d0e4399dc09d1c23",
+    "en": "Zeong Head"
+  },
+  {
+    "id": "boot:136cf4",
+    "hash": "2f56d25a74019d3963582372cae982b742281a4d",
+    "en": "Zeong Arm"
+  },
+  {
+    "id": "boot:136d18",
+    "hash": "5aedb4fb844093b23d23aceadf22d992c2250349",
+    "en": "Bit"
+  },
+  {
+    "id": "boot:136d2c",
+    "hash": "590144e98edf42fe3bf1fba33c2584c33019655a",
+    "en": "Psycommu Zaku Arm"
+  },
+  {
+    "id": "boot:136d54",
+    "hash": "4cfdcf77370bbae439cd37e1213a4e94256f16fa",
+    "en": "Saku"
+  },
+  {
+    "id": "boot:136d6c",
+    "hash": "a0bba92ae37563c26c6f9b106f7713ee856d8db2",
+    "en": "Argama"
+  },
+  {
+    "id": "boot:136d88",
+    "hash": "24d8ba53e5f24b037f9e06c44aae62d1a726a0ee",
+    "en": "Argama Mega Particle Cannon"
+  },
+  {
+    "id": "boot:136da4",
+    "hash": "90270616a37a1e6402e8418d905c29f84cfecbb6",
+    "en": "Argama Main Gun"
+  },
+  {
+    "id": "boot:136dbc",
+    "hash": "66b4965c8719eac878e9cb854d618711f7f76f5c",
+    "en": "Argama Secondary Gun"
+  },
+  {
+    "id": "boot:136dd4",
+    "hash": "b8bfe5b167194f2a0db57f34355952f9dc898c11",
+    "en": "Argama Rear Main Gun"
+  },
+  {
+    "id": "boot:136df0",
+    "hash": "cd4d6d6743f82d95620b0430fb9e2b56c61f7f61",
+    "en": "Audhumla"
+  },
+  {
+    "id": "boot:136e10",
+    "hash": "9bc04fd44d172926663a67a8452d6471506ab862",
+    "en": "Beam Battery"
+  },
+  {
+    "id": "boot:136e30",
+    "hash": "c7028399ec591a07020f59b94f774a0588d0a966",
+    "en": "Dodai Kai"
+  },
+  {
+    "id": "boot:136e4c",
+    "hash": "b2f307ea74c3202cad1aab5253f21d5b6dffc69e",
+    "en": "Shackles"
+  },
+  {
+    "id": "boot:136e68",
+    "hash": "80b7d7249e2fbc8ec2c744924010b6e63896d975",
+    "en": "Dummy Balloon"
+  },
+  {
+    "id": "boot:136e84",
+    "hash": "ff32e84c7ed21a335f399e2a63fb5a43433d9104",
+    "en": "Alexandria"
+  },
+  {
+    "id": "boot:136eac",
+    "hash": "93f6e43cb83bf137ad6b9752bf40dabbff7f0089",
+    "en": "Alexandria Main Gun"
+  },
+  {
+    "id": "boot:136ecc",
+    "hash": "f3d5cd538e080bbd282776a7591c0ea94872ea13",
+    "en": "Alexandria Secondary Gun"
+  },
+  {
+    "id": "boot:136eec",
+    "hash": "53da117c7fbfc9adfc513fc18121f2e87a234d94",
+    "en": "Alexandria Mega Particle Cannon"
+  },
+  {
+    "id": "boot:136f10",
+    "hash": "12a3e581af89f1173aacda7641345fcf57de4160",
+    "en": "Alexandria AA Gun"
+  },
+  {
+    "id": "boot:136f34",
+    "hash": "59b5e1988d0f598ce4c929b5435fe0ba88baee31",
+    "en": "Garuda"
+  },
+  {
+    "id": "boot:136f54",
+    "hash": "1301983ebb14ae584b7bda3b1e1a5dd02ca6da25",
+    "en": "Base Jabber"
+  },
+  {
+    "id": "boot:136f78",
+    "hash": "58050a982134637ad78ecfbb8af010d5990ee0b0",
+    "en": "Geta"
+  },
+  {
+    "id": "boot:136f90",
+    "hash": "29cd094b3d4f6f36f9f24fffc5158a79bdf6fe53",
+    "en": "Research Facility"
+  },
+  {
+    "id": "boot:136fb0",
+    "hash": "edb335da6f3917e94a6794aa4994f3f981ac66a2",
+    "en": "m13 Fortress Door A"
+  },
+  {
+    "id": "boot:136fd4",
+    "hash": "8865b9146b4c39629f79c79ef1982944b37d9ede",
+    "en": "m14 Fortress Door B"
+  },
+  {
+    "id": "boot:136ff0",
+    "hash": "769d04599d0964d64cb709b6a4b91a6bb342fa27",
+    "en": "m12 Outer Wall Large Door"
+  },
+  {
+    "id": "boot:137010",
+    "hash": "140711a0fef6797cdbe25ea42674c312e2ebae52",
+    "en": "m12 Outer Wall Door"
+  },
+  {
+    "id": "boot:137028",
+    "hash": "4d9b6b3fd0fd02495b4bdc651c45b889a85e5967",
+    "en": "m12 Outer Wall Door (Invulnerable)"
+  },
+  {
+    "id": "boot:137048",
+    "hash": "a919dfb640a2bd40b344c87c494bcdb8f2f27111",
+    "en": "m12 Large Door (Invulnerable)"
+  },
+  {
+    "id": "boot:13706c",
+    "hash": "f0c4946a861b77f043263943b86c1f135bc51747",
+    "en": "m09 Snow Base Large Door"
+  },
+  {
+    "id": "boot:13708c",
+    "hash": "506d42b5396bff195f95f39d31a802e6eb846f3a",
+    "en": "m09 Snow Base Door"
+  },
+  {
+    "id": "boot:1370a8",
+    "hash": "467dc6dc513b03590fca40b4d7c3dd8bbab945bb",
+    "en": "ENTDIS Dummy"
+  },
+  {
+    "id": "boot:1370d0",
+    "hash": "d6175df8e37e207253747c9c37e3682a9e304a19",
+    "en": "Area Marker (Circle)"
+  },
+  {
+    "id": "boot:1370fc",
+    "hash": "75e2be8fff0297f84d129342c2091e7e55c187a8",
+    "en": "Area Marker (Rectangle)"
+  },
+  {
+    "id": "boot:137cb8",
+    "hash": "423db3cb239666d112cd6ca49a4e27f0650347c5",
+    "en": "Sync error"
+  },
+  {
+    "id": "boot:137ce0",
+    "hash": "fd0ed742bb78dd16593774067fac192c75076998",
+    "en": "Waiting for link."
+  },
+  {
+    "id": "boot:139974",
+    "hash": "119376783268dd83e1f4e6fcfaea5a8693576843",
+    "en": "Background Off"
+  },
+  {
+    "id": "boot:139980",
+    "hash": "63b0cb8c3c792e7f3a98c9653bbade91f367f2fa",
+    "en": "SP Off"
+  },
+  {
+    "id": "boot:13998c",
+    "hash": "0af8a7ff43190539d41f5dca4540657725e1b2a8",
+    "en": "Transparent Backfaces Off"
+  },
+  {
+    "id": "boot:13999c",
+    "hash": "31dbe96ee96ac3f342d2844c46074ccc2fc98fbf",
+    "en": "Battle Gauge Off"
+  },
+  {
+    "id": "boot:1399ac",
+    "hash": "9e3172869bd34edec10940696fe17a2d5e30e233",
+    "en": "Draw Arms Collision"
+  },
+  {
+    "id": "boot:1399c8",
+    "hash": "2b4f4a243385516dce9f6f43dac9dcedb17ea28e",
+    "en": "Draw Hit Collision"
+  },
+  {
+    "id": "boot:1399e0",
+    "hash": "b1782977451e064f11adf70cfc1754f80e5b591d",
+    "en": "Draw Field Collision"
+  },
+  {
+    "id": "boot:1399fc",
+    "hash": "ffc7da793983820a8129a11f6dc9db5f35d19e30",
+    "en": "Hide Clock"
+  },
+  {
+    "id": "boot:139a78",
+    "hash": "12e843537efaefc3a76851e6ee311bd8716eb646",
+    "en": "09"
+  },
+  {
+    "id": "boot:139a80",
+    "hash": "03649fccc0308eefaf2d70ac79a24b3a91d52f83",
+    "en": "10"
+  },
+  {
+    "id": "boot:139a88",
+    "hash": "c6bec420ebfc579aa8fd5ce22adae9205cdcc728",
+    "en": "11"
+  },
+  {
+    "id": "boot:139a90",
+    "hash": "12e5bf0f7adfc3357afe3a47a64c755c1c78d1fe",
+    "en": "12"
+  },
+  {
+    "id": "boot:139a98",
+    "hash": "f9ede190dc5e6f5e46cc9dfca28cc932b81c15a0",
+    "en": "13"
+  },
+  {
+    "id": "boot:139aa0",
+    "hash": "444adc9f1ce11ec7a78d7ee381c83dc061bb1e7a",
+    "en": "14"
+  },
+  {
+    "id": "boot:139aa8",
+    "hash": "8f30a481cd8ff3474f9d110439a33dca0a3085d2",
+    "en": "15"
+  },
+  {
+    "id": "boot:139ab0",
+    "hash": "9bb76b2be78bc1302bd6a94777182075c3f643c8",
+    "en": "Off"
+  },
+  {
+    "id": "boot:139ab4",
+    "hash": "651d8c077a9ecfc9c80515a9ce6e3d96c5e59e11",
+    "en": "Light"
+  },
+  {
+    "id": "boot:139abc",
+    "hash": "25a78c1b35c898643e2b39f2723ebea0a57eee7b",
+    "en": "Fog"
+  },
+  {
+    "id": "boot:139ac4",
+    "hash": "258013686f8ffa118d4d9e91c99648bb8937a96b",
+    "en": "Filter 0"
+  },
+  {
+    "id": "boot:139ad0",
+    "hash": "e9a860052a699748588678c3e05cf58c07483b00",
+    "en": "Filter 1"
+  },
+  {
+    "id": "boot:139adc",
+    "hash": "f58a6d9baac5c1552b9e5de989ebfdf571053736",
+    "en": "Clear"
+  },
+  {
+    "id": "boot:139ae0",
+    "hash": "27b291fd6801717c418535bc3fd03fe17b79c8ff",
+    "en": "Dusk"
+  },
+  {
+    "id": "boot:139ae4",
+    "hash": "5f90f23402ef8eba71de260e0ddb8dbc75ef6a15",
+    "en": "Night"
+  },
+  {
+    "id": "boot:139ae8",
+    "hash": "b4053a78540746842a4a8cd0e0a476f640c4245f",
+    "en": "Rain"
+  },
+  {
+    "id": "boot:139aec",
+    "hash": "90f1e37d108355382bdddc72d9e5a0369743129a",
+    "en": "Heat Wave"
+  },
+  {
+    "id": "boot:139af4",
+    "hash": "3f2ab25dabe9fc684308e9c3d358e27af7ed5f53",
+    "en": "Cloudy"
+  },
+  {
+    "id": "boot:139af8",
+    "hash": "4b68d250db1a455a17d677c02f8be85c2fa79d93",
+    "en": "Underground"
+  },
+  {
+    "id": "boot:139b00",
+    "hash": "ab3104b6c3c8f65e1a07e7e7eb5cbf2981542834",
+    "en": "Dusk (Desert)"
+  },
+  {
+    "id": "boot:139b0c",
+    "hash": "5291f540e32ec1d2d24421628adf984b9262f197",
+    "en": "Pink"
+  },
+  {
+    "id": "boot:139b14",
+    "hash": "21fa9fc77d7d479826f36e457d23735073c067da",
+    "en": "TEST RAT"
+  },
+  {
+    "id": "boot:139b24",
+    "hash": "ad5ffcd5934e14eeefd7c3cd89ab8583f19fbc2a",
+    "en": "Title RAT"
+  },
+  {
+    "id": "boot:139b34",
+    "hash": "cc1c2e565c4a7524011276a78db66b41f26ff7e2",
+    "en": "NORMAL"
+  },
+  {
+    "id": "boot:139b44",
+    "hash": "eecbcd2d58a57172c279d09f8282708b4e1788e1",
+    "en": "COCKPIT"
+  },
+  {
+    "id": "boot:139b54",
+    "hash": "daab2666dea954da3bf98ff0d7b0cb3ecb1af464",
+    "en": "ROT"
+  },
+  {
+    "id": "boot:139b5c",
+    "hash": "821e7092e516813170c733e5c28251581bc0f426",
+    "en": "FIX"
+  },
+  {
+    "id": "boot:139b64",
+    "hash": "5bc0037ce3ec9ba7cd1eaace556c9ccd8f54c46b",
+    "en": "SIDE"
+  },
+  {
+    "id": "boot:139b70",
+    "hash": "0c7d6534364cff6d00123328dd33b1653629f9f9",
+    "en": "DUEL"
+  },
+  {
+    "id": "boot:139b7c",
+    "hash": "13b078739408e7e20e228d6367953a6dabc3c395",
+    "en": "FREE"
+  },
+  {
+    "id": "boot:139b88",
+    "hash": "2443185bca218c2be680a24ea2591ccc6f3348db",
+    "en": "SIDE LEFT"
+  },
+  {
+    "id": "boot:139b9c",
+    "hash": "309a2595e3df23a86c0f4fc8f6277bd08e72cca9",
+    "en": "TARGET"
+  },
+  {
+    "id": "boot:139bac",
+    "hash": "ea431d88847cc42acbe07c79297d2329cf2b0d75",
+    "en": "1st PERSON"
+  },
+  {
+    "id": "boot:139bc0",
+    "hash": "fee97075824108908be1b8f0a4a13670cf773fcb",
+    "en": "FIELD"
+  },
+  {
+    "id": "boot:139bcc",
+    "hash": "0f5b920f7e32571f9400623aed0625599f7ceee1",
+    "en": "LOW"
+  },
+  {
+    "id": "boot:139bd4",
+    "hash": "59703b99f30bda89e187a08145d8c66f72afb118",
+    "en": "1"
+  },
+  {
+    "id": "boot:139bd8",
+    "hash": "7d7ae283be7525a8796d50a64aefe5dbfb627607",
+    "en": "2"
+  },
+  {
+    "id": "boot:139bdc",
+    "hash": "470aa9d4545ccff2d34d0c8e365696777d8eecce",
+    "en": "3"
+  },
+  {
+    "id": "boot:139be0",
+    "hash": "061004dadbf422e02a38518b65eb78639844f895",
+    "en": "4"
+  },
+  {
+    "id": "boot:139be4",
+    "hash": "d66fe8ce9474d6f428917ea800db62de1d58a462",
+    "en": "100%+200%"
+  },
+  {
+    "id": "boot:139bf8",
+    "hash": "a2b4c0014c32b55645f5326839b24d71f3fe6b8b",
+    "en": "50%+150%"
+  },
+  {
+    "id": "boot:139c0c",
+    "hash": "5c3458480b40f20b299235c6c24a1b38319a91af",
+    "en": "Effect Test 0"
+  },
+  {
+    "id": "boot:139c20",
+    "hash": "4020639742a272472e2399a193e60dd244a505b4",
+    "en": "Effect Test 1"
+  },
+  {
+    "id": "boot:139c34",
+    "hash": "5c8248ea10cb3a645b81a4f494bdf46e4a51cea4",
+    "en": "Effect Test 2"
+  },
+  {
+    "id": "boot:139c48",
+    "hash": "ddaa0834666a4e990e276e19fb563a0f16d090ee",
+    "en": "Effect Test 3"
+  },
+  {
+    "id": "boot:139c5c",
+    "hash": "a994603999c91cafbd4dca11c93eca0df3b39793",
+    "en": "Billboard Test 0"
+  },
+  {
+    "id": "boot:139c70",
+    "hash": "4c77b1f913dfd63c575df82181d174b065b4e9c5",
+    "en": "Billboard Test 1"
+  },
+  {
+    "id": "boot:139c84",
+    "hash": "2b7d37e9280d5f81faccc7d5545565c9c08db4b4",
+    "en": "Billboard Test 2"
+  },
+  {
+    "id": "boot:139c98",
+    "hash": "f52560090f4be9f219a86cd706d9bd8e466cf930",
+    "en": "Billboard Test 3"
+  },
+  {
+    "id": "boot:139cac",
+    "hash": "fc68f530d73f5d3bd04023f88c442a6db034baa6",
+    "en": "GBT"
+  },
+  {
+    "id": "boot:139cb4",
+    "hash": "4118f5bb21408cc564d31b641d5b11540db7008b",
+    "en": "Fed vs Zeon"
+  },
+  {
+    "id": "boot:139cbc",
+    "hash": "92754495aa80e4a9ad8bf750cbba32fa1bce4ce0",
+    "en": "OFF"
+  },
+  {
+    "id": "boot:139cc4",
+    "hash": "da0729d1964929322d5c7d7d83dad589eb981b79",
+    "en": "Toggle"
+  },
+  {
+    "id": "boot:139ccc",
+    "hash": "c66d139a0f0322cd08bd85e24b1dd4efae126b2c",
+    "en": "Next Target"
+  },
+  {
+    "id": "boot:139cd4",
+    "hash": "bb83bc945ea3b297d395f3f4e94d96fbcbec6d2f",
+    "en": "ID Order"
+  },
+  {
+    "id": "boot:139cdc",
+    "hash": "09b9237f9a7fd2c8b7f4d8ea348cd8278b22f7af",
+    "en": "R + Direction"
+  },
+  {
+    "id": "boot:139ce8",
+    "hash": "ec26cb18a1e298782ba88d8d310cd559a9f56931",
+    "en": "Analog"
+  },
+  {
+    "id": "boot:139cf4",
+    "hash": "c9f40d9cbc5749d9c3f9896cbbcd2f985e938d16",
+    "en": "First Target"
+  },
+  {
+    "id": "boot:139d00",
+    "hash": "570478de2384ccf06108de5d650c9a009a0021a2",
+    "en": "Field Select"
+  },
+  {
+    "id": "boot:139d14",
+    "hash": "442baf82ec3e32366d56c58f7a2288f742f20fd0",
+    "en": "Weather Select"
+  },
+  {
+    "id": "boot:139d24",
+    "hash": "27dc2b374151f3297ff7abb6dffb6d1ea19187d5",
+    "en": "Edit Parameters"
+  },
+  {
+    "id": "boot:139d3c",
+    "hash": "79f37ed99419f27b06f00eae8323bee97286c9c0",
+    "en": "Debug Bar"
+  },
+  {
+    "id": "boot:139d4c",
+    "hash": "ee87728ece5efd9cebef2801039b49e253dcf92e",
+    "en": "Invincible"
+  },
+  {
+    "id": "boot:139d54",
+    "hash": "bb42b32c61be62603f847c69b88826e9b73406ba",
+    "en": "Player Invincible"
+  },
+  {
+    "id": "boot:139d64",
+    "hash": "4569c398c77c4020f47675f584420b1f64f89179",
+    "en": "Team Invincible"
+  },
+  {
+    "id": "boot:139d7c",
+    "hash": "96f8987e49c64a4fac0e664b1610296b52d5c26c",
+    "en": "Change Camera"
+  },
+  {
+    "id": "boot:139d8c",
+    "hash": "ccafe931582fd93459f63271945d8552cf514770",
+    "en": "Tune Attack Modifier"
+  },
+  {
+    "id": "boot:139da0",
+    "hash": "94eca7379420cc055056a40262a0a4749c7bfc94",
+    "en": "Display On/Off"
+  },
+  {
+    "id": "boot:139db0",
+    "hash": "9cbdb3b761c91a6cb0120d54a3e5c8322cb885b5",
+    "en": "Field Viewer"
+  },
+  {
+    "id": "boot:139dc4",
+    "hash": "8fe8e93719fda91cd22605806510f9d182f584c9",
+    "en": "Switch Lock-On"
+  },
+  {
+    "id": "boot:139dd8",
+    "hash": "f2b47b0e890a3133e4fa70725940c024018b5a58",
+    "en": "Graphics Test"
+  },
+  {
+    "id": "boot:139dec",
+    "hash": "8197a060f2606f4f527029993c024dda3fd5607b",
+    "en": "Script Test"
+  },
+  {
+    "id": "boot:139e00",
+    "hash": "8c5c1ccf495d6056ca6debdaff069a24a52cd920",
+    "en": "Run Script ID"
+  },
+  {
+    "id": "boot:139e18",
+    "hash": "9a68d3a5653c435dae478194fc029d902462defd",
+    "en": "Camera Speed"
+  },
+  {
+    "id": "boot:139e28",
+    "hash": "5085b6bd04906539467a4a9c01fb15b4f158f6f6",
+    "en": "Force Clear"
+  },
+  {
+    "id": "boot:139e38",
+    "hash": "cb123d011eac4e601d4a8042f864ab5b846b0a83",
+    "en": "Replay"
+  },
+  {
+    "id": "boot:139e44",
+    "hash": "a96966edc79d1843d1066fe3edeff73cbf48b1a4",
+    "en": "Continuous Screenshots"
+  },
+  {
+    "id": "boot:139e5c",
+    "hash": "b106a9580e35d45241112511db6f23c4ed12d179",
+    "en": "AI Debug"
+  },
+  {
+    "id": "boot:139e6c",
+    "hash": "ec948b870a998094350c2851b082c578f46851d8",
+    "en": "Unlimited SP"
+  },
+  {
+    "id": "boot:139e80",
+    "hash": "3f7a5ec1d30d0e73a61ffe6291bdbe1cd1bb30e3",
+    "en": "Unlimited Thrusters"
+  },
+  {
+    "id": "boot:139e94",
+    "hash": "549060e07cd24b2dee3892336a78406748971c95",
+    "en": "Adjust Melee Hitbox"
+  },
+  {
+    "id": "boot:139ea8",
+    "hash": "6d4119578ec43c5f792cef90ff11b0aa60491911",
+    "en": "Reload"
+  },
+  {
+    "id": "boot:13a6f0",
+    "hash": "095cb0eca904e359bdf6aa7f7a72a950c0d5b69a",
+    "en": "Connection timed out."
+  },
+  {
+    "id": "boot:13a730",
+    "hash": "7285aa16a08452bb0de1a760625329f53fb97520",
+    "en": "Connection lost."
+  },
+  {
+    "id": "boot:142980",
+    "hash": "f09cacce7d4ee64035a7376c7bd857618a9f4ca9",
+    "en": "Dummy"
+  },
+  {
+    "id": "boot:140eb8",
+    "hash": "99020e93a42027eb809fc0085bfcbf0eb30f3e6c",
+    "en": "N/A"
+  },
+  {
+    "id": "boot:142d30",
+    "hash": "981462939133c6cbd8eeb849c44815b046f91d00",
+    "en": "Mobile Suit Gundam (TV)"
+  },
+  {
+    "id": "boot:142d4c",
+    "hash": "dad8668ac81ed330a4d634197145ee50054d2121",
+    "en": "The 08th MS Team (OVA)"
+  },
+  {
+    "id": "boot:142d68",
+    "hash": "2be4c287611cc39bdf7fa3c3dcfe1f210d3e3455",
+    "en": "War in the Pocket (OVA)"
+  },
+  {
+    "id": "boot:142d88",
+    "hash": "52aa2cac311e7e187c1bc1144faab4a448734f9c",
+    "en": "Mobile Suit Zeta Gundam (TV)"
+  },
+  {
+    "id": "boot:142da4",
+    "hash": "41d67604a44b1414600ec962b892d40664a47c31",
+    "en": "Game Original"
+  },
+  {
+    "id": "boot:142db8",
+    "hash": "7d3862f5b6ace206ec3d5e056e4e98e908ab46cb",
+    "en": "Zeonic Front (Game)"
+  },
+  {
+    "id": "boot:142dd0",
+    "hash": "45637e9f8ee670ab8a462bbb09fcf72223f10521",
+    "en": "Encounters in Space (Game)"
+  },
+  {
+    "id": "boot:142dec",
+    "hash": "f14bb7ef9e858e356765d119eb29b4f79fb913d7",
+    "en": "The Ace Pilot (Game)"
+  }
+]
